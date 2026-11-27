@@ -1,0 +1,44 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meaning-translator"
+version = "0.3.1"
+description = "Measuring, predicting and fixing private meanings of vague words (computational, pre-registered)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "KEYUR SHAILESHKUMAR PATEL"}]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "matplotlib>=3.7",
+  "PyYAML>=6.0",
+  "requests>=2.31",
+]
+
+[project.urls]
+"Author ORCID" = "https://orcid.org/0009-0008-5261-043X"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+mtrans = "mtrans.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

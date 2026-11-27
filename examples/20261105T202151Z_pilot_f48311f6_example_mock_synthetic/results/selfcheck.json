@@ -1,0 +1,439 @@
+{
+  "all_ok": true,
+  "checks": [
+    {
+      "check": "s1_mismatch_rate:illinois:about even",
+      "ok": true,
+      "pipeline": 0.8181818181818182,
+      "recomputed": 0.8181818181818182
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:almost certainly",
+      "ok": true,
+      "pipeline": 0.7646464646464647,
+      "recomputed": 0.7646464646464647
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:almost no chance",
+      "ok": true,
+      "pipeline": 0.7212121212121212,
+      "recomputed": 0.7212121212121212
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:better than even",
+      "ok": true,
+      "pipeline": 0.8424242424242424,
+      "recomputed": 0.8424242424242424
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:chances are slight",
+      "ok": true,
+      "pipeline": 0.8171717171717172,
+      "recomputed": 0.8171717171717172
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:highly likely",
+      "ok": true,
+      "pipeline": 0.8161616161616162,
+      "recomputed": 0.8161616161616162
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:highly unlikely",
+      "ok": true,
+      "pipeline": 0.7454545454545455,
+      "recomputed": 0.7454545454545455
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:improbable",
+      "ok": true,
+      "pipeline": 0.8545454545454545,
+      "recomputed": 0.8545454545454545
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:likely",
+      "ok": true,
+      "pipeline": 0.8181818181818182,
+      "recomputed": 0.8181818181818182
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:little chance",
+      "ok": true,
+      "pipeline": 0.8353535353535354,
+      "recomputed": 0.8353535353535354
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:probable",
+      "ok": true,
+      "pipeline": 0.8010101010101011,
+      "recomputed": 0.8010101010101011
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:probably",
+      "ok": true,
+      "pipeline": 0.7868686868686868,
+      "recomputed": 0.7868686868686868
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:probably not",
+      "ok": true,
+      "pipeline": 0.798989898989899,
+      "recomputed": 0.798989898989899
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:unlikely",
+      "ok": true,
+      "pipeline": 0.802020202020202,
+      "recomputed": 0.802020202020202
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:very good chance",
+      "ok": true,
+      "pipeline": 0.8373737373737373,
+      "recomputed": 0.8373737373737373
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:we believe",
+      "ok": true,
+      "pipeline": 0.8202020202020202,
+      "recomputed": 0.8202020202020202
+    },
+    {
+      "check": "s1_mismatch_rate:illinois:we doubt",
+      "ok": true,
+      "pipeline": 0.8727272727272727,
+      "recomputed": 0.8727272727272727
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:a couple",
+      "ok": true,
+      "pipeline": 0.7131313131313132,
+      "recomputed": 0.7131313131313132
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:a few",
+      "ok": true,
+      "pipeline": 0.6313131313131313,
+      "recomputed": 0.6313131313131313
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:a lot",
+      "ok": true,
+      "pipeline": 0.6494949494949495,
+      "recomputed": 0.6494949494949495
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:about even",
+      "ok": true,
+      "pipeline": 0.797979797979798,
+      "recomputed": 0.797979797979798
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:almost certainly",
+      "ok": true,
+      "pipeline": 0.704040404040404,
+      "recomputed": 0.704040404040404
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:almost no chance",
+      "ok": true,
+      "pipeline": 0.5888888888888889,
+      "recomputed": 0.5888888888888889
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:better than even",
+      "ok": true,
+      "pipeline": 0.8252525252525252,
+      "recomputed": 0.8252525252525252
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:chances are slight",
+      "ok": true,
+      "pipeline": 0.8171717171717172,
+      "recomputed": 0.8171717171717172
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:dozens",
+      "ok": true,
+      "pipeline": 0.6616161616161617,
+      "recomputed": 0.6616161616161617
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:fractions of",
+      "ok": true,
+      "pipeline": 0.7303030303030303,
+      "recomputed": 0.7303030303030303
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:highly likely",
+      "ok": true,
+      "pipeline": 0.8555555555555555,
+      "recomputed": 0.8555555555555555
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:highly unlikely",
+      "ok": true,
+      "pipeline": 0.6909090909090909,
+      "recomputed": 0.6909090909090909
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:hundreds of",
+      "ok": true,
+      "pipeline": 0.7767676767676768,
+      "recomputed": 0.7767676767676768
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:improbable",
+      "ok": true,
+      "pipeline": 0.8414141414141414,
+      "recomputed": 0.8414141414141414
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:likely",
+      "ok": true,
+      "pipeline": 0.8393939393939394,
+      "recomputed": 0.8393939393939394
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:little chance",
+      "ok": true,
+      "pipeline": 0.8222222222222222,
+      "recomputed": 0.8222222222222222
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:many",
+      "ok": true,
+      "pipeline": 0.6090909090909091,
+      "recomputed": 0.6090909090909091
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:probable",
+      "ok": true,
+      "pipeline": 0.8313131313131313,
+      "recomputed": 0.8313131313131313
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:probably",
+      "ok": true,
+      "pipeline": 0.8252525252525252,
+      "recomputed": 0.8252525252525252
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:probably not",
+      "ok": true,
+      "pipeline": 0.7929292929292929,
+      "recomputed": 0.7929292929292929
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:scores of",
+      "ok": true,
+      "pipeline": 0.6707070707070707,
+      "recomputed": 0.6707070707070707
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:several",
+      "ok": true,
+      "pipeline": 0.7,
+      "recomputed": 0.7
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:some",
+      "ok": true,
+      "pipeline": 0.5949494949494949,
+      "recomputed": 0.5949494949494949
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:unlikely",
+      "ok": true,
+      "pipeline": 0.8515151515151516,
+      "recomputed": 0.8515151515151516
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:very good chance",
+      "ok": true,
+      "pipeline": 0.8424242424242424,
+      "recomputed": 0.8424242424242424
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:we believe",
+      "ok": true,
+      "pipeline": 0.8585858585858586,
+      "recomputed": 0.8585858585858586
+    },
+    {
+      "check": "s1_mismatch_rate:zonination:we doubt",
+      "ok": true,
+      "pipeline": 0.8575757575757575,
+      "recomputed": 0.8575757575757575
+    },
+    {
+      "check": "s2_mae:probability:llm:gemma3-12b:no_history",
+      "ok": true,
+      "pipeline": 0.6258567551064637,
+      "recomputed": 0.6258567551064637
+    },
+    {
+      "check": "s2_mae:probability:llm:olmo2-7b:no_history",
+      "ok": true,
+      "pipeline": 0.6258567551064637,
+      "recomputed": 0.6258567551064637
+    },
+    {
+      "check": "s2_mae:probability:llm:qwen3-8b:no_history",
+      "ok": true,
+      "pipeline": 0.6258567551064637,
+      "recomputed": 0.6258567551064637
+    },
+    {
+      "check": "s2_mae:probability:population_mean",
+      "ok": true,
+      "pipeline": 0.6416573635975955,
+      "recomputed": 0.6416573635975955
+    },
+    {
+      "check": "s2_mae:probability:llm:gemma3-12b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.6571883205335253,
+      "recomputed": 0.6571883205335253
+    },
+    {
+      "check": "s2_mae:probability:llm:olmo2-7b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.6571883205335253,
+      "recomputed": 0.6571883205335253
+    },
+    {
+      "check": "s2_mae:probability:llm:qwen3-8b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.6571883205335253,
+      "recomputed": 0.6571883205335253
+    },
+    {
+      "check": "s2_mae:probability:llm:gemma3-12b:history",
+      "ok": true,
+      "pipeline": 0.6600981365170043,
+      "recomputed": 0.6600981365170043
+    },
+    {
+      "check": "s2_mae:probability:llm:olmo2-7b:history",
+      "ok": true,
+      "pipeline": 0.6600981365170043,
+      "recomputed": 0.6600981365170043
+    },
+    {
+      "check": "s2_mae:probability:llm:qwen3-8b:history",
+      "ok": true,
+      "pipeline": 0.6600981365170043,
+      "recomputed": 0.6600981365170043
+    },
+    {
+      "check": "s2_mae:probability:person_offset",
+      "ok": true,
+      "pipeline": 0.6734705837087654,
+      "recomputed": 0.6734705837087654
+    },
+    {
+      "check": "s2_mae:probability:knn",
+      "ok": true,
+      "pipeline": 0.6967423109022678,
+      "recomputed": 0.6967423109022676
+    },
+    {
+      "check": "s2_mae:quantity:llm:gemma3-12b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.7291052363121427,
+      "recomputed": 0.7291052363121427
+    },
+    {
+      "check": "s2_mae:quantity:llm:olmo2-7b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.7291052363121427,
+      "recomputed": 0.7291052363121427
+    },
+    {
+      "check": "s2_mae:quantity:llm:qwen3-8b:shuffled_history",
+      "ok": true,
+      "pipeline": 0.7291052363121427,
+      "recomputed": 0.7291052363121427
+    },
+    {
+      "check": "s2_mae:quantity:llm:gemma3-12b:history",
+      "ok": true,
+      "pipeline": 0.7340073718717425,
+      "recomputed": 0.7340073718717425
+    },
+    {
+      "check": "s2_mae:quantity:llm:olmo2-7b:history",
+      "ok": true,
+      "pipeline": 0.7340073718717425,
+      "recomputed": 0.7340073718717425
+    },
+    {
+      "check": "s2_mae:quantity:llm:qwen3-8b:history",
+      "ok": true,
+      "pipeline": 0.7340073718717425,
+      "recomputed": 0.7340073718717425
+    },
+    {
+      "check": "s2_mae:quantity:person_offset",
+      "ok": true,
+      "pipeline": 0.7412679804431094,
+      "recomputed": 0.7412679804431094
+    },
+    {
+      "check": "s2_mae:quantity:llm:gemma3-12b:no_history",
+      "ok": true,
+      "pipeline": 0.8097617782081917,
+      "recomputed": 0.8097617782081917
+    },
+    {
+      "check": "s2_mae:quantity:llm:olmo2-7b:no_history",
+      "ok": true,
+      "pipeline": 0.8097617782081917,
+      "recomputed": 0.8097617782081917
+    },
+    {
+      "check": "s2_mae:quantity:llm:qwen3-8b:no_history",
+      "ok": true,
+      "pipeline": 0.8097617782081917,
+      "recomputed": 0.8097617782081917
+    },
+    {
+      "check": "s2_mae:quantity:knn",
+      "ok": true,
+      "pipeline": 0.8234739269789039,
+      "recomputed": 0.8234739269789039
+    },
+    {
+      "check": "s2_mae:quantity:population_mean",
+      "ok": true,
+      "pipeline": 0.8830115595461295,
+      "recomputed": 0.8830115595461295
+    },
+    {
+      "check": "s3_abs_error_rescored",
+      "ok": true,
+      "pipeline": 0,
+      "recomputed": 0
+    },
+    {
+      "check": "s3_primary_mean_diff:pooled",
+      "ok": true,
+      "pipeline": -0.7227499183962953,
+      "recomputed": -0.7227499183962953
+    },
+    {
+      "check": "s3_primary_mean_diff:pooled_all_models",
+      "ok": true,
+      "pipeline": -0.7227499183962953,
+      "recomputed": -0.7227499183962953
+    }
+  ],
+  "failed": [],
+  "n_checks": 71,
+  "n_failed": 0,
+  "prompt_leak_scan": {
+    "listener_prompts_scanned": 192,
+    "n_leaks": 0,
+    "types": []
+  }
+}

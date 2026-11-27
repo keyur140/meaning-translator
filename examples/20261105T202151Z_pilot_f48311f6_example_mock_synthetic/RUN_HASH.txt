@@ -1,0 +1,9 @@
+708a41d70da395b53288a2659d4782ffdd2956c6783ff809befd6186338017db
+
+SHA-256 Merkle root of every file listed in MANIFEST.sha256.
+Verify with: python -m mtrans verify 20261105T202151Z_pilot_f48311f6_example_mock_synthetic
+
+Author: KEYUR SHAILESHKUMAR PATEL
+ORCID: https://orcid.org/0009-0008-5261-043X
+Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher
+Conducted independently; not an official Brunel University London project.

@@ -1,0 +1,8 @@
+runs/
+cache/
+release/
+dist/
+validation/*/worlds/*/llm
+.venv/
+.env
+**/__pycache__

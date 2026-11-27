@@ -1,0 +1,19 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# Minimum versions. The exact versions used in a run are recorded in
+# runs/<run>/inputs/environment.json. requirements-lock.txt lists the versions
+# the test suite passed with.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+PyYAML>=6.0
+requests>=2.31
+pytest>=7

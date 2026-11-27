@@ -1,0 +1,220 @@
+{
+  "checks": {
+    "R_reexecution": [
+      {
+        "check": "identical_results",
+        "statement": "W1 re-run from an empty cache gives byte-identical result files"
+      }
+    ],
+    "S1_h3_error_rates": [
+      {
+        "check": "type1_ok",
+        "statement": "false-positive rate of the H3 test at dz = 0 is at most 0.05 + Monte Carlo error"
+      },
+      {
+        "check": "power_ok",
+        "statement": "power at the SESOI (dz = 0.15) with 500 trials is at least 0.90"
+      }
+    ],
+    "S2_h1_error_rate": [
+      {
+        "check": "type1_ok",
+        "statement": "false-positive rate of the H1 test when the null is exactly true is at most 0.05 + MC error"
+      }
+    ],
+    "W1_planted_gap_good_models": [
+      {
+        "check": "gate_all_pass",
+        "statement": "all 4 models pass the known-answer gate"
+      },
+      {
+        "check": "h1_supported_all",
+        "statement": "H1 is supported in every dataset x domain"
+      },
+      {
+        "check": "p2_manipulation_ok",
+        "statement": "the oracle translator beats no help (precondition P2)"
+      },
+      {
+        "check": "h3_supported",
+        "statement": "H3 verdict is 'supported'"
+      },
+      {
+        "check": "h3_practically_meaningful",
+        "statement": "H3 is called practically meaningful (dz and task success; v0.2.1)"
+      },
+      {
+        "check": "no_leaks",
+        "statement": "the prompt-leak scan finds nothing"
+      },
+      {
+        "check": "selfchecks_ok",
+        "statement": "every independent recomputation agrees"
+      },
+      {
+        "check": "no_collapse",
+        "statement": "no answer set is flagged as collapsed"
+      },
+      {
+        "check": "h4a_not_supported_any",
+        "statement": "(v0.3.0) H4a is NOT supported for any model (models read negative words like people do)"
+      },
+      {
+        "check": "h4b_not_supported_any",
+        "statement": "(v0.3.0, added after the first v0.3.0 run, see docs/ISSUES.md V4) H4b is NOT supported for any model"
+      }
+    ],
+    "W2_no_gap_good_models": [
+      {
+        "check": "gate_all_pass",
+        "statement": "all 4 models pass the known-answer gate"
+      },
+      {
+        "check": "h1_not_supported_any",
+        "statement": "H1 is NOT supported in any dataset x domain"
+      },
+      {
+        "check": "h3_not_supported",
+        "statement": "H3 verdict is NOT 'supported'"
+      },
+      {
+        "check": "h3_not_practically_meaningful",
+        "statement": "H3 is NOT called practically meaningful (added in v0.2.1 after the v0.2.0 finding; decision 14)"
+      },
+      {
+        "check": "no_leaks",
+        "statement": "the prompt-leak scan finds nothing"
+      }
+    ],
+    "W3_models_ignore_translator": [
+      {
+        "check": "gate_none_pass",
+        "statement": "no model passes the gate"
+      },
+      {
+        "check": "gate_note_fails",
+        "statement": "every model fails the note games (accuracy < 50%)"
+      },
+      {
+        "check": "h3_uninformative",
+        "statement": "H3 verdict is 'uninformative'"
+      },
+      {
+        "check": "all_models_h3_null",
+        "statement": "even with all models, the translator shows no benefit (p >= .05)"
+      }
+    ],
+    "W4_collapsed_models": [
+      {
+        "check": "gate_none_pass",
+        "statement": "no model passes the gate"
+      },
+      {
+        "check": "s3_collapse_all",
+        "statement": "listener answers are flagged collapsed for all 4 models"
+      },
+      {
+        "check": "s1_collapse_all",
+        "statement": "Study 1 persona answers are flagged collapsed for all 4 models"
+      },
+      {
+        "check": "s2_collapse_all",
+        "statement": "Study 2 predictions are flagged collapsed for every predictor"
+      },
+      {
+        "check": "h3_uninformative",
+        "statement": "H3 verdict is 'uninformative'"
+      }
+    ],
+    "W5_mixed_models": [
+      {
+        "check": "gate_only_llama",
+        "statement": "only llama3.1-8b passes the gate"
+      },
+      {
+        "check": "primary_only_llama",
+        "statement": "only llama3.1-8b counts in the primary H3 test"
+      },
+      {
+        "check": "s3_collapse_only_gemma",
+        "statement": "listener answers are flagged collapsed for gemma3-12b only"
+      },
+      {
+        "check": "h3_reported",
+        "statement": "H3 is still computed and reported (with its eligible model)"
+      }
+    ],
+    "W6_negation_blind_models": [
+      {
+        "check": "h4a_supported_all",
+        "statement": "(v0.3.0) H4a is supported for all 4 models"
+      },
+      {
+        "check": "h4b_supported_all",
+        "statement": "(v0.3.0) H4b is supported for all 4 models"
+      }
+    ]
+  },
+  "worlds": {
+    "W1_planted_gap_good_models": {
+      "mock_behaviour": {
+        "gemma3-12b": "good",
+        "llama3.1-8b": "good",
+        "olmo2-7b": "good",
+        "qwen3-8b": "good"
+      },
+      "story": "People really differ in what vague words mean, and all four models follow instructions.",
+      "synthetic_world": "gap"
+    },
+    "W2_no_gap_good_models": {
+      "mock_behaviour": {
+        "gemma3-12b": "good",
+        "llama3.1-8b": "good",
+        "olmo2-7b": "good",
+        "qwen3-8b": "good"
+      },
+      "story": "Everyone means (almost) the same thing by each word. There is nothing to find or fix.",
+      "synthetic_world": "no_gap"
+    },
+    "W3_models_ignore_translator": {
+      "mock_behaviour": {
+        "gemma3-12b": "ignores_notes",
+        "llama3.1-8b": "ignores_notes",
+        "olmo2-7b": "ignores_notes",
+        "qwen3-8b": "ignores_notes"
+      },
+      "story": "People differ, but every model ignores the translator's note.",
+      "synthetic_world": "gap"
+    },
+    "W4_collapsed_models": {
+      "mock_behaviour": {
+        "gemma3-12b": "collapse",
+        "llama3.1-8b": "collapse",
+        "olmo2-7b": "collapse",
+        "qwen3-8b": "collapse"
+      },
+      "story": "Every model gives the same answer to everything (like the AI judge in the music study).",
+      "synthetic_world": "gap"
+    },
+    "W5_mixed_models": {
+      "mock_behaviour": {
+        "gemma3-12b": "collapse",
+        "llama3.1-8b": "good",
+        "olmo2-7b": "noisy",
+        "qwen3-8b": "ignores_notes"
+      },
+      "story": "One good model, one that ignores the note, one collapsed, one very noisy.",
+      "synthetic_world": "gap"
+    },
+    "W6_negation_blind_models": {
+      "mock_behaviour": {
+        "gemma3-12b": "negation_blind",
+        "llama3.1-8b": "negation_blind",
+        "olmo2-7b": "negation_blind",
+        "qwen3-8b": "negation_blind"
+      },
+      "story": "(v0.3.0, H4) Every model reads negative words such as 'probably not' as if they were positive, and more so as a persona.",
+      "synthetic_world": "gap"
+    }
+  }
+}

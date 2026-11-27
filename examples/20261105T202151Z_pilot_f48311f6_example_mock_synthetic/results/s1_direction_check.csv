@@ -1,0 +1,5 @@
+model_id,domain,n_pairs,share_correct_order,pass_rate_required,passed
+gemma3-12b,probability,64,1.0,0.9,True
+llama3.1-8b,probability,64,1.0,0.9,True
+olmo2-7b,probability,64,1.0,0.9,True
+qwen3-8b,probability,64,1.0,0.9,True

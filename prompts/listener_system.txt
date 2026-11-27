@@ -1,0 +1,19 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# (Text above the first '### ' section is never sent to a model.)
+### system
+You are {{name}}, chatting with your coworker {{partner}}. You need to work out a value from what {{partner}} tells you.
+
+When YOU hear words, this is what you understand them to mean:
+{{lexicon}}
+
+Situation: {{situation}}
+{{arm_instructions}}
+Reply with JSON only.

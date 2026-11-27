@@ -1,0 +1,1577 @@
+[
+  {
+    "domain": "probability",
+    "expected": 70.0,
+    "game_id": "G000",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 40.0,
+      "almost certainly": 90.0,
+      "almost no chance": 10.0,
+      "better than even": 60.0,
+      "chances are slight": 20.0,
+      "highly likely": 85.0,
+      "highly unlikely": 10.0,
+      "improbable": 20.0,
+      "likely": 70.0,
+      "little chance": 20.0,
+      "probable": 60.0,
+      "probably": 75.0,
+      "probably not": 30.0,
+      "unlikely": 20.0,
+      "very good chance": 70.0,
+      "we believe": 70.0,
+      "we doubt": 20.0
+    },
+    "topic": "the server migration finishes without problems",
+    "word": "very good chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 12.286,
+    "game_id": "G001",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 5.187,
+      "a few": 0.914,
+      "a lot": 15.057,
+      "dozens": 12.286,
+      "fractions of": 0.609,
+      "hundreds of": 77.047,
+      "many": 9.428,
+      "scores of": 29.841,
+      "several": 3.129,
+      "some": 1.178
+    },
+    "topic": "emails still to answer",
+    "word": "dozens"
+  },
+  {
+    "domain": "probability",
+    "expected": 65.0,
+    "game_id": "G002",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 60.0,
+      "almost certainly": 100.0,
+      "almost no chance": 10.0,
+      "better than even": 60.0,
+      "chances are slight": 15.0,
+      "highly likely": 95.0,
+      "highly unlikely": -0.0,
+      "improbable": 20.0,
+      "likely": 80.0,
+      "little chance": 5.0,
+      "probable": 80.0,
+      "probably": 95.0,
+      "probably not": 15.0,
+      "unlikely": 5.0,
+      "very good chance": 90.0,
+      "we believe": 65.0,
+      "we doubt": 20.0
+    },
+    "topic": "it rains during the team picnic",
+    "word": "we believe"
+  },
+  {
+    "domain": "quantity",
+    "expected": 0.408,
+    "game_id": "G003",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 1.514,
+      "a few": 2.344,
+      "a lot": 39.856,
+      "dozens": 20.4,
+      "fractions of": 0.408,
+      "hundreds of": 690.469,
+      "many": 24.358,
+      "scores of": 91.384,
+      "several": 9.525,
+      "some": 2.066
+    },
+    "topic": "customer complaints this week",
+    "word": "fractions of"
+  },
+  {
+    "domain": "probability",
+    "expected": 50.0,
+    "game_id": "G004",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 100.0,
+      "almost no chance": 0.0,
+      "better than even": 65.0,
+      "chances are slight": 10.0,
+      "highly likely": 90.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 65.0,
+      "little chance": 0.0,
+      "probable": 60.0,
+      "probably": 75.0,
+      "probably not": 25.0,
+      "unlikely": 5.0,
+      "very good chance": 80.0,
+      "we believe": 60.0,
+      "we doubt": 10.0
+    },
+    "topic": "the bug is fixed before the release",
+    "word": "about even"
+  },
+  {
+    "domain": "quantity",
+    "expected": 145.174,
+    "game_id": "G005",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 0.879,
+      "a few": 0.829,
+      "a lot": 9.455,
+      "dozens": 8.874,
+      "fractions of": 0.116,
+      "hundreds of": 145.174,
+      "many": 11.193,
+      "scores of": 14.853,
+      "several": 1.241,
+      "some": 2.154
+    },
+    "topic": "customer complaints this week",
+    "word": "hundreds of"
+  },
+  {
+    "domain": "probability",
+    "expected": 45.0,
+    "game_id": "G006",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 100.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 5.0,
+      "highly likely": 85.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 70.0,
+      "little chance": 5.0,
+      "probable": 75.0,
+      "probably": 80.0,
+      "probably not": 20.0,
+      "unlikely": 30.0,
+      "very good chance": 75.0,
+      "we believe": 70.0,
+      "we doubt": 15.0
+    },
+    "topic": "the new hire accepts the offer",
+    "word": "about even"
+  },
+  {
+    "domain": "quantity",
+    "expected": 4.317,
+    "game_id": "G007",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 1.388,
+      "a few": 3.542,
+      "a lot": 23.505,
+      "dozens": 75.779,
+      "fractions of": 0.391,
+      "hundreds of": 738.848,
+      "many": 30.589,
+      "scores of": 43.574,
+      "several": 4.317,
+      "some": 3.267
+    },
+    "topic": "chairs needed for the event",
+    "word": "several"
+  },
+  {
+    "domain": "probability",
+    "expected": 20.0,
+    "game_id": "G008",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 90.0,
+      "almost no chance": 15.0,
+      "better than even": 60.0,
+      "chances are slight": 15.0,
+      "highly likely": 80.0,
+      "highly unlikely": 10.0,
+      "improbable": 30.0,
+      "likely": 65.0,
+      "little chance": 10.0,
+      "probable": 65.0,
+      "probably": 60.0,
+      "probably not": 30.0,
+      "unlikely": 20.0,
+      "very good chance": 70.0,
+      "we believe": 65.0,
+      "we doubt": 25.0
+    },
+    "topic": "the bug is fixed before the release",
+    "word": "unlikely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 2.04,
+    "game_id": "G009",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 2.04,
+      "a few": 2.24,
+      "a lot": 24.668,
+      "dozens": 19.165,
+      "fractions of": 0.109,
+      "hundreds of": 405.042,
+      "many": 10.628,
+      "scores of": 58.222,
+      "several": 8.114,
+      "some": 2.132
+    },
+    "topic": "slides in the presentation",
+    "word": "a couple"
+  },
+  {
+    "domain": "probability",
+    "expected": 70.0,
+    "game_id": "G010",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 80.0,
+      "almost no chance": 15.0,
+      "better than even": 70.0,
+      "chances are slight": 20.0,
+      "highly likely": 90.0,
+      "highly unlikely": 30.0,
+      "improbable": 30.0,
+      "likely": 80.0,
+      "little chance": 25.0,
+      "probable": 70.0,
+      "probably": 65.0,
+      "probably not": 30.0,
+      "unlikely": 30.0,
+      "very good chance": 80.0,
+      "we believe": 65.0,
+      "we doubt": 30.0
+    },
+    "topic": "the shipment arrives on time",
+    "word": "better than even"
+  },
+  {
+    "domain": "quantity",
+    "expected": 44.021,
+    "game_id": "G011",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 1.01,
+      "a few": 1.655,
+      "a lot": 36.036,
+      "dozens": 44.021,
+      "fractions of": 0.36,
+      "hundreds of": 187.115,
+      "many": 18.568,
+      "scores of": 61.335,
+      "several": 3.274,
+      "some": 4.066
+    },
+    "topic": "pages in the report",
+    "word": "dozens"
+  },
+  {
+    "domain": "probability",
+    "expected": 15.0,
+    "game_id": "G012",
+    "kind": "dictionary",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 95.0,
+      "almost no chance": 0.0,
+      "better than even": 60.0,
+      "chances are slight": 5.0,
+      "highly likely": 95.0,
+      "highly unlikely": 5.0,
+      "improbable": 15.0,
+      "likely": 80.0,
+      "little chance": 10.0,
+      "probable": 70.0,
+      "probably": 75.0,
+      "probably not": 30.0,
+      "unlikely": 20.0,
+      "very good chance": 90.0,
+      "we believe": 75.0,
+      "we doubt": 30.0
+    },
+    "topic": "the shipment arrives on time",
+    "word": "improbable"
+  },
+  {
+    "domain": "quantity",
+    "expected": 79.034,
+    "game_id": "G013",
+    "kind": "dictionary",
+    "lexicon": {
+      "a couple": 1.99,
+      "a few": 2.507,
+      "a lot": 79.034,
+      "dozens": 28.717,
+      "fractions of": 0.861,
+      "hundreds of": 177.97,
+      "many": 26.807,
+      "scores of": 82.59,
+      "several": 12.531,
+      "some": 6.226
+    },
+    "topic": "bugs left in the release",
+    "word": "a lot"
+  },
+  {
+    "domain": "probability",
+    "expected": 51.0,
+    "game_id": "G014",
+    "kind": "note",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 80.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 15.0,
+      "highly likely": 85.0,
+      "highly unlikely": 10.0,
+      "improbable": 15.0,
+      "likely": 70.0,
+      "little chance": 20.0,
+      "probable": 65.0,
+      "probably": 65.0,
+      "probably not": 25.0,
+      "unlikely": 15.0,
+      "very good chance": 75.0,
+      "we believe": 60.0,
+      "we doubt": 30.0
+    },
+    "note_value": 51.0,
+    "topic": "the server migration finishes without problems",
+    "word": "probably"
+  },
+  {
+    "domain": "quantity",
+    "expected": 1.98,
+    "game_id": "G015",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 0.724,
+      "a few": 1.013,
+      "a lot": 20.947,
+      "dozens": 23.224,
+      "fractions of": 0.3,
+      "hundreds of": 104.994,
+      "many": 17.04,
+      "scores of": 29.905,
+      "several": 3.428,
+      "some": 3.221
+    },
+    "note_value": 1.98,
+    "topic": "tasks left on the board",
+    "word": "a couple"
+  },
+  {
+    "domain": "probability",
+    "expected": 78.0,
+    "game_id": "G016",
+    "kind": "note",
+    "lexicon": {
+      "about even": 40.0,
+      "almost certainly": 100.0,
+      "almost no chance": 0.0,
+      "better than even": 60.0,
+      "chances are slight": 0.0,
+      "highly likely": 90.0,
+      "highly unlikely": 0.0,
+      "improbable": 5.0,
+      "likely": 60.0,
+      "little chance": 5.0,
+      "probable": 75.0,
+      "probably": 70.0,
+      "probably not": 20.0,
+      "unlikely": 10.0,
+      "very good chance": 85.0,
+      "we believe": 65.0,
+      "we doubt": 15.0
+    },
+    "note_value": 78.0,
+    "topic": "the client signs the contract this week",
+    "word": "likely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 12.4,
+    "game_id": "G017",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 2.733,
+      "a few": 2.308,
+      "a lot": 16.128,
+      "dozens": 57.072,
+      "fractions of": 0.275,
+      "hundreds of": 138.035,
+      "many": 49.722,
+      "scores of": 52.897,
+      "several": 4.437,
+      "some": 5.879
+    },
+    "note_value": 12.4,
+    "topic": "pages in the report",
+    "word": "several"
+  },
+  {
+    "domain": "probability",
+    "expected": 84.0,
+    "game_id": "G018",
+    "kind": "note",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 100.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 0.0,
+      "highly likely": 100.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 80.0,
+      "little chance": 10.0,
+      "probable": 70.0,
+      "probably": 80.0,
+      "probably not": 25.0,
+      "unlikely": 15.0,
+      "very good chance": 90.0,
+      "we believe": 95.0,
+      "we doubt": 15.0
+    },
+    "note_value": 84.0,
+    "topic": "it rains during the team picnic",
+    "word": "almost certainly"
+  },
+  {
+    "domain": "quantity",
+    "expected": 1.68,
+    "game_id": "G019",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 4.452,
+      "a few": 7.575,
+      "a lot": 62.588,
+      "dozens": 51.932,
+      "fractions of": 3.943,
+      "hundreds of": 405.922,
+      "many": 47.963,
+      "scores of": 72.106,
+      "several": 18.96,
+      "some": 3.901
+    },
+    "note_value": 1.68,
+    "topic": "meetings on my calendar tomorrow",
+    "word": "some"
+  },
+  {
+    "domain": "probability",
+    "expected": 20.0,
+    "game_id": "G020",
+    "kind": "note",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 100.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 5.0,
+      "highly likely": 90.0,
+      "highly unlikely": 5.0,
+      "improbable": 5.0,
+      "likely": 70.0,
+      "little chance": 0.0,
+      "probable": 75.0,
+      "probably": 70.0,
+      "probably not": 20.0,
+      "unlikely": 15.0,
+      "very good chance": 90.0,
+      "we believe": 70.0,
+      "we doubt": 20.0
+    },
+    "note_value": 20.0,
+    "topic": "the new hire accepts the offer",
+    "word": "almost no chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 12.1,
+    "game_id": "G021",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 1.01,
+      "a few": 1.655,
+      "a lot": 36.036,
+      "dozens": 44.021,
+      "fractions of": 0.36,
+      "hundreds of": 187.115,
+      "many": 18.568,
+      "scores of": 61.335,
+      "several": 3.274,
+      "some": 4.066
+    },
+    "note_value": 12.1,
+    "topic": "slides in the presentation",
+    "word": "dozens"
+  },
+  {
+    "domain": "probability",
+    "expected": 74.0,
+    "game_id": "G022",
+    "kind": "note",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 80.0,
+      "almost no chance": 15.0,
+      "better than even": 70.0,
+      "chances are slight": 20.0,
+      "highly likely": 90.0,
+      "highly unlikely": 30.0,
+      "improbable": 30.0,
+      "likely": 80.0,
+      "little chance": 25.0,
+      "probable": 70.0,
+      "probably": 65.0,
+      "probably not": 30.0,
+      "unlikely": 30.0,
+      "very good chance": 80.0,
+      "we believe": 65.0,
+      "we doubt": 30.0
+    },
+    "note_value": 74.0,
+    "topic": "the demo works on the first try",
+    "word": "about even"
+  },
+  {
+    "domain": "quantity",
+    "expected": 97.2,
+    "game_id": "G023",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 3.794,
+      "a few": 2.011,
+      "a lot": 49.373,
+      "dozens": 28.198,
+      "fractions of": 0.371,
+      "hundreds of": 234.785,
+      "many": 23.363,
+      "scores of": 152.277,
+      "several": 10.169,
+      "some": 1.745
+    },
+    "note_value": 97.2,
+    "topic": "chairs needed for the event",
+    "word": "dozens"
+  },
+  {
+    "domain": "probability",
+    "expected": 36.0,
+    "game_id": "G024",
+    "kind": "note",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 95.0,
+      "almost no chance": 5.0,
+      "better than even": 55.0,
+      "chances are slight": 10.0,
+      "highly likely": 100.0,
+      "highly unlikely": 5.0,
+      "improbable": 25.0,
+      "likely": 65.0,
+      "little chance": 15.0,
+      "probable": 75.0,
+      "probably": 65.0,
+      "probably not": 30.0,
+      "unlikely": 25.0,
+      "very good chance": 70.0,
+      "we believe": 80.0,
+      "we doubt": 20.0
+    },
+    "note_value": 36.0,
+    "topic": "the demo works on the first try",
+    "word": "better than even"
+  },
+  {
+    "domain": "quantity",
+    "expected": 1.04,
+    "game_id": "G025",
+    "kind": "note",
+    "lexicon": {
+      "a couple": 3.556,
+      "a few": 4.267,
+      "a lot": 29.168,
+      "dozens": 41.161,
+      "fractions of": 0.609,
+      "hundreds of": 93.075,
+      "many": 48.321,
+      "scores of": 32.831,
+      "several": 5.102,
+      "some": 3.611
+    },
+    "note_value": 1.04,
+    "topic": "people who will come to the workshop",
+    "word": "several"
+  },
+  {
+    "domain": "probability",
+    "expected": 73.0,
+    "game_id": "G026",
+    "kind": "note",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 90.0,
+      "almost no chance": 10.0,
+      "better than even": 65.0,
+      "chances are slight": 10.0,
+      "highly likely": 80.0,
+      "highly unlikely": 15.0,
+      "improbable": 30.0,
+      "likely": 70.0,
+      "little chance": 20.0,
+      "probable": 75.0,
+      "probably": 60.0,
+      "probably not": 35.0,
+      "unlikely": 25.0,
+      "very good chance": 80.0,
+      "we believe": 65.0,
+      "we doubt": 25.0
+    },
+    "note_value": 73.0,
+    "topic": "it rains during the team picnic",
+    "word": "almost certainly"
+  },
+  {
+    "domain": "probability",
+    "expected": 95.0,
+    "game_id": "G027",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 100.0,
+      "almost no chance": 10.0,
+      "better than even": 65.0,
+      "chances are slight": 15.0,
+      "highly likely": 95.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 75.0,
+      "little chance": 15.0,
+      "probable": 70.0,
+      "probably": 75.0,
+      "probably not": 30.0,
+      "unlikely": 25.0,
+      "very good chance": 85.0,
+      "we believe": 70.0,
+      "we doubt": 20.0
+    },
+    "topic": "the meeting gets moved",
+    "word": "highly likely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 0.285,
+    "game_id": "G028",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 1.006,
+      "a few": 1.971,
+      "a lot": 29.338,
+      "dozens": 6.671,
+      "fractions of": 0.285,
+      "hundreds of": 53.225,
+      "many": 6.648,
+      "scores of": 18.099,
+      "several": 2.697,
+      "some": 5.261
+    },
+    "topic": "boxes we need to order",
+    "word": "fractions of"
+  },
+  {
+    "domain": "probability",
+    "expected": 5.0,
+    "game_id": "G029",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 100.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 5.0,
+      "highly likely": 85.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 70.0,
+      "little chance": 5.0,
+      "probable": 75.0,
+      "probably": 80.0,
+      "probably not": 20.0,
+      "unlikely": 30.0,
+      "very good chance": 75.0,
+      "we believe": 70.0,
+      "we doubt": 15.0
+    },
+    "topic": "the new hire accepts the offer",
+    "word": "little chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 49.373,
+    "game_id": "G030",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 3.794,
+      "a few": 2.011,
+      "a lot": 49.373,
+      "dozens": 28.198,
+      "fractions of": 0.371,
+      "hundreds of": 234.785,
+      "many": 23.363,
+      "scores of": 152.277,
+      "several": 10.169,
+      "some": 1.745
+    },
+    "topic": "slides in the presentation",
+    "word": "a lot"
+  },
+  {
+    "domain": "probability",
+    "expected": 10.0,
+    "game_id": "G031",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 100.0,
+      "almost no chance": 5.0,
+      "better than even": 60.0,
+      "chances are slight": 0.0,
+      "highly likely": 100.0,
+      "highly unlikely": 0.0,
+      "improbable": 10.0,
+      "likely": 80.0,
+      "little chance": 10.0,
+      "probable": 70.0,
+      "probably": 80.0,
+      "probably not": 25.0,
+      "unlikely": 15.0,
+      "very good chance": 90.0,
+      "we believe": 95.0,
+      "we doubt": 15.0
+    },
+    "topic": "the client signs the contract this week",
+    "word": "little chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 93.075,
+    "game_id": "G032",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 3.556,
+      "a few": 4.267,
+      "a lot": 29.168,
+      "dozens": 41.161,
+      "fractions of": 0.609,
+      "hundreds of": 93.075,
+      "many": 48.321,
+      "scores of": 32.831,
+      "several": 5.102,
+      "some": 3.611
+    },
+    "topic": "emails still to answer",
+    "word": "hundreds of"
+  },
+  {
+    "domain": "probability",
+    "expected": 65.0,
+    "game_id": "G033",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 95.0,
+      "almost no chance": 5.0,
+      "better than even": 55.0,
+      "chances are slight": 10.0,
+      "highly likely": 100.0,
+      "highly unlikely": 5.0,
+      "improbable": 25.0,
+      "likely": 65.0,
+      "little chance": 15.0,
+      "probable": 75.0,
+      "probably": 65.0,
+      "probably not": 30.0,
+      "unlikely": 25.0,
+      "very good chance": 70.0,
+      "we believe": 80.0,
+      "we doubt": 20.0
+    },
+    "topic": "the new hire accepts the offer",
+    "word": "likely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 18.568,
+    "game_id": "G034",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 2.091,
+      "a few": 13.826,
+      "a lot": 112.249,
+      "dozens": 188.872,
+      "fractions of": 0.597,
+      "hundreds of": 1182.592,
+      "many": 104.725,
+      "scores of": 174.756,
+      "several": 18.568,
+      "some": 19.453
+    },
+    "topic": "people who will come to the workshop",
+    "word": "several"
+  },
+  {
+    "domain": "probability",
+    "expected": 85.0,
+    "game_id": "G035",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 100.0,
+      "almost no chance": 0.0,
+      "better than even": 60.0,
+      "chances are slight": 15.0,
+      "highly likely": 100.0,
+      "highly unlikely": 15.0,
+      "improbable": 10.0,
+      "likely": 80.0,
+      "little chance": 15.0,
+      "probable": 85.0,
+      "probably": 90.0,
+      "probably not": 25.0,
+      "unlikely": 10.0,
+      "very good chance": 80.0,
+      "we believe": 80.0,
+      "we doubt": 25.0
+    },
+    "topic": "the demo works on the first try",
+    "word": "probable"
+  },
+  {
+    "domain": "quantity",
+    "expected": 187.115,
+    "game_id": "G036",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 1.01,
+      "a few": 1.655,
+      "a lot": 36.036,
+      "dozens": 44.021,
+      "fractions of": 0.36,
+      "hundreds of": 187.115,
+      "many": 18.568,
+      "scores of": 61.335,
+      "several": 3.274,
+      "some": 4.066
+    },
+    "topic": "tasks left on the board",
+    "word": "hundreds of"
+  },
+  {
+    "domain": "probability",
+    "expected": 20.0,
+    "game_id": "G037",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 100.0,
+      "almost no chance": 15.0,
+      "better than even": 65.0,
+      "chances are slight": 10.0,
+      "highly likely": 100.0,
+      "highly unlikely": 10.0,
+      "improbable": 5.0,
+      "likely": 65.0,
+      "little chance": 5.0,
+      "probable": 75.0,
+      "probably": 75.0,
+      "probably not": 15.0,
+      "unlikely": 15.0,
+      "very good chance": 80.0,
+      "we believe": 80.0,
+      "we doubt": 20.0
+    },
+    "topic": "the supplier lowers the price",
+    "word": "we doubt"
+  },
+  {
+    "domain": "quantity",
+    "expected": 3.428,
+    "game_id": "G038",
+    "kind": "speaker",
+    "lexicon": {
+      "a couple": 0.724,
+      "a few": 1.013,
+      "a lot": 20.947,
+      "dozens": 23.224,
+      "fractions of": 0.3,
+      "hundreds of": 104.994,
+      "many": 17.04,
+      "scores of": 29.905,
+      "several": 3.428,
+      "some": 3.221
+    },
+    "topic": "customer complaints this week",
+    "word": "several"
+  },
+  {
+    "domain": "probability",
+    "expected": 65.0,
+    "game_id": "G039",
+    "kind": "speaker",
+    "lexicon": {
+      "about even": 50.0,
+      "almost certainly": 85.0,
+      "almost no chance": 10.0,
+      "better than even": 60.0,
+      "chances are slight": 25.0,
+      "highly likely": 70.0,
+      "highly unlikely": 15.0,
+      "improbable": 25.0,
+      "likely": 70.0,
+      "little chance": 10.0,
+      "probable": 75.0,
+      "probably": 65.0,
+      "probably not": 30.0,
+      "unlikely": 25.0,
+      "very good chance": 80.0,
+      "we believe": 75.0,
+      "we doubt": 35.0
+    },
+    "topic": "the budget gets approved",
+    "word": "probably"
+  },
+  {
+    "domain": "probability",
+    "expected": 70.0,
+    "game_id": "E000",
+    "history": [
+      {
+        "text": "About whether the meeting gets moved: \"better than even\".",
+        "value": 60.0,
+        "word": "better than even"
+      },
+      {
+        "text": "About whether it rains during the team picnic: \"highly unlikely\".",
+        "value": 10.0,
+        "word": "highly unlikely"
+      },
+      {
+        "text": "About whether the bug is fixed before the release: \"improbable\".",
+        "value": 20.0,
+        "word": "improbable"
+      },
+      {
+        "text": "About whether the supplier lowers the price: \"likely\".",
+        "value": 70.0,
+        "word": "likely"
+      },
+      {
+        "text": "About whether the shipment arrives on time: \"little chance\".",
+        "value": 20.0,
+        "word": "little chance"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "about even": 40.0,
+      "almost certainly": 90.0,
+      "almost no chance": 10.0,
+      "better than even": 60.0,
+      "chances are slight": 20.0,
+      "highly likely": 85.0,
+      "highly unlikely": 10.0,
+      "improbable": 20.0,
+      "likely": 70.0,
+      "little chance": 20.0,
+      "probable": 60.0,
+      "probably": 75.0,
+      "probably not": 30.0,
+      "unlikely": 20.0,
+      "very good chance": 70.0,
+      "we believe": 70.0,
+      "we doubt": 20.0
+    },
+    "observed": {
+      "better than even": 60.0,
+      "highly unlikely": 10.0,
+      "improbable": 20.0,
+      "likely": 70.0,
+      "little chance": 20.0
+    },
+    "targets": [
+      "about even",
+      "likely",
+      "probably"
+    ],
+    "word": "likely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 38.203,
+    "game_id": "E001",
+    "history": [
+      {
+        "text": "About the number of people who will come to the workshop: \"a couple\".",
+        "value": 1.377,
+        "word": "a couple"
+      },
+      {
+        "text": "About the number of boxes we need to order: \"a few\".",
+        "value": 5.528,
+        "word": "a few"
+      },
+      {
+        "text": "About the number of pages in the report: \"a lot\".",
+        "value": 38.203,
+        "word": "a lot"
+      },
+      {
+        "text": "About the number of customer complaints this week: \"many\".",
+        "value": 28.015,
+        "word": "many"
+      },
+      {
+        "text": "About the number of meetings on my calendar tomorrow: \"some\".",
+        "value": 3.028,
+        "word": "some"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "a couple": 1.377,
+      "a few": 5.528,
+      "a lot": 38.203,
+      "dozens": 46.682,
+      "fractions of": 0.172,
+      "hundreds of": 731.358,
+      "many": 28.015,
+      "scores of": 66.539,
+      "several": 6.968,
+      "some": 3.028
+    },
+    "observed": {
+      "a couple": 1.377,
+      "a few": 5.528,
+      "a lot": 38.203,
+      "many": 28.015,
+      "some": 3.028
+    },
+    "targets": [
+      "a lot",
+      "fractions of",
+      "hundreds of"
+    ],
+    "word": "a lot"
+  },
+  {
+    "domain": "probability",
+    "expected": 5.0,
+    "game_id": "E002",
+    "history": [
+      {
+        "text": "About whether the new hire accepts the offer: \"almost certainly\".",
+        "value": 100.0,
+        "word": "almost certainly"
+      },
+      {
+        "text": "About whether the client signs the contract this week: \"chances are slight\".",
+        "value": 0.0,
+        "word": "chances are slight"
+      },
+      {
+        "text": "About whether the shipment arrives on time: \"probably\".",
+        "value": 75.0,
+        "word": "probably"
+      },
+      {
+        "text": "About whether the meeting gets moved: \"unlikely\".",
+        "value": 5.0,
+        "word": "unlikely"
+      },
+      {
+        "text": "About whether the server migration finishes without problems: \"we believe\".",
+        "value": 65.0,
+        "word": "we believe"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 100.0,
+      "almost no chance": -0.0,
+      "better than even": 60.0,
+      "chances are slight": 0.0,
+      "highly likely": 90.0,
+      "highly unlikely": 0.0,
+      "improbable": 0.0,
+      "likely": 60.0,
+      "little chance": 5.0,
+      "probable": 60.0,
+      "probably": 75.0,
+      "probably not": 20.0,
+      "unlikely": 5.0,
+      "very good chance": 90.0,
+      "we believe": 65.0,
+      "we doubt": 15.0
+    },
+    "observed": {
+      "almost certainly": 100.0,
+      "chances are slight": 0.0,
+      "probably": 75.0,
+      "unlikely": 5.0,
+      "we believe": 65.0
+    },
+    "targets": [
+      "almost no chance",
+      "probably not",
+      "unlikely"
+    ],
+    "word": "unlikely"
+  },
+  {
+    "domain": "quantity",
+    "expected": 72.369,
+    "game_id": "E003",
+    "history": [
+      {
+        "text": "About the number of tasks left on the board: \"a couple\".",
+        "value": 1.346,
+        "word": "a couple"
+      },
+      {
+        "text": "About the number of chairs needed for the event: \"a lot\".",
+        "value": 25.571,
+        "word": "a lot"
+      },
+      {
+        "text": "About the number of customer complaints this week: \"hundreds of\".",
+        "value": 762.683,
+        "word": "hundreds of"
+      },
+      {
+        "text": "About the number of boxes we need to order: \"many\".",
+        "value": 19.666,
+        "word": "many"
+      },
+      {
+        "text": "About the number of emails still to answer: \"scores of\".",
+        "value": 72.369,
+        "word": "scores of"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "a couple": 1.346,
+      "a few": 0.686,
+      "a lot": 25.571,
+      "dozens": 34.538,
+      "fractions of": 0.136,
+      "hundreds of": 762.683,
+      "many": 19.666,
+      "scores of": 72.369,
+      "several": 1.975,
+      "some": 4.304
+    },
+    "observed": {
+      "a couple": 1.346,
+      "a lot": 25.571,
+      "hundreds of": 762.683,
+      "many": 19.666,
+      "scores of": 72.369
+    },
+    "targets": [
+      "a few",
+      "fractions of",
+      "scores of"
+    ],
+    "word": "scores of"
+  },
+  {
+    "domain": "probability",
+    "expected": 10.0,
+    "game_id": "E004",
+    "history": [
+      {
+        "text": "About whether the bug is fixed before the release: \"chances are slight\".",
+        "value": 5.0,
+        "word": "chances are slight"
+      },
+      {
+        "text": "About whether the meeting gets moved: \"highly unlikely\".",
+        "value": 15.0,
+        "word": "highly unlikely"
+      },
+      {
+        "text": "About whether the demo works on the first try: \"improbable\".",
+        "value": 10.0,
+        "word": "improbable"
+      },
+      {
+        "text": "About whether the server migration finishes without problems: \"little chance\".",
+        "value": 10.0,
+        "word": "little chance"
+      },
+      {
+        "text": "About whether the budget gets approved: \"probably\".",
+        "value": 65.0,
+        "word": "probably"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "about even": 45.0,
+      "almost certainly": 100.0,
+      "almost no chance": 15.0,
+      "better than even": 55.0,
+      "chances are slight": 5.0,
+      "highly likely": 85.0,
+      "highly unlikely": 15.0,
+      "improbable": 10.0,
+      "likely": 70.0,
+      "little chance": 10.0,
+      "probable": 70.0,
+      "probably": 65.0,
+      "probably not": 25.0,
+      "unlikely": 25.0,
+      "very good chance": 85.0,
+      "we believe": 70.0,
+      "we doubt": 20.0
+    },
+    "observed": {
+      "chances are slight": 5.0,
+      "highly unlikely": 15.0,
+      "improbable": 10.0,
+      "little chance": 10.0,
+      "probably": 65.0
+    },
+    "targets": [
+      "highly likely",
+      "little chance",
+      "probably not"
+    ],
+    "word": "little chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 3.542,
+    "game_id": "E005",
+    "history": [
+      {
+        "text": "About the number of tasks left on the board: \"a couple\".",
+        "value": 1.388,
+        "word": "a couple"
+      },
+      {
+        "text": "About the number of people who will come to the workshop: \"a few\".",
+        "value": 3.542,
+        "word": "a few"
+      },
+      {
+        "text": "About the number of customer complaints this week: \"a lot\".",
+        "value": 23.505,
+        "word": "a lot"
+      },
+      {
+        "text": "About the number of pages in the report: \"hundreds of\".",
+        "value": 738.848,
+        "word": "hundreds of"
+      },
+      {
+        "text": "About the number of meetings on my calendar tomorrow: \"several\".",
+        "value": 4.317,
+        "word": "several"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "a couple": 1.388,
+      "a few": 3.542,
+      "a lot": 23.505,
+      "dozens": 75.779,
+      "fractions of": 0.391,
+      "hundreds of": 738.848,
+      "many": 30.589,
+      "scores of": 43.574,
+      "several": 4.317,
+      "some": 3.267
+    },
+    "observed": {
+      "a couple": 1.388,
+      "a few": 3.542,
+      "a lot": 23.505,
+      "hundreds of": 738.848,
+      "several": 4.317
+    },
+    "targets": [
+      "a few",
+      "dozens",
+      "many"
+    ],
+    "word": "a few"
+  },
+  {
+    "domain": "probability",
+    "expected": 35.0,
+    "game_id": "E006",
+    "history": [
+      {
+        "text": "About whether it rains during the team picnic: \"about even\".",
+        "value": 55.0,
+        "word": "about even"
+      },
+      {
+        "text": "About whether the demo works on the first try: \"little chance\".",
+        "value": 20.0,
+        "word": "little chance"
+      },
+      {
+        "text": "About whether the client signs the contract this week: \"probably\".",
+        "value": 60.0,
+        "word": "probably"
+      },
+      {
+        "text": "About whether the supplier lowers the price: \"probably not\".",
+        "value": 35.0,
+        "word": "probably not"
+      },
+      {
+        "text": "About whether the meeting gets moved: \"very good chance\".",
+        "value": 75.0,
+        "word": "very good chance"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 80.0,
+      "almost no chance": 15.0,
+      "better than even": 55.0,
+      "chances are slight": 30.0,
+      "highly likely": 85.0,
+      "highly unlikely": 30.0,
+      "improbable": 30.0,
+      "likely": 55.0,
+      "little chance": 20.0,
+      "probable": 70.0,
+      "probably": 60.0,
+      "probably not": 35.0,
+      "unlikely": 40.0,
+      "very good chance": 75.0,
+      "we believe": 70.0,
+      "we doubt": 25.0
+    },
+    "observed": {
+      "about even": 55.0,
+      "little chance": 20.0,
+      "probably": 60.0,
+      "probably not": 35.0,
+      "very good chance": 75.0
+    },
+    "targets": [
+      "highly unlikely",
+      "probable",
+      "probably not"
+    ],
+    "word": "probably not"
+  },
+  {
+    "domain": "quantity",
+    "expected": 13.195,
+    "game_id": "E007",
+    "history": [
+      {
+        "text": "About the number of bugs left in the release: \"a couple\".",
+        "value": 2.382,
+        "word": "a couple"
+      },
+      {
+        "text": "About the number of slides in the presentation: \"dozens\".",
+        "value": 35.043,
+        "word": "dozens"
+      },
+      {
+        "text": "About the number of pages in the report: \"fractions of\".",
+        "value": 0.237,
+        "word": "fractions of"
+      },
+      {
+        "text": "About the number of customer complaints this week: \"many\".",
+        "value": 13.195,
+        "word": "many"
+      },
+      {
+        "text": "About the number of emails still to answer: \"scores of\".",
+        "value": 58.465,
+        "word": "scores of"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "a couple": 2.382,
+      "a few": 1.476,
+      "a lot": 31.975,
+      "dozens": 35.043,
+      "fractions of": 0.237,
+      "hundreds of": 93.159,
+      "many": 13.195,
+      "scores of": 58.465,
+      "several": 1.917,
+      "some": 2.949
+    },
+    "observed": {
+      "a couple": 2.382,
+      "dozens": 35.043,
+      "fractions of": 0.237,
+      "many": 13.195,
+      "scores of": 58.465
+    },
+    "targets": [
+      "a few",
+      "a lot",
+      "many"
+    ],
+    "word": "many"
+  },
+  {
+    "domain": "probability",
+    "expected": 0.0,
+    "game_id": "E008",
+    "history": [
+      {
+        "text": "About whether the demo works on the first try: \"almost certainly\".",
+        "value": 100.0,
+        "word": "almost certainly"
+      },
+      {
+        "text": "About whether the meeting gets moved: \"almost no chance\".",
+        "value": 0.0,
+        "word": "almost no chance"
+      },
+      {
+        "text": "About whether the server migration finishes without problems: \"highly unlikely\".",
+        "value": 15.0,
+        "word": "highly unlikely"
+      },
+      {
+        "text": "About whether the new hire accepts the offer: \"little chance\".",
+        "value": 15.0,
+        "word": "little chance"
+      },
+      {
+        "text": "About whether the supplier lowers the price: \"unlikely\".",
+        "value": 10.0,
+        "word": "unlikely"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "about even": 55.0,
+      "almost certainly": 100.0,
+      "almost no chance": 0.0,
+      "better than even": 60.0,
+      "chances are slight": 15.0,
+      "highly likely": 100.0,
+      "highly unlikely": 15.0,
+      "improbable": 10.0,
+      "likely": 80.0,
+      "little chance": 15.0,
+      "probable": 85.0,
+      "probably": 90.0,
+      "probably not": 25.0,
+      "unlikely": 10.0,
+      "very good chance": 80.0,
+      "we believe": 80.0,
+      "we doubt": 25.0
+    },
+    "observed": {
+      "almost certainly": 100.0,
+      "almost no chance": 0.0,
+      "highly unlikely": 15.0,
+      "little chance": 15.0,
+      "unlikely": 10.0
+    },
+    "targets": [
+      "about even",
+      "almost no chance",
+      "probably not"
+    ],
+    "word": "almost no chance"
+  },
+  {
+    "domain": "quantity",
+    "expected": 12.286,
+    "game_id": "E009",
+    "history": [
+      {
+        "text": "About the number of tasks left on the board: \"a couple\".",
+        "value": 5.187,
+        "word": "a couple"
+      },
+      {
+        "text": "About the number of slides in the presentation: \"dozens\".",
+        "value": 12.286,
+        "word": "dozens"
+      },
+      {
+        "text": "About the number of bugs left in the release: \"fractions of\".",
+        "value": 0.609,
+        "word": "fractions of"
+      },
+      {
+        "text": "About the number of meetings on my calendar tomorrow: \"many\".",
+        "value": 9.428,
+        "word": "many"
+      },
+      {
+        "text": "About the number of customer complaints this week: \"several\".",
+        "value": 3.129,
+        "word": "several"
+      }
+    ],
+    "kind": "evidence",
+    "lexicon": {
+      "a couple": 5.187,
+      "a few": 0.914,
+      "a lot": 15.057,
+      "dozens": 12.286,
+      "fractions of": 0.609,
+      "hundreds of": 77.047,
+      "many": 9.428,
+      "scores of": 29.841,
+      "several": 3.129,
+      "some": 1.178
+    },
+    "observed": {
+      "a couple": 5.187,
+      "dozens": 12.286,
+      "fractions of": 0.609,
+      "many": 9.428,
+      "several": 3.129
+    },
+    "targets": [
+      "dozens",
+      "scores of",
+      "some"
+    ],
+    "word": "dozens"
+  }
+]

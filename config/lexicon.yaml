@@ -1,0 +1,106 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# Vague-word inventory.
+# Every word has a domain, a numeric scale, and (if available) the column name
+# it carries in each public human dataset. Words with no human data are
+# EXPLORATORY: they can only be measured on LLM populations.
+#
+# scale.transform controls how gaps are computed:
+#   identity -> absolute difference on the raw scale (percentage points)
+#   log10    -> absolute difference of log10 values (1.0 = a factor of 10)
+
+domains:
+  probability:
+    unit: "percent chance (0-100)"
+    scale: {min: 0, max: 100, transform: identity}
+    question: 'What probability (0-100%) would you assign to the phrase "{word}"?'
+    status: confirmatory
+  quantity:
+    unit: "count"
+    scale: {min: 0.0001, max: 1000000, transform: log10}
+    question: 'What number would you assign to the phrase "{word}"? (e.g. "{word} apples")'
+    status: confirmatory
+  time:
+    unit: "hours from now"
+    scale: {min: 0, max: 87600, transform: log10p1}
+    question: 'Someone tells you they will get something done "{word}". How many hours from now do you expect it to be done? (For example, two days = 48 hours.)'
+    status: exploratory
+  urgency:
+    unit: "hours until action is expected"
+    scale: {min: 0, max: 8760, transform: log10p1}
+    question: 'Someone marks a request as "{word}". Within how many hours do you think they expect you to act?'
+    status: exploratory
+  sincerity:
+    unit: "percent chance the literal meaning is true (0-100)"
+    scale: {min: 0, max: 100, transform: identity}
+    question: 'Someone says "{word}". What is the probability (0-100%) that the literal statement is true?'
+    status: exploratory
+  commitment:
+    unit: "percent chance it will actually happen (0-100)"
+    scale: {min: 0, max: 100, transform: identity}
+    question: 'You ask someone to do something and they reply "{word}". What is the probability (0-100%) they will actually do it?'
+    status: exploratory
+
+# polarity: +1 means the word signals a high value, -1 a low value, 0 neutral.
+# Used ONLY for the pre-registered scale-reversal exclusion rule.
+words:
+  # ---------------- probability (human data: zonination + illinois) -------
+  - {word: "almost certainly",   domain: probability, polarity: 1,  columns: {zonination: "Almost Certainly",   illinois: "Almost Certain"}}
+  - {word: "highly likely",      domain: probability, polarity: 1,  columns: {zonination: "Highly Likely",      illinois: "Highly Likely"}}
+  - {word: "very good chance",   domain: probability, polarity: 1,  columns: {zonination: "Very Good Chance",   illinois: "Very Good Chance"}}
+  - {word: "probable",           domain: probability, polarity: 1,  columns: {zonination: "Probable",           illinois: "Probable"}}
+  - {word: "likely",             domain: probability, polarity: 1,  columns: {zonination: "Likely",             illinois: "Likely"}}
+  - {word: "probably",           domain: probability, polarity: 1,  columns: {zonination: "Probably",           illinois: "Probably"}}
+  - {word: "we believe",         domain: probability, polarity: 1,  columns: {zonination: "We Believe",         illinois: "We Believe"}}
+  - {word: "better than even",   domain: probability, polarity: 1,  columns: {zonination: "Better Than Even",   illinois: "Better than Even"}}
+  - {word: "about even",         domain: probability, polarity: 0,  columns: {zonination: "About Even",         illinois: "About Even"}}
+  - {word: "we doubt",           domain: probability, polarity: -1, columns: {zonination: "We Doubt",           illinois: "We Doubt"}}
+  - {word: "improbable",         domain: probability, polarity: -1, columns: {zonination: "Improbable",         illinois: "Improbable"}}
+  - {word: "unlikely",           domain: probability, polarity: -1, columns: {zonination: "Unlikely",           illinois: "Unlikely"}}
+  - {word: "probably not",       domain: probability, polarity: -1, columns: {zonination: "Probably Not",       illinois: "Probably Not"}}
+  - {word: "little chance",      domain: probability, polarity: -1, columns: {zonination: "Little Chance",      illinois: "Little Chance"}}
+  - {word: "almost no chance",   domain: probability, polarity: -1, columns: {zonination: "Almost No Chance",   illinois: "Almost No Chance"}}
+  - {word: "highly unlikely",    domain: probability, polarity: -1, columns: {zonination: "Highly Unlikely",    illinois: "Highly Unlikely"}}
+  - {word: "chances are slight", domain: probability, polarity: -1, columns: {zonination: "Chances Are Slight", illinois: "Chances are Slight"}}
+
+  # ---------------- quantity (human data: zonination) ----------------------
+  - {word: "a couple",     domain: quantity, polarity: 0, columns: {zonination: "A couple"}}
+  - {word: "a few",        domain: quantity, polarity: 0, columns: {zonination: "A few"}}
+  - {word: "some",         domain: quantity, polarity: 0, columns: {zonination: "Some"}}
+  - {word: "several",      domain: quantity, polarity: 0, columns: {zonination: "Several"}}
+  - {word: "many",         domain: quantity, polarity: 0, columns: {zonination: "Many"}}
+  - {word: "a lot",        domain: quantity, polarity: 0, columns: {zonination: "A lot"}}
+  - {word: "dozens",       domain: quantity, polarity: 0, columns: {zonination: "Dozens"}}
+  - {word: "scores of",    domain: quantity, polarity: 0, columns: {zonination: "Scores of"}}
+  - {word: "hundreds of",  domain: quantity, polarity: 0, columns: {zonination: "Hundreds of"}}
+  - {word: "fractions of", domain: quantity, polarity: 0, columns: {zonination: "Fractions of"}}
+
+  # ---------------- exploratory (no public human data) ---------------------
+  - {word: "soon",            domain: time,       polarity: 0}
+  - {word: "in a bit",        domain: time,       polarity: 0}
+  - {word: "shortly",         domain: time,       polarity: 0}
+  - {word: "urgent",          domain: urgency,    polarity: 0}
+  - {word: "ASAP",            domain: urgency,    polarity: 0}
+  - {word: "when you get a chance", domain: urgency, polarity: 0}
+  - {word: "I'm fine",        domain: sincerity,  polarity: 0}
+  - {word: "no worries",      domain: sincerity,  polarity: 0}
+  - {word: "let's see",       domain: commitment, polarity: 0}
+  - {word: "I'll try",        domain: commitment, polarity: 0}
+  - {word: "maybe",           domain: commitment, polarity: 0}
+
+# Relationship contexts used for the exploratory "who is speaking" manipulation
+# in the LLM population (Study 1, exploratory). Mirrors the original pitch:
+# coworkers, friends, couples.
+contexts:
+  none: ""
+  manager: "Your manager says this to you at work."
+  coworker: "A coworker says this to you."
+  friend: "A close friend says this to you."
+  partner: "Your romantic partner says this to you."

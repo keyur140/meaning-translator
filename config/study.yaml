@@ -1,0 +1,287 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# =====================================================================
+#  Meaning Translator: master study configuration
+#  Every scientific choice lives here. Lines marked  # DECISION  are the
+#  researcher's calls (see docs/DESIGN_DECISIONS.md). Changing anything in
+#  this file changes the config hash recorded with every run, so a run can
+#  always be matched to the exact settings that produced it.
+# =====================================================================
+
+study:
+  title: "The Meaning Translator: measuring, predicting and fixing private meanings of vague words"
+  version: "0.3.1"
+  master_seed: 20261025          # DECISION: fixed before any confirmatory run
+  # pilot    = tiny run to check the plumbing (results NOT for inference)
+  # standard = reduced sample, a few hours on a laptop
+  # full     = the pre-registered confirmatory sample sizes
+  budget: pilot
+
+# ---------------------------------------------------------------------
+#  LLM backends. Any OpenAI-compatible server works (Ollama, vLLM,
+#  LM Studio, llama.cpp server, OpenRouter, Hugging Face router, ...).
+#  "mock" is an offline fake model used only for testing the pipeline.
+# ---------------------------------------------------------------------
+backends:
+  ollama:
+    kind: openai_compatible
+    base_url_env: OLLAMA_BASE_URL         # default http://localhost:11434/v1
+    base_url_default: "http://localhost:11434/v1"
+    api_key_env: OLLAMA_API_KEY           # Ollama ignores it; any string works
+    ollama_native_url_default: "http://localhost:11434"   # used to read model digests
+  openrouter:
+    kind: openai_compatible
+    base_url_env: OPENROUTER_BASE_URL
+    base_url_default: "https://openrouter.ai/api/v1"
+    api_key_env: OPENROUTER_API_KEY
+  huggingface:
+    kind: openai_compatible
+    base_url_env: HF_BASE_URL
+    base_url_default: "https://router.huggingface.co/v1"
+    api_key_env: HF_TOKEN
+  groq:                                 # decision 28 (2026-11-20): hosted open-weight models
+    kind: openai_compatible
+    base_url_env: GROQ_BASE_URL
+    base_url_default: "https://api.groq.com/openai/v1"
+    api_key_env: GROQ_API_KEY             # set in the environment, never in a file
+  mock:
+    kind: mock
+
+# Models answering as "people" (Study 1 LLM population, Study 3 agents).
+# DECISION: model set. Default = four families from four labs, run locally.
+models:
+  - {id: llama3.1-8b, backend: ollama, name: "llama3.1:8b",  family: llama}
+  - {id: qwen3-8b,    backend: ollama, name: "qwen3:8b",     family: qwen}
+  - {id: gemma3-12b,  backend: ollama, name: "gemma3:12b",   family: gemma}
+  - {id: olmo2-7b,    backend: ollama, name: "olmo2:7b",     family: olmo}
+  # DECISION 28 (2026-11-20): two larger open-weight models, hosted on Groq (both passed the gate 40/40).
+  # Hosted weights cannot be pinned by digest; only the model name is recorded and checked.
+  - {id: gpt-oss-120b, backend: groq, name: "openai/gpt-oss-120b", family: gpt-oss}
+  - {id: qwen3.8-27b,  backend: groq, name: "qwen/qwen3.8-27b",    family: qwen}
+
+# Set to true to swap every model for the offline mock (pipeline test only).
+use_mock_models: false
+# Mock behaviour per model id, used ONLY by the synthetic validation worlds
+# (good | ignores_notes | ignores_dictionary | collapse | noisy). Empty = all "good".
+mock_behaviour: {}
+
+generation:
+  temperature: 0.0          # deterministic decoding for single answers
+  persona_temperature: 0.7  # sampling temperature for persona populations
+  max_tokens: 400
+  top_p: 1.0
+  request_timeout_s: 180
+  max_retries: 10           # hosted free tiers rate-limit; retries only wait, they never change answers
+  parse_retries: 1          # one re-ask if the answer cannot be parsed
+  max_parse_failure_rate: 0.10   # DECISION: above this, a model is flagged and a sensitivity analysis without it is reported
+  concurrency: 2            # parallel requests (set OLLAMA_NUM_PARALLEL to match)
+  cache: true               # identical requests are answered from cache (sha256-keyed)
+  disable_thinking: true    # adds "/no_think" for Qwen3-style reasoning models
+
+budgets:
+  pilot:
+    s1_personas_per_model: 6
+    s1_neutral_repeats: 1
+    s1_contexts: [none, manager]
+    s2_profiles: 6
+    s2_pairs: 6
+    s3_trials: 8
+    s3_planning_trials: 2
+    bootstrap: 500
+    permutations: 500
+  standard:
+    s1_personas_per_model: 50
+    s1_neutral_repeats: 3
+    s1_contexts: [none, manager, friend, partner]
+    s2_profiles: 40
+    s2_pairs: 60
+    s3_trials: 120
+    s3_planning_trials: 20
+    bootstrap: 2000
+    permutations: 5000
+  full:
+    s1_personas_per_model: 100   # DECISION: matches the "100+" of the original plan
+    s1_neutral_repeats: 5
+    s1_contexts: [none, manager, coworker, friend, partner]
+    s2_profiles: all             # every human respondent who passes exclusions
+    s2_pairs: 200
+    s3_trials: 500               # DECISION: dz=0.15 needs 483 for 95% power (one-sided .05); rounded up
+    s3_planning_trials: 60
+    bootstrap: 10000
+    permutations: 10000
+
+# ---------------------------------------------------------------------
+#  Human data (public, pre-existing). See data/registry.yaml.
+# ---------------------------------------------------------------------
+data:
+  datasets: [zonination, illinois]      # DECISION
+  require_all_datasets: false           # if a download fails, continue and flag a deviation
+  # DECISION 26 (2026-11-20): before registration only a random 20% of real respondents may be
+  # read (exploratory). The other 80% are kept for the registered tests and load only with --strict.
+  # A respondent's part depends only on this salt and the respondent id (dataset + file row).
+  split:
+    enabled: true
+    explore_share: 0.20
+    salt: "meaning-translator-split-2026-11-20"
+  exclusions:                           # DECISION: pre-registered exclusion rules
+    out_of_scale_values: true           # drop values outside the domain scale
+    # A rating is a "scale reversal" if a clearly-low word (polarity -1) is
+    # rated above `reversal_high`, or a clearly-high word (polarity +1) below
+    # `reversal_low`. Respondents with >= `max_reversals` are dropped entirely;
+    # single reversed values are dropped item-wise.
+    scale_reversal: true
+    reversal_high: 60
+    reversal_low: 40
+    max_reversals: 3
+  robustness_without_exclusions: true   # every confirmatory test is re-run on raw data
+
+# ---------------------------------------------------------------------
+#  Study 1: measure the gap
+# ---------------------------------------------------------------------
+study1:
+  # Mismatch thresholds: a pair "means different things" by a word when
+  # their gap is at least this big.   # DECISION
+  mismatch_threshold:      # DECISION (chosen: 5 points / factor 1.5); gap >= threshold counts as a mismatch
+    probability: 5         # percentage points
+    quantity: 0.176091     # log10 units, = a factor of 1.5
+    time: 0.176091
+    urgency: 0.176091
+    sincerity: 5
+    commitment: 5
+  # Sensitivity analysis (secondary, pre-registered): H1 repeated at these thresholds.
+  sensitivity_thresholds:
+    probability: [10, 15]
+    quantity: [0.30103, 0.477121]   # factor 2, factor 3
+  # H1: for the median word in a domain, the probability that two randomly
+  # paired people differ by >= threshold is greater than this value.
+  h1_null_mismatch_rate: 0.5            # DECISION
+  pairing: all_unique_pairs             # all n*(n-1)/2 pairs, CIs by respondent bootstrap
+  # H4 (v0.3.0, researcher's decision 23, 2026-11-14): open models read NEGATIVE probability words higher
+  # than people do (H4a), and more so as a persona (H4b). Words = lexicon polarity -1 (comparison: +1).
+  # Tested ONLY on answers whose request SHA-256 is not in osf/SEEN_REQUESTS.sha256 (the seen ledger).
+  h4:
+    enabled: true
+    sesoi_points: 10          # DECISION 23: smallest meaningful gap, percentage points
+    alpha: 0.05               # one-sided, Holm across models
+    min_words: 6              # fewer unseen words than this -> uninformative for that model
+  llm_population:
+    enabled: true
+    persona_attributes:                 # sampled with the master seed
+      age: ["18-24", "25-34", "35-44", "45-54", "55-64", "65+"]
+      gender: ["woman", "man", "non-binary person"]
+      english: ["native US English speaker", "native UK English speaker", "native Indian English speaker",
+                "native Australian English speaker", "non-native English speaker (first language Spanish)",
+                "non-native English speaker (first language Hindi)", "non-native English speaker (first language Mandarin)"]
+      occupation: ["nurse", "software engineer", "teacher", "retail worker", "lawyer", "construction worker",
+                   "student", "accountant", "artist", "retired"]
+      education: ["high school", "some college", "bachelor's degree", "graduate degree"]
+
+# ---------------------------------------------------------------------
+#  Study 2: predict the gap
+# ---------------------------------------------------------------------
+study2:
+  observed_words_per_profile:           # DECISION: words the predictor sees evidence for
+    probability: 8                      # of 17 (9 held out)
+    quantity: 5                         # of 10 (5 held out)
+  history_style: llm                    # llm | template  (template = no-LLM robustness check)
+  messages_per_word: 1
+  generator_model: llama3.1-8b          # writes messages "as" the person
+  predictor_models: [qwen3-8b, gemma3-12b, olmo2-7b]   # must differ in family from generator
+  include_no_history_control: true      # same predictor, no evidence: does the LLM use the evidence at all?
+  include_shuffled_history_control: true   # same messages, another person's numbers: is the evidence used PERSONALLY?
+  h2b_equivalence_bound_dz: 0.20        # DECISION: TOST bound for 'LLM as good as statistical baseline'
+  baselines: [population_mean, person_offset, knn]
+  knn_k: 5
+  primary_metric: mae_standardized      # MAE divided by the domain's human SD
+
+# ---------------------------------------------------------------------
+#  Study 3: fix the gap (simulated pre-registered experiment)
+# ---------------------------------------------------------------------
+study3:
+  # mediator_predicted = translator using the pre-chosen LLM's Study 2 predictions
+  # mediator_stat      = translator using the statistical person-offset predictions
+  # mediator_oracle    = translator using the TRUE meanings (upper bound)
+  # mediator_generic   = translator using what people ON AVERAGE mean (a dictionary, not personal)
+  # mediator_placebo   = translator using a DIFFERENT random person's true meanings
+  arms: [no_help, generic_clarify, mediator_predicted, mediator_stat, mediator_generic, mediator_oracle]   # DECISION
+  predicted_sources:                    # DECISION: fixed before running (no post-hoc model picking)
+    mediator_predicted: "llm:qwen3-8b"
+    mediator_stat: "person_offset"
+    mediator_generic: "population_median"
+    mediator_placebo: "placebo_other_person"   # only used if listed in arms
+  primary_contrast: [mediator_predicted, generic_clarify, less]   # DECISION  (treatment, control, H1 direction)
+  secondary_contrasts:
+    - [mediator_oracle, mediator_predicted, less]
+    - [generic_clarify, no_help, less]
+    - [mediator_predicted, no_help, less]
+    - [mediator_predicted, mediator_stat, two-sided]
+    - [mediator_predicted, mediator_generic, less]    # personal beats a generic dictionary?
+    - [mediator_oracle, mediator_generic, less]       # personal meanings (if known perfectly) beat a dictionary?
+  primary_scope: pooled                 # DECISION: primary test pools all models (paired by trial)
+  max_turns: 5                          # speaker opens; listener may ask up to 2 questions
+  allow_numbers_in_chat: false          # agents must talk in everyday words; the mediator may use numbers
+  domains: [probability, quantity]
+  success_tolerance:                    # DECISION: "correct" if error <= this (same as the mismatch threshold)
+    probability: 5
+    quantity: 0.176091
+  sesoi_dz: 0.15                        # DECISION (chosen): smallest effect size of interest (Cohen's dz)
+  practically_meaningful_requires_success: true   # DECISION 14 (researcher, 2026-11-05): "practically meaningful"
+                                                  #   also needs higher task success (one-sided p < .05)
+  alpha: 0.05
+  multiplicity: holm                    # across secondary contrasts within each scope
+  rapport_measure: true                 # agents rate the partner 1-7 (exploratory, weak proxy)
+  planning_task: true                   # exploratory secondary task
+
+# ---------------------------------------------------------------------
+#  Known-answer gate (run before any study; v0.2.0)
+#  Each model plays calibration games built from SYNTHETIC dictionaries
+#  (never the real human data, never the study trials) where the correct
+#  answer is known exactly. A model that cannot follow its own dictionary
+#  or the translator's note cannot test translation.
+# ---------------------------------------------------------------------
+gate:
+  enabled: true
+  games:                         # 40 games per model in total
+    dictionary: 14               # listener hears one of its own words -> must answer its own meaning
+    note: 13                     # listener gets a translator note -> must use the note's number
+    speaker: 13                  # speaker must pick a word whose own meaning matches the target
+  evidence_games: 10             # Study 2 predictors only: copy a meaning stated in the evidence
+  pass_rate: 0.90                # DECISION (researcher, 2026-11-05): >= 90% of games within tolerance
+  primary_uses: passing_only     # DECISION (researcher, 2026-11-05): H3 uses passing, non-collapsed models;
+                                 #   H3 with all models is reported as a sensitivity analysis
+  note_min_distance_factor: 2.0  # note value differs from the listener's own reading by >= 2x tolerance
+
+# ---------------------------------------------------------------------
+#  Answer-collapse rule (v0.2.0)
+# ---------------------------------------------------------------------
+quality:
+  collapse_max_identical_share: 0.95   # DECISION (researcher, 2026-11-05): > 95% identical answers = collapsed
+  collapse_min_answers: 10             # sets with fewer answers are not judged
+  # Study 3: a model whose listener answers collapse in either arm of the primary
+  # contrast is excluded from the primary test (and reported).
+
+# ---------------------------------------------------------------------
+#  Strict mode (v0.2.0): `run --strict` refuses to start unless code, prompts,
+#  config, data hashes and model weight digests match osf/FREEZE.json.
+# ---------------------------------------------------------------------
+strict:
+  require_budget: full
+  require_pinned_data: true
+  require_model_digests: true
+
+# ---------------------------------------------------------------------
+#  Pilot (v0.2.0) DECISION (researcher, 2026-11-05): before freezing, run the
+#  gate plus a pilot with the REAL models on SYNTHETIC human data
+#  (`python -m mtrans pilot`). Real results stay unseen.
+# ---------------------------------------------------------------------
+
+reporting:
+  figures: true
+  html: true

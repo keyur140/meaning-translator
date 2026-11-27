@@ -1,0 +1,4 @@
+{
+  "derivation": "numpy SeedSequence(master_seed).spawn per component; LLM seed = int(sha256(request)[:8],16) % 2**31",
+  "master_seed": 20261025
+}

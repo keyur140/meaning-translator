@@ -1,0 +1,541 @@
+lexicon:
+  contexts:
+    coworker: A coworker says this to you.
+    friend: A close friend says this to you.
+    manager: Your manager says this to you at work.
+    none: ''
+    partner: Your romantic partner says this to you.
+  domains:
+    commitment:
+      question: You ask someone to do something and they reply "{word}". What is the
+        probability (0-100%) they will actually do it?
+      scale:
+        max: 100
+        min: 0
+        transform: identity
+      status: exploratory
+      unit: percent chance it will actually happen (0-100)
+    probability:
+      question: What probability (0-100%) would you assign to the phrase "{word}"?
+      scale:
+        max: 100
+        min: 0
+        transform: identity
+      status: confirmatory
+      unit: percent chance (0-100)
+    quantity:
+      question: What number would you assign to the phrase "{word}"? (e.g. "{word}
+        apples")
+      scale:
+        max: 1000000
+        min: 0.0001
+        transform: log10
+      status: confirmatory
+      unit: count
+    sincerity:
+      question: Someone says "{word}". What is the probability (0-100%) that the literal
+        statement is true?
+      scale:
+        max: 100
+        min: 0
+        transform: identity
+      status: exploratory
+      unit: percent chance the literal meaning is true (0-100)
+    time:
+      question: Someone tells you they will get something done "{word}". How many
+        hours from now do you expect it to be done? (For example, two days = 48 hours.)
+      scale:
+        max: 87600
+        min: 0
+        transform: log10p1
+      status: exploratory
+      unit: hours from now
+    urgency:
+      question: Someone marks a request as "{word}". Within how many hours do you
+        think they expect you to act?
+      scale:
+        max: 8760
+        min: 0
+        transform: log10p1
+      status: exploratory
+      unit: hours until action is expected
+  words:
+  - columns:
+      illinois: Almost Certain
+      zonination: Almost Certainly
+    domain: probability
+    polarity: 1
+    word: almost certainly
+  - columns:
+      illinois: Highly Likely
+      zonination: Highly Likely
+    domain: probability
+    polarity: 1
+    word: highly likely
+  - columns:
+      illinois: Very Good Chance
+      zonination: Very Good Chance
+    domain: probability
+    polarity: 1
+    word: very good chance
+  - columns:
+      illinois: Probable
+      zonination: Probable
+    domain: probability
+    polarity: 1
+    word: probable
+  - columns:
+      illinois: Likely
+      zonination: Likely
+    domain: probability
+    polarity: 1
+    word: likely
+  - columns:
+      illinois: Probably
+      zonination: Probably
+    domain: probability
+    polarity: 1
+    word: probably
+  - columns:
+      illinois: We Believe
+      zonination: We Believe
+    domain: probability
+    polarity: 1
+    word: we believe
+  - columns:
+      illinois: Better than Even
+      zonination: Better Than Even
+    domain: probability
+    polarity: 1
+    word: better than even
+  - columns:
+      illinois: About Even
+      zonination: About Even
+    domain: probability
+    polarity: 0
+    word: about even
+  - columns:
+      illinois: We Doubt
+      zonination: We Doubt
+    domain: probability
+    polarity: -1
+    word: we doubt
+  - columns:
+      illinois: Improbable
+      zonination: Improbable
+    domain: probability
+    polarity: -1
+    word: improbable
+  - columns:
+      illinois: Unlikely
+      zonination: Unlikely
+    domain: probability
+    polarity: -1
+    word: unlikely
+  - columns:
+      illinois: Probably Not
+      zonination: Probably Not
+    domain: probability
+    polarity: -1
+    word: probably not
+  - columns:
+      illinois: Little Chance
+      zonination: Little Chance
+    domain: probability
+    polarity: -1
+    word: little chance
+  - columns:
+      illinois: Almost No Chance
+      zonination: Almost No Chance
+    domain: probability
+    polarity: -1
+    word: almost no chance
+  - columns:
+      illinois: Highly Unlikely
+      zonination: Highly Unlikely
+    domain: probability
+    polarity: -1
+    word: highly unlikely
+  - columns:
+      illinois: Chances are Slight
+      zonination: Chances Are Slight
+    domain: probability
+    polarity: -1
+    word: chances are slight
+  - columns:
+      zonination: A couple
+    domain: quantity
+    polarity: 0
+    word: a couple
+  - columns:
+      zonination: A few
+    domain: quantity
+    polarity: 0
+    word: a few
+  - columns:
+      zonination: Some
+    domain: quantity
+    polarity: 0
+    word: some
+  - columns:
+      zonination: Several
+    domain: quantity
+    polarity: 0
+    word: several
+  - columns:
+      zonination: Many
+    domain: quantity
+    polarity: 0
+    word: many
+  - columns:
+      zonination: A lot
+    domain: quantity
+    polarity: 0
+    word: a lot
+  - columns:
+      zonination: Dozens
+    domain: quantity
+    polarity: 0
+    word: dozens
+  - columns:
+      zonination: Scores of
+    domain: quantity
+    polarity: 0
+    word: scores of
+  - columns:
+      zonination: Hundreds of
+    domain: quantity
+    polarity: 0
+    word: hundreds of
+  - columns:
+      zonination: Fractions of
+    domain: quantity
+    polarity: 0
+    word: fractions of
+  - domain: time
+    polarity: 0
+    word: soon
+  - domain: time
+    polarity: 0
+    word: in a bit
+  - domain: time
+    polarity: 0
+    word: shortly
+  - domain: urgency
+    polarity: 0
+    word: urgent
+  - domain: urgency
+    polarity: 0
+    word: ASAP
+  - domain: urgency
+    polarity: 0
+    word: when you get a chance
+  - domain: sincerity
+    polarity: 0
+    word: I'm fine
+  - domain: sincerity
+    polarity: 0
+    word: no worries
+  - domain: commitment
+    polarity: 0
+    word: let's see
+  - domain: commitment
+    polarity: 0
+    word: I'll try
+  - domain: commitment
+    polarity: 0
+    word: maybe
+overrides:
+  study.budget: pilot
+  use_mock_models: true
+registry:
+  illinois:
+    bundled: false
+    description: '"Perception of Probability Words" survey by Wade Fagen-Ulmschneider,
+      University of Illinois (Data Science Discovery). 17 probability phrases rated
+      0-100. Downloaded at run time (no license stated, so not bundled).
+
+      '
+    files:
+      probability:
+        expected_sha256: null
+        path: data/raw/illinois_words.csv
+        url: https://waf.cs.illinois.edu/discovery/words.csv
+    license: Not stated by the source. Cite the source; do not redistribute the raw
+      file.
+    source_url: https://discovery.cs.illinois.edu/dataset/words/
+  zonination:
+    bundled: true
+    description: '/r/samplesize poll (2015, updated 2017) by Zoni Nation: "What [probability/number]
+      would you assign to the phrase [phrase]?" 46 respondents, 17 probability phrases
+      and 10 quantity phrases. Inspired by Sherman Kent''s CIA study.
+
+      '
+    files:
+      probability:
+        expected_sha256: 235c1b22fc8bd096f8235b93e8d4801bcaf5b6f042dd90cc81a0d3afa45e4ee9
+        path: data/raw/zonination_probly.csv
+        url: https://raw.githubusercontent.com/zonination/perceptions/master/probly.csv
+      quantity:
+        expected_sha256: 92e6bfc13eed3c9019fb85dfe7303abac999e2c67ec199a2d20d44650ef7b5e6
+        path: data/raw/zonination_numberly.csv
+        url: https://raw.githubusercontent.com/zonination/perceptions/master/numberly.csv
+    license: MIT (see data/raw/ZONINATION_LICENSE.txt)
+    source_url: https://github.com/zonination/perceptions
+study:
+  backends:
+    huggingface:
+      api_key_env: HF_TOKEN
+      base_url_default: https://router.huggingface.co/v1
+      base_url_env: HF_BASE_URL
+      kind: openai_compatible
+    mock:
+      kind: mock
+    ollama:
+      api_key_env: OLLAMA_API_KEY
+      base_url_default: http://localhost:11434/v1
+      base_url_env: OLLAMA_BASE_URL
+      kind: openai_compatible
+      ollama_native_url_default: http://localhost:11434
+    openrouter:
+      api_key_env: OPENROUTER_API_KEY
+      base_url_default: https://openrouter.ai/api/v1
+      base_url_env: OPENROUTER_BASE_URL
+      kind: openai_compatible
+  budgets:
+    full:
+      bootstrap: 10000
+      permutations: 10000
+      s1_contexts:
+      - none
+      - manager
+      - coworker
+      - friend
+      - partner
+      s1_neutral_repeats: 5
+      s1_personas_per_model: 100
+      s2_pairs: 200
+      s2_profiles: all
+      s3_planning_trials: 60
+      s3_trials: 500
+    pilot:
+      bootstrap: 500
+      permutations: 500
+      s1_contexts:
+      - none
+      - manager
+      s1_neutral_repeats: 1
+      s1_personas_per_model: 6
+      s2_pairs: 6
+      s2_profiles: 6
+      s3_planning_trials: 2
+      s3_trials: 8
+    standard:
+      bootstrap: 2000
+      permutations: 5000
+      s1_contexts:
+      - none
+      - manager
+      - friend
+      - partner
+      s1_neutral_repeats: 3
+      s1_personas_per_model: 50
+      s2_pairs: 60
+      s2_profiles: 40
+      s3_planning_trials: 20
+      s3_trials: 120
+  data:
+    datasets:
+    - zonination
+    - illinois
+    exclusions:
+      max_reversals: 3
+      out_of_scale_values: true
+      reversal_high: 60
+      reversal_low: 40
+      scale_reversal: true
+    require_all_datasets: false
+    robustness_without_exclusions: true
+  gate:
+    enabled: true
+    evidence_games: 10
+    games:
+      dictionary: 14
+      note: 13
+      speaker: 13
+    note_min_distance_factor: 2.0
+    pass_rate: 0.9
+    primary_uses: passing_only
+  generation:
+    cache: true
+    concurrency: 2
+    disable_thinking: true
+    max_parse_failure_rate: 0.1
+    max_retries: 4
+    max_tokens: 400
+    parse_retries: 1
+    persona_temperature: 0.7
+    request_timeout_s: 180
+    temperature: 0.0
+    top_p: 1.0
+  mock_behaviour: {}
+  models:
+  - backend: ollama
+    family: llama
+    id: llama3.1-8b
+    name: llama3.1:8b
+  - backend: ollama
+    family: qwen
+    id: qwen3-8b
+    name: qwen3:8b
+  - backend: ollama
+    family: gemma
+    id: gemma3-12b
+    name: gemma3:12b
+  - backend: ollama
+    family: olmo
+    id: olmo2-7b
+    name: olmo2:7b
+  quality:
+    collapse_max_identical_share: 0.95
+    collapse_min_answers: 10
+  reporting:
+    figures: true
+    html: true
+  strict:
+    require_budget: full
+    require_model_digests: true
+    require_pinned_data: true
+  study:
+    budget: pilot
+    master_seed: 20261025
+    title: 'The Meaning Translator: measuring, predicting and fixing private meanings
+      of vague words'
+    version: 0.2.1
+  study1:
+    h1_null_mismatch_rate: 0.5
+    llm_population:
+      enabled: true
+      persona_attributes:
+        age:
+        - 18-24
+        - 25-34
+        - 35-44
+        - 45-54
+        - 55-64
+        - 65+
+        education:
+        - high school
+        - some college
+        - bachelor's degree
+        - graduate degree
+        english:
+        - native US English speaker
+        - native UK English speaker
+        - native Indian English speaker
+        - native Australian English speaker
+        - non-native English speaker (first language Spanish)
+        - non-native English speaker (first language Hindi)
+        - non-native English speaker (first language Mandarin)
+        gender:
+        - woman
+        - man
+        - non-binary person
+        occupation:
+        - nurse
+        - software engineer
+        - teacher
+        - retail worker
+        - lawyer
+        - construction worker
+        - student
+        - accountant
+        - artist
+        - retired
+    mismatch_threshold:
+      commitment: 5
+      probability: 5
+      quantity: 0.176091
+      sincerity: 5
+      time: 0.176091
+      urgency: 0.176091
+    pairing: all_unique_pairs
+    sensitivity_thresholds:
+      probability:
+      - 10
+      - 15
+      quantity:
+      - 0.30103
+      - 0.477121
+  study2:
+    baselines:
+    - population_mean
+    - person_offset
+    - knn
+    generator_model: llama3.1-8b
+    h2b_equivalence_bound_dz: 0.2
+    history_style: llm
+    include_no_history_control: true
+    include_shuffled_history_control: true
+    knn_k: 5
+    messages_per_word: 1
+    observed_words_per_profile:
+      probability: 8
+      quantity: 5
+    predictor_models:
+    - qwen3-8b
+    - gemma3-12b
+    - olmo2-7b
+    primary_metric: mae_standardized
+  study3:
+    allow_numbers_in_chat: false
+    alpha: 0.05
+    arms:
+    - no_help
+    - generic_clarify
+    - mediator_predicted
+    - mediator_stat
+    - mediator_generic
+    - mediator_oracle
+    domains:
+    - probability
+    - quantity
+    max_turns: 5
+    multiplicity: holm
+    planning_task: true
+    practically_meaningful_requires_success: true
+    predicted_sources:
+      mediator_generic: population_median
+      mediator_placebo: placebo_other_person
+      mediator_predicted: llm:qwen3-8b
+      mediator_stat: person_offset
+    primary_contrast:
+    - mediator_predicted
+    - generic_clarify
+    - less
+    primary_scope: pooled
+    rapport_measure: true
+    secondary_contrasts:
+    - - mediator_oracle
+      - mediator_predicted
+      - less
+    - - generic_clarify
+      - no_help
+      - less
+    - - mediator_predicted
+      - no_help
+      - less
+    - - mediator_predicted
+      - mediator_stat
+      - two-sided
+    - - mediator_predicted
+      - mediator_generic
+      - less
+    - - mediator_oracle
+      - mediator_generic
+      - less
+    sesoi_dz: 0.15
+    success_tolerance:
+      probability: 5
+      quantity: 0.176091
+  use_mock_models: true

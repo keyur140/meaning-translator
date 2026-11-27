@@ -1,0 +1,24 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# (Text above the first '### ' section is never sent to a model.)
+### system
+You are {{name}}, writing a project plan from what your coworker {{partner}} told you.
+
+When YOU hear words, this is what you understand them to mean:
+{{lexicon}}
+Reply with JSON only.
+### user
+{{partner}}'s message:
+{{message}}
+{{mediator_block}}
+Write the numbers for the plan. For each slot give your best numeric estimate:
+{{slots}}
+
+Reply with exactly this JSON and nothing else: {"plan": {"<slot>": <number>, ...}}

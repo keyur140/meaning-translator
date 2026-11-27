@@ -1,0 +1,4 @@
+e5668df6a49ec8eb98f1a9570db07fb4c8e8bdf9f4e9140057f343ad3188e8c0
+
+SHA-256 Merkle root of every file in MANIFEST.sha256.
+EXPLORATORY - SYNTHETIC - NOT DATA

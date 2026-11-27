@@ -1,0 +1,58 @@
+{
+  "analysis_fingerprint": "02cc935fbe7a8f07d6833293e820e0031bf48a438a587fa0cfffeae1687a0e7d",
+  "parts": {
+    "config": {
+      "lexicon.yaml": "7f787c21fce2595b72e39d9f2e8a979d8edba43d620f5c1090921b3f722f399e",
+      "study.yaml": "4d24d40bf351406b259801113688344bb115f9490a0b879257df804e8e45d60b"
+    },
+    "data_registry": {
+      "registry.yaml": "449a1a3ab652e678d5666ecf0331b727ac1c6d23660905ff4c0b80f8dd7439c7"
+    },
+    "prompts": {
+      "history_message.txt": "51d204d169fdc366a3c2f4d431fd8d4b0010be1b9509d4dd98a66807ba598fe8",
+      "listener_system.txt": "30299e570d1b146cb02685d3e1f69e1a5c392aeced2f0b1991aeea7f8f2b6c23",
+      "listener_turn.txt": "e33244aafd81e10ff6af590061fc0211e1f2b332e693b2f3616eea5f0f95a9d4",
+      "planning_listener.txt": "49a60259ec14b8327f65ef13111d730090146ada3bd60af39623307966d19994",
+      "planning_speaker.txt": "48d64b0dddfdb0c534b815d0d5227736a324a6bda116a8420c5774751086c40d",
+      "predict_profile.txt": "1c16045b57327a30ca4ea8bd5e55ddc84f86ff22fedd6ad7753d51f8ca7caed5",
+      "rapport.txt": "ae347ba9c8b962ca9de0002d7e561a60cfae0f6ed15197deb30dcb4da12f644f",
+      "rate_word_neutral.txt": "8223243ce077e5108a6f8e633641d5dcccae24def77f5329be35de64fd2d0ae0",
+      "rate_word_persona.txt": "c6f62f155a90058ff56fa2eec74d5d776fd6a82319ac2bbd0fc120c33e46c0cc",
+      "speaker_open.txt": "fbdfa5d07b3e81ec858a91abafb6477cec4d66bbeab127411442e996f8142f67",
+      "speaker_reply.txt": "482a9268a7b3118d8ed78f04ed862c970ff4dc8dc0e6b80d17f94cef7bdb84fe",
+      "speaker_system.txt": "940fecdd29575e9332c4a59660d7212b5b216a382f3e4937c672ec668b16d298"
+    },
+    "src": {
+      "mtrans/__init__.py": "e67cce83fa37a629efbfb7fc80d6e4dabdbadb6fab24307c4f4bf85fcc78017a",
+      "mtrans/__main__.py": "72ea34c684e69c113495205412891fef0fe76473bca3f559e94df3cd49c40442",
+      "mtrans/authorship.py": "72f452fe6502ba01a8a997fd00d20bad10654c02199968c09c26ae14a3e716b0",
+      "mtrans/cli.py": "c0bfa903a6c6777499eaa66f59912471a47b2a3edcc2ab175317af3b841068c9",
+      "mtrans/config.py": "3228346d586d86124b271d8598fb99b9cdccf4e2dc8f1201d0ca60aac437a5f7",
+      "mtrans/data.py": "060a8b461bdd157623156cf407bc7417d1899c27ffad7b7c36cd822c94b24c6c",
+      "mtrans/figures.py": "063c060f31b3a7d052ffb087eddda03b54144700c3d3cbd22a9eb9739c943f91",
+      "mtrans/gate.py": "4b9ef479e922a97f6a0ef9e7b8c330bfcb4010168c75acd6a4a42f34572baf3d",
+      "mtrans/hashing.py": "43b9855d5f607c01f538e7aa2e77dec7e7c0fa52abe83945abbbd28a98ce0c75",
+      "mtrans/llm/__init__.py": "eb622c634e04be9b454d1aee83d21ab3fe93d6243de6a449f22ecc21700cbd66",
+      "mtrans/llm/ask.py": "7f25e1131d3071e7d56ef5770db3ba83d7156312f2e23ff25fbb2d98b9f791a8",
+      "mtrans/llm/client.py": "2fa3d5e5a08f7e537f4c2d341395dbc7594383064fe1ce280fef12a9d526bc05",
+      "mtrans/llm/mock.py": "e24ad639197b4ee91806ca57ce922e16df9c3689f5dddcdbc990be207aed793e",
+      "mtrans/parse.py": "c7518d7a9df5dae755fc4ac2a5dcf7675a9617bf6e886fa5ec5111d7334af6f4",
+      "mtrans/prompts.py": "265e36973af66574c689b46fb85c9038e2fd312168f489c43f0fe0508848003b",
+      "mtrans/quality.py": "271ad253812f9003de9fc052bb20fae3c6f51551467dd260f3c976d3cbb96d46",
+      "mtrans/report.py": "ef5c0df02282d3c3a7441519335604f0bd619d33c37998be79a5914b572daf88",
+      "mtrans/runlog.py": "416c44b3c3628aa69880b008d4e096c2bdd219e408c74921b193dcbfb7cd0d7f",
+      "mtrans/selfcheck.py": "c0df5195ecacaa4edb8cf920b5c34951a33696258049aeb29361e555b3e9e834",
+      "mtrans/stats.py": "13b6bff05ef2af11c614800e71a2ef43db5a91575f98fc5347ce3a5bfacb139a",
+      "mtrans/study1.py": "b80934a28863d7c081c31d39248fd675d7d1f024a8602367551fbef8028692d5",
+      "mtrans/study2.py": "d35a2b6805476b96987ea241c813728e9e75d9ad08dc2eccc369b0890c8631e1",
+      "mtrans/study3.py": "8086df8435d2ee8671893a1084e0fc2e80ce458d909a43ffc767472d4005c9a3",
+      "mtrans/validate.py": "4657288092cc17fbd5c5f9aa2900880c8714eeda8252409a1ee1a1aaa3267d34"
+    }
+  },
+  "roots": {
+    "config": "7c338cf4fe8e2818edf84ba666d244286042afc85f1870eccdf402c7b0ab0c6b",
+    "data_registry": "eb9644bcb3f5b1ec82829be1980b8af04ee13490d15ccf35cd71454a94931c9c",
+    "prompts": "65302c4ecd38153bff85b68783ecfa0a20d2c43950a036e51a0eb66f54b30b9d",
+    "src": "e8fa316ec21c7ac1da858adb0fa4843e824347002dd74df1f972fd594c14ee53"
+  }
+}

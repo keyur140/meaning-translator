@@ -1,0 +1,235 @@
+{
+  "analysis_fingerprint": "1235c01dd565955a351ff981fdf88657fc25f30becc3edec9d4442299ce3cf87",
+  "budget": "full",
+  "component_roots": {
+    "config": "01382314bdc0d5ccdc190bd05e4414aee3d64ed509f10f9bba5f121e7e77f3b3",
+    "data_registry": "9132240c713487beb1f5797e050ff26eb09d2bc513876f2fa8dd0fe73a1e959c",
+    "prompts": "65302c4ecd38153bff85b68783ecfa0a20d2c43950a036e51a0eb66f54b30b9d",
+    "src": "95ec5cc903ef33a7c3b8dccee7ce37d5ea300449049cac80b8116a4aa9728867"
+  },
+  "config_sha256": "02b1eaa261885baed09146e3582dd6424fee271a8b9b234271e6396db9b23e7e",
+  "data": {
+    "illinois/probability": {
+      "expected_sha256": "61f3805174b6616dfa2d96110e01bf921a49375391d39cee4ff587b4d4859fad",
+      "observed_sha256": "61f3805174b6616dfa2d96110e01bf921a49375391d39cee4ff587b4d4859fad"
+    },
+    "zonination/probability": {
+      "expected_sha256": "235c1b22fc8bd096f8235b93e8d4801bcaf5b6f042dd90cc81a0d3afa45e4ee9",
+      "observed_sha256": "235c1b22fc8bd096f8235b93e8d4801bcaf5b6f042dd90cc81a0d3afa45e4ee9"
+    },
+    "zonination/quantity": {
+      "expected_sha256": "92e6bfc13eed3c9019fb85dfe7303abac999e2c67ec199a2d20d44650ef7b5e6",
+      "observed_sha256": "92e6bfc13eed3c9019fb85dfe7303abac999e2c67ec199a2d20d44650ef7b5e6"
+    }
+  },
+  "environment": {
+    "packages": {
+      "PyYAML": "6.0.3",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "pandas": "3.1.1",
+      "requests": "2.34.2",
+      "scipy": "1.18.1"
+    },
+    "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+    "python": "3.13.18 (main, Oct 26 2026, 14:08:19) [Clang 23.1.3 ]"
+  },
+  "files": {
+    "config": {
+      "lexicon.yaml": "7f787c21fce2595b72e39d9f2e8a979d8edba43d620f5c1090921b3f722f399e",
+      "study.yaml": "9db5abd18ebf269209b81fc3b46e70a6acd856ff92798a3d72d231e5d4bc066b"
+    },
+    "data_registry": {
+      "registry.yaml": "156e9f344f4b6ca36bc75ad2303ca7379fc7dd48c6d4fbe8671cde97edc606cf"
+    },
+    "prompts": {
+      "history_message.txt": "51d204d169fdc366a3c2f4d431fd8d4b0010be1b9509d4dd98a66807ba598fe8",
+      "listener_system.txt": "30299e570d1b146cb02685d3e1f69e1a5c392aeced2f0b1991aeea7f8f2b6c23",
+      "listener_turn.txt": "e33244aafd81e10ff6af590061fc0211e1f2b332e693b2f3616eea5f0f95a9d4",
+      "planning_listener.txt": "49a60259ec14b8327f65ef13111d730090146ada3bd60af39623307966d19994",
+      "planning_speaker.txt": "48d64b0dddfdb0c534b815d0d5227736a324a6bda116a8420c5774751086c40d",
+      "predict_profile.txt": "1c16045b57327a30ca4ea8bd5e55ddc84f86ff22fedd6ad7753d51f8ca7caed5",
+      "rapport.txt": "ae347ba9c8b962ca9de0002d7e561a60cfae0f6ed15197deb30dcb4da12f644f",
+      "rate_word_neutral.txt": "8223243ce077e5108a6f8e633641d5dcccae24def77f5329be35de64fd2d0ae0",
+      "rate_word_persona.txt": "c6f62f155a90058ff56fa2eec74d5d776fd6a82319ac2bbd0fc120c33e46c0cc",
+      "speaker_open.txt": "fbdfa5d07b3e81ec858a91abafb6477cec4d66bbeab127411442e996f8142f67",
+      "speaker_reply.txt": "482a9268a7b3118d8ed78f04ed862c970ff4dc8dc0e6b80d17f94cef7bdb84fe",
+      "speaker_system.txt": "940fecdd29575e9332c4a59660d7212b5b216a382f3e4937c672ec668b16d298"
+    },
+    "src": {
+      "mtrans/__init__.py": "cb51d7b687d9ab1069363e99bb1d0a575b23a24c52f5419fd635bc22619d521a",
+      "mtrans/__main__.py": "72ea34c684e69c113495205412891fef0fe76473bca3f559e94df3cd49c40442",
+      "mtrans/authorship.py": "72f452fe6502ba01a8a997fd00d20bad10654c02199968c09c26ae14a3e716b0",
+      "mtrans/cli.py": "2372a5f1cd333bd35c0b9db2b94dcd54967b21ee640912d7f3ea5d2d7e7fdc04",
+      "mtrans/config.py": "3228346d586d86124b271d8598fb99b9cdccf4e2dc8f1201d0ca60aac437a5f7",
+      "mtrans/data.py": "b38c7a01163c4f513a8c6b1565ef71fb626e9254a5c3c2747af8b341d15bd01b",
+      "mtrans/figures.py": "063c060f31b3a7d052ffb087eddda03b54144700c3d3cbd22a9eb9739c943f91",
+      "mtrans/gate.py": "3d3c973f7560590fa7c11fa4082104d075b880e1a3e0dee54ca4cc6e2cf288d4",
+      "mtrans/h4.py": "0fca72547607df6d78ed8502824a0124f800d558a844a88311c438beee817e4f",
+      "mtrans/hashing.py": "43b9855d5f607c01f538e7aa2e77dec7e7c0fa52abe83945abbbd28a98ce0c75",
+      "mtrans/llm/__init__.py": "eb622c634e04be9b454d1aee83d21ab3fe93d6243de6a449f22ecc21700cbd66",
+      "mtrans/llm/ask.py": "7f25e1131d3071e7d56ef5770db3ba83d7156312f2e23ff25fbb2d98b9f791a8",
+      "mtrans/llm/client.py": "a6ca38b96c630361b6479a8f53b1def637cbd2e8bf26890b91bbc0895226373f",
+      "mtrans/llm/mock.py": "486c61bf1a24ea665a527d74b828432a653d14dfa663788f12e4c28a7c4d76fb",
+      "mtrans/parse.py": "c7518d7a9df5dae755fc4ac2a5dcf7675a9617bf6e886fa5ec5111d7334af6f4",
+      "mtrans/prompts.py": "265e36973af66574c689b46fb85c9038e2fd312168f489c43f0fe0508848003b",
+      "mtrans/quality.py": "271ad253812f9003de9fc052bb20fae3c6f51551467dd260f3c976d3cbb96d46",
+      "mtrans/report.py": "87839f22c5c1abbdcf85156412e5ab7f23ec65159ad0abca58619cee6e9966e7",
+      "mtrans/runlog.py": "416c44b3c3628aa69880b008d4e096c2bdd219e408c74921b193dcbfb7cd0d7f",
+      "mtrans/selfcheck.py": "d2d97e05c01509977a81b081ccf8f5c939ec06566d767481c7642de73779c456",
+      "mtrans/stats.py": "13b6bff05ef2af11c614800e71a2ef43db5a91575f98fc5347ce3a5bfacb139a",
+      "mtrans/study1.py": "47d8f7fad2e3d65e2a474d23522f63de4ec4edbf7ea3891ddce8a10e5b1d76f4",
+      "mtrans/study2.py": "a3b1543ff86b0e6a5d63fe183e8a03a190bd684b89f782b004b436ff3e4c5d58",
+      "mtrans/study3.py": "99ce8631f18471ecc8945fb1c626aa3a7ab645f82147b2b2377118952755eefb",
+      "mtrans/validate.py": "5710b5382de5288d337909e59107cff14a5a409a962efb8a7f00a9fa2a7eb610"
+    }
+  },
+  "human_split": {
+    "explore_share": 0.2,
+    "file_sha256": "de18db733c6a923c849b24699e13e392654e439ec152fdd81d48d4133becdb84",
+    "path": "osf/HUMAN_SPLIT.csv",
+    "salt": "meaning-translator-split-2026-11-20"
+  },
+  "master_seed": 20261025,
+  "model_digests": [
+    {
+      "backend": "ollama",
+      "details": {
+        "context_length": 131072,
+        "embedding_length": 4096,
+        "families": [
+          "llama"
+        ],
+        "family": "llama",
+        "format": "gguf",
+        "parameter_size": "8.0B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "id": "llama3.1-8b",
+      "name": "llama3.1:8b",
+      "size_bytes": 4920753328
+    },
+    {
+      "backend": "ollama",
+      "details": {
+        "context_length": 40960,
+        "embedding_length": 4096,
+        "families": [
+          "qwen3"
+        ],
+        "family": "qwen3",
+        "format": "gguf",
+        "parameter_size": "8.2B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "id": "qwen3-8b",
+      "name": "qwen3:8b",
+      "size_bytes": 5225388164
+    },
+    {
+      "backend": "ollama",
+      "details": {
+        "context_length": 131072,
+        "embedding_length": 3840,
+        "families": [
+          "gemma3",
+          "clip"
+        ],
+        "family": "gemma3",
+        "format": "gguf",
+        "parameter_size": "11.8B",
+        "parent_model": "dhiltgen/gemma3:12b-it-q4_K_M-llamacpp",
+        "quantization_level": "Q4_K_M",
+        "runner": "llamacpp"
+      },
+      "digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+      "id": "gemma3-12b",
+      "name": "gemma3:12b",
+      "size_bytes": 8164039732
+    },
+    {
+      "backend": "ollama",
+      "details": {
+        "context_length": 4096,
+        "embedding_length": 4096,
+        "families": [
+          "olmo2"
+        ],
+        "family": "olmo2",
+        "format": "gguf",
+        "parameter_size": "7.3B",
+        "parent_model": "",
+        "quantization_level": "Q4_K_M",
+        "runner": "ggml"
+      },
+      "digest": "4208d3b406db076e1569c97a2fb67cf9c86b845544c1a61ff218259daf9e3538",
+      "id": "olmo2-7b",
+      "name": "olmo2:7b",
+      "size_bytes": 4472032405
+    },
+    {
+      "backend": "groq",
+      "digest": null,
+      "id": "gpt-oss-120b",
+      "name": "openai/gpt-oss-120b",
+      "warning": "hosted API: provider may change weights silently; only the model name is recorded"
+    },
+    {
+      "backend": "groq",
+      "digest": null,
+      "id": "qwen3.8-27b",
+      "name": "qwen/qwen3.8-27b",
+      "warning": "hosted API: provider may change weights silently; only the model name is recorded"
+    }
+  ],
+  "models": [
+    {
+      "backend": "ollama",
+      "family": "llama",
+      "id": "llama3.1-8b",
+      "name": "llama3.1:8b"
+    },
+    {
+      "backend": "ollama",
+      "family": "qwen",
+      "id": "qwen3-8b",
+      "name": "qwen3:8b"
+    },
+    {
+      "backend": "ollama",
+      "family": "gemma",
+      "id": "gemma3-12b",
+      "name": "gemma3:12b"
+    },
+    {
+      "backend": "ollama",
+      "family": "olmo",
+      "id": "olmo2-7b",
+      "name": "olmo2:7b"
+    },
+    {
+      "backend": "groq",
+      "family": "gpt-oss",
+      "id": "gpt-oss-120b",
+      "name": "openai/gpt-oss-120b"
+    },
+    {
+      "backend": "groq",
+      "family": "qwen",
+      "id": "qwen3.8-27b",
+      "name": "qwen/qwen3.8-27b"
+    }
+  ],
+  "mtrans_version": "0.3.1",
+  "seen_ledger": {
+    "n_requests": 5592,
+    "path": "osf/SEEN_REQUESTS.sha256",
+    "sha256": "f1b656dbf652105cd5623959576aa5f5fa556da6e10d59109d3e503d142ddb1e"
+  }
+}

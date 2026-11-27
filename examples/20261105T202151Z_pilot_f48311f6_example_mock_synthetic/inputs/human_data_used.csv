@@ -1,0 +1,1981 @@
+respondent_id,dataset,word,domain,value
+zonination:0:prob,zonination,almost certainly,probability,95.0
+zonination:0:prob,zonination,highly likely,probability,90.0
+zonination:0:prob,zonination,very good chance,probability,90.0
+zonination:0:prob,zonination,probable,probability,75.0
+zonination:0:prob,zonination,likely,probability,65.0
+zonination:0:prob,zonination,probably,probability,70.0
+zonination:0:prob,zonination,we believe,probability,65.0
+zonination:0:prob,zonination,better than even,probability,70.0
+zonination:0:prob,zonination,about even,probability,50.0
+zonination:0:prob,zonination,we doubt,probability,20.0
+zonination:0:prob,zonination,improbable,probability,20.0
+zonination:0:prob,zonination,unlikely,probability,15.0
+zonination:0:prob,zonination,probably not,probability,30.0
+zonination:0:prob,zonination,little chance,probability,10.0
+zonination:0:prob,zonination,almost no chance,probability,0.0
+zonination:0:prob,zonination,highly unlikely,probability,-0.0
+zonination:0:prob,zonination,chances are slight,probability,5.0
+zonination:1:prob,zonination,almost certainly,probability,100.0
+zonination:1:prob,zonination,highly likely,probability,95.0
+zonination:1:prob,zonination,very good chance,probability,85.0
+zonination:1:prob,zonination,probable,probability,75.0
+zonination:1:prob,zonination,likely,probability,90.0
+zonination:1:prob,zonination,probably,probability,80.0
+zonination:1:prob,zonination,we believe,probability,80.0
+zonination:1:prob,zonination,better than even,probability,65.0
+zonination:1:prob,zonination,about even,probability,50.0
+zonination:1:prob,zonination,we doubt,probability,25.0
+zonination:1:prob,zonination,improbable,probability,5.0
+zonination:1:prob,zonination,unlikely,probability,25.0
+zonination:1:prob,zonination,probably not,probability,20.0
+zonination:1:prob,zonination,little chance,probability,20.0
+zonination:1:prob,zonination,almost no chance,probability,0.0
+zonination:1:prob,zonination,highly unlikely,probability,10.0
+zonination:1:prob,zonination,chances are slight,probability,10.0
+zonination:2:prob,zonination,almost certainly,probability,90.0
+zonination:2:prob,zonination,highly likely,probability,75.0
+zonination:2:prob,zonination,very good chance,probability,80.0
+zonination:2:prob,zonination,probable,probability,60.0
+zonination:2:prob,zonination,likely,probability,70.0
+zonination:2:prob,zonination,probably,probability,60.0
+zonination:2:prob,zonination,we believe,probability,70.0
+zonination:2:prob,zonination,better than even,probability,75.0
+zonination:2:prob,zonination,about even,probability,45.0
+zonination:2:prob,zonination,we doubt,probability,15.0
+zonination:2:prob,zonination,improbable,probability,0.0
+zonination:2:prob,zonination,unlikely,probability,10.0
+zonination:2:prob,zonination,probably not,probability,10.0
+zonination:2:prob,zonination,little chance,probability,0.0
+zonination:2:prob,zonination,almost no chance,probability,0.0
+zonination:2:prob,zonination,highly unlikely,probability,0.0
+zonination:2:prob,zonination,chances are slight,probability,-0.0
+zonination:3:prob,zonination,almost certainly,probability,100.0
+zonination:3:prob,zonination,highly likely,probability,95.0
+zonination:3:prob,zonination,very good chance,probability,80.0
+zonination:3:prob,zonination,probable,probability,75.0
+zonination:3:prob,zonination,likely,probability,75.0
+zonination:3:prob,zonination,probably,probability,70.0
+zonination:3:prob,zonination,we believe,probability,75.0
+zonination:3:prob,zonination,better than even,probability,60.0
+zonination:3:prob,zonination,about even,probability,50.0
+zonination:3:prob,zonination,we doubt,probability,20.0
+zonination:3:prob,zonination,improbable,probability,5.0
+zonination:3:prob,zonination,unlikely,probability,0.0
+zonination:3:prob,zonination,probably not,probability,20.0
+zonination:3:prob,zonination,little chance,probability,0.0
+zonination:3:prob,zonination,almost no chance,probability,0.0
+zonination:3:prob,zonination,highly unlikely,probability,0.0
+zonination:3:prob,zonination,chances are slight,probability,5.0
+zonination:4:prob,zonination,almost certainly,probability,95.0
+zonination:4:prob,zonination,highly likely,probability,90.0
+zonination:4:prob,zonination,very good chance,probability,75.0
+zonination:4:prob,zonination,probable,probability,75.0
+zonination:4:prob,zonination,likely,probability,75.0
+zonination:4:prob,zonination,probably,probability,70.0
+zonination:4:prob,zonination,we believe,probability,80.0
+zonination:4:prob,zonination,better than even,probability,60.0
+zonination:4:prob,zonination,about even,probability,45.0
+zonination:4:prob,zonination,we doubt,probability,5.0
+zonination:4:prob,zonination,improbable,probability,5.0
+zonination:4:prob,zonination,unlikely,probability,15.0
+zonination:4:prob,zonination,probably not,probability,25.0
+zonination:4:prob,zonination,little chance,probability,5.0
+zonination:4:prob,zonination,almost no chance,probability,0.0
+zonination:4:prob,zonination,highly unlikely,probability,0.0
+zonination:4:prob,zonination,chances are slight,probability,-0.0
+zonination:5:prob,zonination,almost certainly,probability,100.0
+zonination:5:prob,zonination,highly likely,probability,95.0
+zonination:5:prob,zonination,very good chance,probability,80.0
+zonination:5:prob,zonination,probable,probability,70.0
+zonination:5:prob,zonination,likely,probability,70.0
+zonination:5:prob,zonination,probably,probability,75.0
+zonination:5:prob,zonination,we believe,probability,65.0
+zonination:5:prob,zonination,better than even,probability,50.0
+zonination:5:prob,zonination,about even,probability,55.0
+zonination:5:prob,zonination,we doubt,probability,15.0
+zonination:5:prob,zonination,improbable,probability,5.0
+zonination:5:prob,zonination,unlikely,probability,10.0
+zonination:5:prob,zonination,probably not,probability,20.0
+zonination:5:prob,zonination,little chance,probability,10.0
+zonination:5:prob,zonination,almost no chance,probability,0.0
+zonination:5:prob,zonination,highly unlikely,probability,0.0
+zonination:5:prob,zonination,chances are slight,probability,-0.0
+zonination:6:prob,zonination,almost certainly,probability,75.0
+zonination:6:prob,zonination,highly likely,probability,85.0
+zonination:6:prob,zonination,very good chance,probability,80.0
+zonination:6:prob,zonination,probable,probability,60.0
+zonination:6:prob,zonination,likely,probability,65.0
+zonination:6:prob,zonination,probably,probability,75.0
+zonination:6:prob,zonination,we believe,probability,65.0
+zonination:6:prob,zonination,better than even,probability,65.0
+zonination:6:prob,zonination,about even,probability,55.0
+zonination:6:prob,zonination,we doubt,probability,20.0
+zonination:6:prob,zonination,improbable,probability,25.0
+zonination:6:prob,zonination,unlikely,probability,25.0
+zonination:6:prob,zonination,probably not,probability,25.0
+zonination:6:prob,zonination,little chance,probability,20.0
+zonination:6:prob,zonination,almost no chance,probability,20.0
+zonination:6:prob,zonination,highly unlikely,probability,5.0
+zonination:6:prob,zonination,chances are slight,probability,20.0
+zonination:7:prob,zonination,almost certainly,probability,95.0
+zonination:7:prob,zonination,highly likely,probability,85.0
+zonination:7:prob,zonination,very good chance,probability,75.0
+zonination:7:prob,zonination,probable,probability,60.0
+zonination:7:prob,zonination,likely,probability,70.0
+zonination:7:prob,zonination,probably,probability,75.0
+zonination:7:prob,zonination,we believe,probability,70.0
+zonination:7:prob,zonination,better than even,probability,55.0
+zonination:7:prob,zonination,about even,probability,50.0
+zonination:7:prob,zonination,we doubt,probability,20.0
+zonination:7:prob,zonination,improbable,probability,15.0
+zonination:7:prob,zonination,unlikely,probability,15.0
+zonination:7:prob,zonination,probably not,probability,30.0
+zonination:7:prob,zonination,little chance,probability,10.0
+zonination:7:prob,zonination,almost no chance,probability,5.0
+zonination:7:prob,zonination,highly unlikely,probability,0.0
+zonination:7:prob,zonination,chances are slight,probability,10.0
+zonination:8:prob,zonination,almost certainly,probability,95.0
+zonination:8:prob,zonination,highly likely,probability,100.0
+zonination:8:prob,zonination,very good chance,probability,80.0
+zonination:8:prob,zonination,probable,probability,70.0
+zonination:8:prob,zonination,likely,probability,80.0
+zonination:8:prob,zonination,probably,probability,80.0
+zonination:8:prob,zonination,we believe,probability,70.0
+zonination:8:prob,zonination,better than even,probability,60.0
+zonination:8:prob,zonination,about even,probability,55.0
+zonination:8:prob,zonination,we doubt,probability,35.0
+zonination:8:prob,zonination,improbable,probability,15.0
+zonination:8:prob,zonination,unlikely,probability,30.0
+zonination:8:prob,zonination,probably not,probability,30.0
+zonination:8:prob,zonination,little chance,probability,20.0
+zonination:8:prob,zonination,almost no chance,probability,15.0
+zonination:8:prob,zonination,highly unlikely,probability,10.0
+zonination:8:prob,zonination,chances are slight,probability,15.0
+zonination:9:prob,zonination,almost certainly,probability,100.0
+zonination:9:prob,zonination,highly likely,probability,85.0
+zonination:9:prob,zonination,very good chance,probability,85.0
+zonination:9:prob,zonination,probable,probability,80.0
+zonination:9:prob,zonination,likely,probability,65.0
+zonination:9:prob,zonination,probably,probability,75.0
+zonination:9:prob,zonination,we believe,probability,80.0
+zonination:9:prob,zonination,better than even,probability,60.0
+zonination:9:prob,zonination,about even,probability,45.0
+zonination:9:prob,zonination,we doubt,probability,25.0
+zonination:9:prob,zonination,improbable,probability,15.0
+zonination:9:prob,zonination,unlikely,probability,20.0
+zonination:9:prob,zonination,probably not,probability,25.0
+zonination:9:prob,zonination,little chance,probability,20.0
+zonination:9:prob,zonination,almost no chance,probability,5.0
+zonination:9:prob,zonination,highly unlikely,probability,0.0
+zonination:9:prob,zonination,chances are slight,probability,5.0
+zonination:10:prob,zonination,almost certainly,probability,100.0
+zonination:10:prob,zonination,highly likely,probability,85.0
+zonination:10:prob,zonination,very good chance,probability,90.0
+zonination:10:prob,zonination,probable,probability,75.0
+zonination:10:prob,zonination,likely,probability,90.0
+zonination:10:prob,zonination,probably,probability,95.0
+zonination:10:prob,zonination,we believe,probability,85.0
+zonination:10:prob,zonination,better than even,probability,65.0
+zonination:10:prob,zonination,about even,probability,50.0
+zonination:10:prob,zonination,we doubt,probability,15.0
+zonination:10:prob,zonination,improbable,probability,10.0
+zonination:10:prob,zonination,unlikely,probability,40.0
+zonination:10:prob,zonination,probably not,probability,30.0
+zonination:10:prob,zonination,little chance,probability,10.0
+zonination:10:prob,zonination,almost no chance,probability,-0.0
+zonination:10:prob,zonination,highly unlikely,probability,0.0
+zonination:10:prob,zonination,chances are slight,probability,5.0
+zonination:11:prob,zonination,almost certainly,probability,95.0
+zonination:11:prob,zonination,highly likely,probability,95.0
+zonination:11:prob,zonination,very good chance,probability,90.0
+zonination:11:prob,zonination,probable,probability,65.0
+zonination:11:prob,zonination,likely,probability,80.0
+zonination:11:prob,zonination,probably,probability,80.0
+zonination:11:prob,zonination,we believe,probability,75.0
+zonination:11:prob,zonination,better than even,probability,60.0
+zonination:11:prob,zonination,about even,probability,55.0
+zonination:11:prob,zonination,we doubt,probability,20.0
+zonination:11:prob,zonination,improbable,probability,15.0
+zonination:11:prob,zonination,unlikely,probability,25.0
+zonination:11:prob,zonination,probably not,probability,25.0
+zonination:11:prob,zonination,little chance,probability,25.0
+zonination:11:prob,zonination,almost no chance,probability,10.0
+zonination:11:prob,zonination,highly unlikely,probability,5.0
+zonination:11:prob,zonination,chances are slight,probability,10.0
+zonination:12:prob,zonination,almost certainly,probability,100.0
+zonination:12:prob,zonination,highly likely,probability,100.0
+zonination:12:prob,zonination,very good chance,probability,85.0
+zonination:12:prob,zonination,probable,probability,75.0
+zonination:12:prob,zonination,likely,probability,75.0
+zonination:12:prob,zonination,probably,probability,70.0
+zonination:12:prob,zonination,we believe,probability,75.0
+zonination:12:prob,zonination,better than even,probability,60.0
+zonination:12:prob,zonination,about even,probability,65.0
+zonination:12:prob,zonination,we doubt,probability,5.0
+zonination:12:prob,zonination,improbable,probability,5.0
+zonination:12:prob,zonination,unlikely,probability,20.0
+zonination:12:prob,zonination,probably not,probability,15.0
+zonination:12:prob,zonination,little chance,probability,0.0
+zonination:12:prob,zonination,almost no chance,probability,0.0
+zonination:12:prob,zonination,highly unlikely,probability,-0.0
+zonination:12:prob,zonination,chances are slight,probability,5.0
+zonination:13:prob,zonination,almost certainly,probability,100.0
+zonination:13:prob,zonination,highly likely,probability,95.0
+zonination:13:prob,zonination,very good chance,probability,85.0
+zonination:13:prob,zonination,probable,probability,80.0
+zonination:13:prob,zonination,likely,probability,80.0
+zonination:13:prob,zonination,probably,probability,75.0
+zonination:13:prob,zonination,we believe,probability,85.0
+zonination:13:prob,zonination,better than even,probability,70.0
+zonination:13:prob,zonination,about even,probability,60.0
+zonination:13:prob,zonination,we doubt,probability,20.0
+zonination:13:prob,zonination,improbable,probability,0.0
+zonination:13:prob,zonination,unlikely,probability,10.0
+zonination:13:prob,zonination,probably not,probability,15.0
+zonination:13:prob,zonination,little chance,probability,10.0
+zonination:13:prob,zonination,almost no chance,probability,0.0
+zonination:13:prob,zonination,highly unlikely,probability,0.0
+zonination:13:prob,zonination,chances are slight,probability,0.0
+zonination:14:prob,zonination,almost certainly,probability,100.0
+zonination:14:prob,zonination,highly likely,probability,90.0
+zonination:14:prob,zonination,very good chance,probability,80.0
+zonination:14:prob,zonination,probable,probability,65.0
+zonination:14:prob,zonination,likely,probability,75.0
+zonination:14:prob,zonination,probably,probability,80.0
+zonination:14:prob,zonination,we believe,probability,80.0
+zonination:14:prob,zonination,better than even,probability,55.0
+zonination:14:prob,zonination,about even,probability,45.0
+zonination:14:prob,zonination,we doubt,probability,35.0
+zonination:14:prob,zonination,improbable,probability,30.0
+zonination:14:prob,zonination,unlikely,probability,20.0
+zonination:14:prob,zonination,probably not,probability,25.0
+zonination:14:prob,zonination,little chance,probability,5.0
+zonination:14:prob,zonination,almost no chance,probability,0.0
+zonination:14:prob,zonination,highly unlikely,probability,-0.0
+zonination:14:prob,zonination,chances are slight,probability,10.0
+zonination:15:prob,zonination,almost certainly,probability,90.0
+zonination:15:prob,zonination,highly likely,probability,70.0
+zonination:15:prob,zonination,very good chance,probability,80.0
+zonination:15:prob,zonination,probable,probability,70.0
+zonination:15:prob,zonination,likely,probability,65.0
+zonination:15:prob,zonination,probably,probability,65.0
+zonination:15:prob,zonination,we believe,probability,75.0
+zonination:15:prob,zonination,better than even,probability,60.0
+zonination:15:prob,zonination,about even,probability,50.0
+zonination:15:prob,zonination,we doubt,probability,20.0
+zonination:15:prob,zonination,improbable,probability,10.0
+zonination:15:prob,zonination,unlikely,probability,15.0
+zonination:15:prob,zonination,probably not,probability,25.0
+zonination:15:prob,zonination,little chance,probability,10.0
+zonination:15:prob,zonination,almost no chance,probability,0.0
+zonination:15:prob,zonination,highly unlikely,probability,5.0
+zonination:15:prob,zonination,chances are slight,probability,10.0
+zonination:16:prob,zonination,almost certainly,probability,100.0
+zonination:16:prob,zonination,highly likely,probability,100.0
+zonination:16:prob,zonination,very good chance,probability,90.0
+zonination:16:prob,zonination,probable,probability,80.0
+zonination:16:prob,zonination,likely,probability,80.0
+zonination:16:prob,zonination,probably,probability,75.0
+zonination:16:prob,zonination,we believe,probability,90.0
+zonination:16:prob,zonination,better than even,probability,60.0
+zonination:16:prob,zonination,about even,probability,60.0
+zonination:16:prob,zonination,we doubt,probability,30.0
+zonination:16:prob,zonination,improbable,probability,20.0
+zonination:16:prob,zonination,unlikely,probability,20.0
+zonination:16:prob,zonination,probably not,probability,20.0
+zonination:16:prob,zonination,little chance,probability,25.0
+zonination:16:prob,zonination,almost no chance,probability,10.0
+zonination:16:prob,zonination,highly unlikely,probability,10.0
+zonination:16:prob,zonination,chances are slight,probability,15.0
+zonination:17:prob,zonination,almost certainly,probability,100.0
+zonination:17:prob,zonination,highly likely,probability,90.0
+zonination:17:prob,zonination,very good chance,probability,70.0
+zonination:17:prob,zonination,probable,probability,75.0
+zonination:17:prob,zonination,likely,probability,75.0
+zonination:17:prob,zonination,probably,probability,70.0
+zonination:17:prob,zonination,we believe,probability,60.0
+zonination:17:prob,zonination,better than even,probability,55.0
+zonination:17:prob,zonination,about even,probability,40.0
+zonination:17:prob,zonination,we doubt,probability,25.0
+zonination:17:prob,zonination,improbable,probability,5.0
+zonination:17:prob,zonination,unlikely,probability,15.0
+zonination:17:prob,zonination,probably not,probability,25.0
+zonination:17:prob,zonination,little chance,probability,0.0
+zonination:17:prob,zonination,almost no chance,probability,0.0
+zonination:17:prob,zonination,highly unlikely,probability,0.0
+zonination:17:prob,zonination,chances are slight,probability,5.0
+zonination:18:prob,zonination,almost certainly,probability,100.0
+zonination:18:prob,zonination,highly likely,probability,80.0
+zonination:18:prob,zonination,very good chance,probability,90.0
+zonination:18:prob,zonination,probable,probability,65.0
+zonination:18:prob,zonination,likely,probability,65.0
+zonination:18:prob,zonination,probably,probability,70.0
+zonination:18:prob,zonination,we believe,probability,60.0
+zonination:18:prob,zonination,better than even,probability,70.0
+zonination:18:prob,zonination,about even,probability,50.0
+zonination:18:prob,zonination,we doubt,probability,45.0
+zonination:18:prob,zonination,improbable,probability,30.0
+zonination:18:prob,zonination,unlikely,probability,15.0
+zonination:18:prob,zonination,probably not,probability,40.0
+zonination:18:prob,zonination,little chance,probability,30.0
+zonination:18:prob,zonination,almost no chance,probability,20.0
+zonination:18:prob,zonination,highly unlikely,probability,20.0
+zonination:18:prob,zonination,chances are slight,probability,25.0
+zonination:19:prob,zonination,almost certainly,probability,100.0
+zonination:19:prob,zonination,highly likely,probability,80.0
+zonination:19:prob,zonination,very good chance,probability,70.0
+zonination:19:prob,zonination,probable,probability,75.0
+zonination:19:prob,zonination,likely,probability,75.0
+zonination:19:prob,zonination,probably,probability,85.0
+zonination:19:prob,zonination,we believe,probability,65.0
+zonination:19:prob,zonination,better than even,probability,60.0
+zonination:19:prob,zonination,about even,probability,50.0
+zonination:19:prob,zonination,we doubt,probability,20.0
+zonination:19:prob,zonination,improbable,probability,15.0
+zonination:19:prob,zonination,unlikely,probability,20.0
+zonination:19:prob,zonination,probably not,probability,35.0
+zonination:19:prob,zonination,little chance,probability,5.0
+zonination:19:prob,zonination,almost no chance,probability,5.0
+zonination:19:prob,zonination,highly unlikely,probability,5.0
+zonination:19:prob,zonination,chances are slight,probability,5.0
+zonination:20:prob,zonination,almost certainly,probability,90.0
+zonination:20:prob,zonination,highly likely,probability,95.0
+zonination:20:prob,zonination,very good chance,probability,95.0
+zonination:20:prob,zonination,probable,probability,80.0
+zonination:20:prob,zonination,likely,probability,70.0
+zonination:20:prob,zonination,probably,probability,75.0
+zonination:20:prob,zonination,we believe,probability,65.0
+zonination:20:prob,zonination,better than even,probability,65.0
+zonination:20:prob,zonination,about even,probability,45.0
+zonination:20:prob,zonination,we doubt,probability,15.0
+zonination:20:prob,zonination,improbable,probability,15.0
+zonination:20:prob,zonination,unlikely,probability,25.0
+zonination:20:prob,zonination,probably not,probability,20.0
+zonination:20:prob,zonination,little chance,probability,0.0
+zonination:20:prob,zonination,almost no chance,probability,0.0
+zonination:20:prob,zonination,highly unlikely,probability,5.0
+zonination:20:prob,zonination,chances are slight,probability,10.0
+zonination:21:prob,zonination,almost certainly,probability,85.0
+zonination:21:prob,zonination,highly likely,probability,70.0
+zonination:21:prob,zonination,very good chance,probability,85.0
+zonination:21:prob,zonination,probable,probability,75.0
+zonination:21:prob,zonination,likely,probability,65.0
+zonination:21:prob,zonination,probably,probability,65.0
+zonination:21:prob,zonination,we believe,probability,80.0
+zonination:21:prob,zonination,better than even,probability,65.0
+zonination:21:prob,zonination,about even,probability,60.0
+zonination:21:prob,zonination,we doubt,probability,45.0
+zonination:21:prob,zonination,improbable,probability,25.0
+zonination:21:prob,zonination,unlikely,probability,25.0
+zonination:21:prob,zonination,probably not,probability,35.0
+zonination:21:prob,zonination,little chance,probability,20.0
+zonination:21:prob,zonination,almost no chance,probability,15.0
+zonination:21:prob,zonination,highly unlikely,probability,25.0
+zonination:21:prob,zonination,chances are slight,probability,20.0
+zonination:22:prob,zonination,almost certainly,probability,100.0
+zonination:22:prob,zonination,highly likely,probability,90.0
+zonination:22:prob,zonination,very good chance,probability,80.0
+zonination:22:prob,zonination,probable,probability,75.0
+zonination:22:prob,zonination,likely,probability,80.0
+zonination:22:prob,zonination,probably,probability,80.0
+zonination:22:prob,zonination,we believe,probability,80.0
+zonination:22:prob,zonination,better than even,probability,65.0
+zonination:22:prob,zonination,about even,probability,50.0
+zonination:22:prob,zonination,we doubt,probability,20.0
+zonination:22:prob,zonination,improbable,probability,10.0
+zonination:22:prob,zonination,unlikely,probability,5.0
+zonination:22:prob,zonination,probably not,probability,20.0
+zonination:22:prob,zonination,little chance,probability,5.0
+zonination:22:prob,zonination,almost no chance,probability,0.0
+zonination:22:prob,zonination,highly unlikely,probability,0.0
+zonination:22:prob,zonination,chances are slight,probability,-0.0
+zonination:23:prob,zonination,almost certainly,probability,95.0
+zonination:23:prob,zonination,highly likely,probability,90.0
+zonination:23:prob,zonination,very good chance,probability,85.0
+zonination:23:prob,zonination,probable,probability,65.0
+zonination:23:prob,zonination,likely,probability,60.0
+zonination:23:prob,zonination,probably,probability,70.0
+zonination:23:prob,zonination,we believe,probability,60.0
+zonination:23:prob,zonination,better than even,probability,55.0
+zonination:23:prob,zonination,about even,probability,50.0
+zonination:23:prob,zonination,we doubt,probability,5.0
+zonination:23:prob,zonination,improbable,probability,-0.0
+zonination:23:prob,zonination,unlikely,probability,10.0
+zonination:23:prob,zonination,probably not,probability,25.0
+zonination:23:prob,zonination,little chance,probability,5.0
+zonination:23:prob,zonination,almost no chance,probability,0.0
+zonination:23:prob,zonination,highly unlikely,probability,-0.0
+zonination:23:prob,zonination,chances are slight,probability,-0.0
+zonination:24:prob,zonination,almost certainly,probability,80.0
+zonination:24:prob,zonination,highly likely,probability,80.0
+zonination:24:prob,zonination,very good chance,probability,75.0
+zonination:24:prob,zonination,probable,probability,65.0
+zonination:24:prob,zonination,likely,probability,70.0
+zonination:24:prob,zonination,probably,probability,70.0
+zonination:24:prob,zonination,we believe,probability,70.0
+zonination:24:prob,zonination,better than even,probability,60.0
+zonination:24:prob,zonination,about even,probability,50.0
+zonination:24:prob,zonination,we doubt,probability,35.0
+zonination:24:prob,zonination,improbable,probability,15.0
+zonination:24:prob,zonination,unlikely,probability,25.0
+zonination:24:prob,zonination,probably not,probability,30.0
+zonination:24:prob,zonination,little chance,probability,25.0
+zonination:24:prob,zonination,almost no chance,probability,25.0
+zonination:24:prob,zonination,highly unlikely,probability,20.0
+zonination:24:prob,zonination,chances are slight,probability,15.0
+zonination:25:prob,zonination,almost certainly,probability,100.0
+zonination:25:prob,zonination,highly likely,probability,95.0
+zonination:25:prob,zonination,very good chance,probability,65.0
+zonination:25:prob,zonination,probable,probability,65.0
+zonination:25:prob,zonination,likely,probability,85.0
+zonination:25:prob,zonination,probably,probability,75.0
+zonination:25:prob,zonination,we believe,probability,65.0
+zonination:25:prob,zonination,better than even,probability,55.0
+zonination:25:prob,zonination,about even,probability,50.0
+zonination:25:prob,zonination,we doubt,probability,25.0
+zonination:25:prob,zonination,improbable,probability,15.0
+zonination:25:prob,zonination,unlikely,probability,25.0
+zonination:25:prob,zonination,probably not,probability,35.0
+zonination:25:prob,zonination,little chance,probability,10.0
+zonination:25:prob,zonination,almost no chance,probability,10.0
+zonination:25:prob,zonination,highly unlikely,probability,10.0
+zonination:25:prob,zonination,chances are slight,probability,15.0
+zonination:26:prob,zonination,almost certainly,probability,80.0
+zonination:26:prob,zonination,highly likely,probability,75.0
+zonination:26:prob,zonination,very good chance,probability,65.0
+zonination:26:prob,zonination,probable,probability,55.0
+zonination:26:prob,zonination,likely,probability,55.0
+zonination:26:prob,zonination,probably,probability,55.0
+zonination:26:prob,zonination,we believe,probability,55.0
+zonination:26:prob,zonination,better than even,probability,45.0
+zonination:26:prob,zonination,about even,probability,45.0
+zonination:26:prob,zonination,we doubt,probability,20.0
+zonination:26:prob,zonination,improbable,probability,5.0
+zonination:26:prob,zonination,unlikely,probability,10.0
+zonination:26:prob,zonination,probably not,probability,25.0
+zonination:26:prob,zonination,little chance,probability,5.0
+zonination:26:prob,zonination,almost no chance,probability,10.0
+zonination:26:prob,zonination,highly unlikely,probability,15.0
+zonination:26:prob,zonination,chances are slight,probability,10.0
+zonination:27:prob,zonination,almost certainly,probability,95.0
+zonination:27:prob,zonination,highly likely,probability,90.0
+zonination:27:prob,zonination,very good chance,probability,70.0
+zonination:27:prob,zonination,probable,probability,70.0
+zonination:27:prob,zonination,likely,probability,85.0
+zonination:27:prob,zonination,probably,probability,70.0
+zonination:27:prob,zonination,we believe,probability,65.0
+zonination:27:prob,zonination,better than even,probability,55.0
+zonination:27:prob,zonination,about even,probability,45.0
+zonination:27:prob,zonination,we doubt,probability,20.0
+zonination:27:prob,zonination,improbable,probability,-0.0
+zonination:27:prob,zonination,unlikely,probability,15.0
+zonination:27:prob,zonination,probably not,probability,10.0
+zonination:27:prob,zonination,little chance,probability,0.0
+zonination:27:prob,zonination,almost no chance,probability,0.0
+zonination:27:prob,zonination,highly unlikely,probability,0.0
+zonination:27:prob,zonination,chances are slight,probability,20.0
+zonination:28:prob,zonination,almost certainly,probability,85.0
+zonination:28:prob,zonination,highly likely,probability,100.0
+zonination:28:prob,zonination,very good chance,probability,85.0
+zonination:28:prob,zonination,probable,probability,85.0
+zonination:28:prob,zonination,likely,probability,75.0
+zonination:28:prob,zonination,probably,probability,80.0
+zonination:28:prob,zonination,we believe,probability,70.0
+zonination:28:prob,zonination,better than even,probability,55.0
+zonination:28:prob,zonination,about even,probability,55.0
+zonination:28:prob,zonination,we doubt,probability,30.0
+zonination:28:prob,zonination,improbable,probability,25.0
+zonination:28:prob,zonination,unlikely,probability,25.0
+zonination:28:prob,zonination,probably not,probability,35.0
+zonination:28:prob,zonination,little chance,probability,15.0
+zonination:28:prob,zonination,almost no chance,probability,10.0
+zonination:28:prob,zonination,highly unlikely,probability,5.0
+zonination:28:prob,zonination,chances are slight,probability,5.0
+zonination:29:prob,zonination,almost certainly,probability,85.0
+zonination:29:prob,zonination,highly likely,probability,65.0
+zonination:29:prob,zonination,very good chance,probability,65.0
+zonination:29:prob,zonination,probable,probability,65.0
+zonination:29:prob,zonination,likely,probability,50.0
+zonination:29:prob,zonination,probably,probability,65.0
+zonination:29:prob,zonination,we believe,probability,65.0
+zonination:29:prob,zonination,better than even,probability,45.0
+zonination:29:prob,zonination,about even,probability,35.0
+zonination:29:prob,zonination,we doubt,probability,0.0
+zonination:29:prob,zonination,improbable,probability,-0.0
+zonination:29:prob,zonination,unlikely,probability,-0.0
+zonination:29:prob,zonination,probably not,probability,25.0
+zonination:29:prob,zonination,little chance,probability,-0.0
+zonination:29:prob,zonination,almost no chance,probability,0.0
+zonination:29:prob,zonination,highly unlikely,probability,-0.0
+zonination:29:prob,zonination,chances are slight,probability,0.0
+zonination:30:prob,zonination,almost certainly,probability,85.0
+zonination:30:prob,zonination,highly likely,probability,75.0
+zonination:30:prob,zonination,very good chance,probability,70.0
+zonination:30:prob,zonination,probable,probability,70.0
+zonination:30:prob,zonination,likely,probability,80.0
+zonination:30:prob,zonination,probably,probability,60.0
+zonination:30:prob,zonination,we believe,probability,70.0
+zonination:30:prob,zonination,better than even,probability,65.0
+zonination:30:prob,zonination,about even,probability,60.0
+zonination:30:prob,zonination,we doubt,probability,40.0
+zonination:30:prob,zonination,improbable,probability,25.0
+zonination:30:prob,zonination,unlikely,probability,30.0
+zonination:30:prob,zonination,probably not,probability,30.0
+zonination:30:prob,zonination,little chance,probability,30.0
+zonination:30:prob,zonination,almost no chance,probability,10.0
+zonination:30:prob,zonination,highly unlikely,probability,25.0
+zonination:30:prob,zonination,chances are slight,probability,15.0
+zonination:31:prob,zonination,almost certainly,probability,100.0
+zonination:31:prob,zonination,highly likely,probability,95.0
+zonination:31:prob,zonination,very good chance,probability,90.0
+zonination:31:prob,zonination,probable,probability,80.0
+zonination:31:prob,zonination,likely,probability,75.0
+zonination:31:prob,zonination,probably,probability,85.0
+zonination:31:prob,zonination,we believe,probability,85.0
+zonination:31:prob,zonination,better than even,probability,60.0
+zonination:31:prob,zonination,about even,probability,55.0
+zonination:31:prob,zonination,we doubt,probability,20.0
+zonination:31:prob,zonination,improbable,probability,5.0
+zonination:31:prob,zonination,unlikely,probability,10.0
+zonination:31:prob,zonination,probably not,probability,20.0
+zonination:31:prob,zonination,little chance,probability,0.0
+zonination:31:prob,zonination,almost no chance,probability,0.0
+zonination:31:prob,zonination,highly unlikely,probability,0.0
+zonination:31:prob,zonination,chances are slight,probability,10.0
+zonination:32:prob,zonination,almost certainly,probability,95.0
+zonination:32:prob,zonination,highly likely,probability,75.0
+zonination:32:prob,zonination,very good chance,probability,70.0
+zonination:32:prob,zonination,probable,probability,50.0
+zonination:32:prob,zonination,likely,probability,65.0
+zonination:32:prob,zonination,probably,probability,55.0
+zonination:32:prob,zonination,we believe,probability,50.0
+zonination:32:prob,zonination,better than even,probability,55.0
+zonination:32:prob,zonination,about even,probability,40.0
+zonination:32:prob,zonination,we doubt,probability,20.0
+zonination:32:prob,zonination,improbable,probability,20.0
+zonination:32:prob,zonination,unlikely,probability,25.0
+zonination:32:prob,zonination,probably not,probability,35.0
+zonination:32:prob,zonination,little chance,probability,15.0
+zonination:32:prob,zonination,almost no chance,probability,5.0
+zonination:32:prob,zonination,highly unlikely,probability,10.0
+zonination:32:prob,zonination,chances are slight,probability,25.0
+zonination:33:prob,zonination,almost certainly,probability,95.0
+zonination:33:prob,zonination,highly likely,probability,75.0
+zonination:33:prob,zonination,very good chance,probability,80.0
+zonination:33:prob,zonination,probable,probability,70.0
+zonination:33:prob,zonination,likely,probability,70.0
+zonination:33:prob,zonination,probably,probability,80.0
+zonination:33:prob,zonination,we believe,probability,65.0
+zonination:33:prob,zonination,better than even,probability,55.0
+zonination:33:prob,zonination,about even,probability,50.0
+zonination:33:prob,zonination,we doubt,probability,5.0
+zonination:33:prob,zonination,improbable,probability,0.0
+zonination:33:prob,zonination,unlikely,probability,5.0
+zonination:33:prob,zonination,probably not,probability,10.0
+zonination:33:prob,zonination,little chance,probability,-0.0
+zonination:33:prob,zonination,almost no chance,probability,0.0
+zonination:33:prob,zonination,highly unlikely,probability,0.0
+zonination:33:prob,zonination,chances are slight,probability,0.0
+zonination:34:prob,zonination,almost certainly,probability,100.0
+zonination:34:prob,zonination,highly likely,probability,95.0
+zonination:34:prob,zonination,very good chance,probability,90.0
+zonination:34:prob,zonination,probable,probability,80.0
+zonination:34:prob,zonination,likely,probability,75.0
+zonination:34:prob,zonination,probably,probability,80.0
+zonination:34:prob,zonination,we believe,probability,80.0
+zonination:34:prob,zonination,better than even,probability,75.0
+zonination:34:prob,zonination,about even,probability,65.0
+zonination:34:prob,zonination,we doubt,probability,30.0
+zonination:34:prob,zonination,improbable,probability,15.0
+zonination:34:prob,zonination,unlikely,probability,15.0
+zonination:34:prob,zonination,probably not,probability,25.0
+zonination:34:prob,zonination,little chance,probability,-0.0
+zonination:34:prob,zonination,almost no chance,probability,-0.0
+zonination:34:prob,zonination,highly unlikely,probability,0.0
+zonination:34:prob,zonination,chances are slight,probability,5.0
+zonination:35:prob,zonination,almost certainly,probability,100.0
+zonination:35:prob,zonination,highly likely,probability,100.0
+zonination:35:prob,zonination,very good chance,probability,75.0
+zonination:35:prob,zonination,probable,probability,75.0
+zonination:35:prob,zonination,likely,probability,70.0
+zonination:35:prob,zonination,probably,probability,85.0
+zonination:35:prob,zonination,we believe,probability,70.0
+zonination:35:prob,zonination,better than even,probability,75.0
+zonination:35:prob,zonination,about even,probability,55.0
+zonination:35:prob,zonination,we doubt,probability,30.0
+zonination:35:prob,zonination,improbable,probability,20.0
+zonination:35:prob,zonination,unlikely,probability,15.0
+zonination:35:prob,zonination,probably not,probability,25.0
+zonination:35:prob,zonination,little chance,probability,10.0
+zonination:35:prob,zonination,almost no chance,probability,5.0
+zonination:35:prob,zonination,highly unlikely,probability,5.0
+zonination:35:prob,zonination,chances are slight,probability,15.0
+zonination:36:prob,zonination,almost certainly,probability,100.0
+zonination:36:prob,zonination,highly likely,probability,80.0
+zonination:36:prob,zonination,very good chance,probability,95.0
+zonination:36:prob,zonination,probable,probability,90.0
+zonination:36:prob,zonination,likely,probability,80.0
+zonination:36:prob,zonination,probably,probability,75.0
+zonination:36:prob,zonination,we believe,probability,90.0
+zonination:36:prob,zonination,better than even,probability,65.0
+zonination:36:prob,zonination,about even,probability,60.0
+zonination:36:prob,zonination,we doubt,probability,35.0
+zonination:36:prob,zonination,improbable,probability,10.0
+zonination:36:prob,zonination,unlikely,probability,20.0
+zonination:36:prob,zonination,probably not,probability,25.0
+zonination:36:prob,zonination,little chance,probability,10.0
+zonination:36:prob,zonination,almost no chance,probability,0.0
+zonination:36:prob,zonination,highly unlikely,probability,20.0
+zonination:36:prob,zonination,chances are slight,probability,15.0
+zonination:37:prob,zonination,almost certainly,probability,90.0
+zonination:37:prob,zonination,highly likely,probability,75.0
+zonination:37:prob,zonination,very good chance,probability,70.0
+zonination:37:prob,zonination,probable,probability,65.0
+zonination:37:prob,zonination,likely,probability,70.0
+zonination:37:prob,zonination,probably,probability,65.0
+zonination:37:prob,zonination,we believe,probability,70.0
+zonination:37:prob,zonination,better than even,probability,50.0
+zonination:37:prob,zonination,about even,probability,45.0
+zonination:37:prob,zonination,we doubt,probability,5.0
+zonination:37:prob,zonination,improbable,probability,5.0
+zonination:37:prob,zonination,unlikely,probability,10.0
+zonination:37:prob,zonination,probably not,probability,20.0
+zonination:37:prob,zonination,little chance,probability,0.0
+zonination:37:prob,zonination,almost no chance,probability,-0.0
+zonination:37:prob,zonination,highly unlikely,probability,0.0
+zonination:37:prob,zonination,chances are slight,probability,5.0
+zonination:38:prob,zonination,almost certainly,probability,90.0
+zonination:38:prob,zonination,highly likely,probability,85.0
+zonination:38:prob,zonination,very good chance,probability,80.0
+zonination:38:prob,zonination,probable,probability,80.0
+zonination:38:prob,zonination,likely,probability,85.0
+zonination:38:prob,zonination,probably,probability,75.0
+zonination:38:prob,zonination,we believe,probability,70.0
+zonination:38:prob,zonination,better than even,probability,55.0
+zonination:38:prob,zonination,about even,probability,40.0
+zonination:38:prob,zonination,we doubt,probability,25.0
+zonination:38:prob,zonination,improbable,probability,5.0
+zonination:38:prob,zonination,unlikely,probability,20.0
+zonination:38:prob,zonination,probably not,probability,25.0
+zonination:38:prob,zonination,little chance,probability,10.0
+zonination:38:prob,zonination,almost no chance,probability,0.0
+zonination:38:prob,zonination,highly unlikely,probability,5.0
+zonination:38:prob,zonination,chances are slight,probability,5.0
+zonination:39:prob,zonination,almost certainly,probability,100.0
+zonination:39:prob,zonination,highly likely,probability,100.0
+zonination:39:prob,zonination,very good chance,probability,90.0
+zonination:39:prob,zonination,probable,probability,75.0
+zonination:39:prob,zonination,likely,probability,75.0
+zonination:39:prob,zonination,probably,probability,75.0
+zonination:39:prob,zonination,we believe,probability,65.0
+zonination:39:prob,zonination,better than even,probability,65.0
+zonination:39:prob,zonination,about even,probability,50.0
+zonination:39:prob,zonination,we doubt,probability,25.0
+zonination:39:prob,zonination,improbable,probability,20.0
+zonination:39:prob,zonination,unlikely,probability,10.0
+zonination:39:prob,zonination,probably not,probability,25.0
+zonination:39:prob,zonination,little chance,probability,10.0
+zonination:39:prob,zonination,almost no chance,probability,-0.0
+zonination:39:prob,zonination,highly unlikely,probability,0.0
+zonination:39:prob,zonination,chances are slight,probability,10.0
+zonination:40:prob,zonination,almost certainly,probability,100.0
+zonination:40:prob,zonination,highly likely,probability,95.0
+zonination:40:prob,zonination,very good chance,probability,90.0
+zonination:40:prob,zonination,probable,probability,80.0
+zonination:40:prob,zonination,likely,probability,70.0
+zonination:40:prob,zonination,probably,probability,95.0
+zonination:40:prob,zonination,we believe,probability,60.0
+zonination:40:prob,zonination,better than even,probability,65.0
+zonination:40:prob,zonination,about even,probability,55.0
+zonination:40:prob,zonination,we doubt,probability,30.0
+zonination:40:prob,zonination,improbable,probability,5.0
+zonination:40:prob,zonination,unlikely,probability,0.0
+zonination:40:prob,zonination,probably not,probability,25.0
+zonination:40:prob,zonination,little chance,probability,0.0
+zonination:40:prob,zonination,almost no chance,probability,-0.0
+zonination:40:prob,zonination,highly unlikely,probability,0.0
+zonination:40:prob,zonination,chances are slight,probability,10.0
+zonination:41:prob,zonination,almost certainly,probability,85.0
+zonination:41:prob,zonination,highly likely,probability,80.0
+zonination:41:prob,zonination,very good chance,probability,65.0
+zonination:41:prob,zonination,probable,probability,70.0
+zonination:41:prob,zonination,likely,probability,65.0
+zonination:41:prob,zonination,probably,probability,70.0
+zonination:41:prob,zonination,we believe,probability,75.0
+zonination:41:prob,zonination,better than even,probability,60.0
+zonination:41:prob,zonination,about even,probability,55.0
+zonination:41:prob,zonination,we doubt,probability,5.0
+zonination:41:prob,zonination,improbable,probability,15.0
+zonination:41:prob,zonination,unlikely,probability,15.0
+zonination:41:prob,zonination,probably not,probability,20.0
+zonination:41:prob,zonination,little chance,probability,0.0
+zonination:41:prob,zonination,almost no chance,probability,0.0
+zonination:41:prob,zonination,highly unlikely,probability,0.0
+zonination:41:prob,zonination,chances are slight,probability,5.0
+zonination:42:prob,zonination,almost certainly,probability,100.0
+zonination:42:prob,zonination,highly likely,probability,95.0
+zonination:42:prob,zonination,very good chance,probability,90.0
+zonination:42:prob,zonination,probable,probability,75.0
+zonination:42:prob,zonination,likely,probability,80.0
+zonination:42:prob,zonination,probably,probability,70.0
+zonination:42:prob,zonination,we believe,probability,70.0
+zonination:42:prob,zonination,better than even,probability,70.0
+zonination:42:prob,zonination,about even,probability,55.0
+zonination:42:prob,zonination,we doubt,probability,25.0
+zonination:42:prob,zonination,improbable,probability,10.0
+zonination:42:prob,zonination,unlikely,probability,30.0
+zonination:42:prob,zonination,probably not,probability,20.0
+zonination:42:prob,zonination,little chance,probability,15.0
+zonination:42:prob,zonination,almost no chance,probability,-0.0
+zonination:42:prob,zonination,highly unlikely,probability,10.0
+zonination:42:prob,zonination,chances are slight,probability,15.0
+zonination:43:prob,zonination,almost certainly,probability,85.0
+zonination:43:prob,zonination,highly likely,probability,80.0
+zonination:43:prob,zonination,very good chance,probability,80.0
+zonination:43:prob,zonination,probable,probability,65.0
+zonination:43:prob,zonination,likely,probability,75.0
+zonination:43:prob,zonination,probably,probability,75.0
+zonination:43:prob,zonination,we believe,probability,60.0
+zonination:43:prob,zonination,better than even,probability,45.0
+zonination:43:prob,zonination,about even,probability,45.0
+zonination:43:prob,zonination,we doubt,probability,35.0
+zonination:43:prob,zonination,improbable,probability,25.0
+zonination:43:prob,zonination,unlikely,probability,30.0
+zonination:43:prob,zonination,probably not,probability,40.0
+zonination:43:prob,zonination,little chance,probability,20.0
+zonination:43:prob,zonination,almost no chance,probability,15.0
+zonination:43:prob,zonination,highly unlikely,probability,30.0
+zonination:43:prob,zonination,chances are slight,probability,25.0
+zonination:44:prob,zonination,almost certainly,probability,100.0
+zonination:44:prob,zonination,highly likely,probability,95.0
+zonination:44:prob,zonination,very good chance,probability,85.0
+zonination:44:prob,zonination,probable,probability,85.0
+zonination:44:prob,zonination,likely,probability,80.0
+zonination:44:prob,zonination,probably,probability,75.0
+zonination:44:prob,zonination,we believe,probability,75.0
+zonination:44:prob,zonination,better than even,probability,70.0
+zonination:44:prob,zonination,about even,probability,50.0
+zonination:44:prob,zonination,we doubt,probability,10.0
+zonination:44:prob,zonination,improbable,probability,5.0
+zonination:44:prob,zonination,unlikely,probability,20.0
+zonination:44:prob,zonination,probably not,probability,20.0
+zonination:44:prob,zonination,little chance,probability,5.0
+zonination:44:prob,zonination,almost no chance,probability,0.0
+zonination:44:prob,zonination,highly unlikely,probability,10.0
+zonination:44:prob,zonination,chances are slight,probability,-0.0
+zonination:0:quan,zonination,a couple,quantity,0.934
+zonination:0:quan,zonination,a few,quantity,2.951
+zonination:0:quan,zonination,some,quantity,3.648
+zonination:0:quan,zonination,several,quantity,18.582
+zonination:0:quan,zonination,many,quantity,15.584
+zonination:0:quan,zonination,a lot,quantity,31.551
+zonination:0:quan,zonination,dozens,quantity,16.181
+zonination:0:quan,zonination,scores of,quantity,58.058
+zonination:0:quan,zonination,hundreds of,quantity,163.299
+zonination:0:quan,zonination,fractions of,quantity,0.423
+zonination:1:quan,zonination,a couple,quantity,2.156
+zonination:1:quan,zonination,a few,quantity,1.675
+zonination:1:quan,zonination,some,quantity,6.643
+zonination:1:quan,zonination,several,quantity,9.955
+zonination:1:quan,zonination,many,quantity,33.303
+zonination:1:quan,zonination,a lot,quantity,21.585
+zonination:1:quan,zonination,dozens,quantity,44.155
+zonination:1:quan,zonination,scores of,quantity,80.435
+zonination:1:quan,zonination,hundreds of,quantity,426.044
+zonination:1:quan,zonination,fractions of,quantity,0.263
+zonination:2:quan,zonination,a couple,quantity,1.51
+zonination:2:quan,zonination,a few,quantity,1.756
+zonination:2:quan,zonination,some,quantity,2.774
+zonination:2:quan,zonination,several,quantity,2.77
+zonination:2:quan,zonination,many,quantity,29.754
+zonination:2:quan,zonination,a lot,quantity,9.229
+zonination:2:quan,zonination,dozens,quantity,14.543
+zonination:2:quan,zonination,scores of,quantity,92.364
+zonination:2:quan,zonination,hundreds of,quantity,112.071
+zonination:2:quan,zonination,fractions of,quantity,0.147
+zonination:3:quan,zonination,a couple,quantity,10.952
+zonination:3:quan,zonination,a few,quantity,3.383
+zonination:3:quan,zonination,some,quantity,8.744
+zonination:3:quan,zonination,several,quantity,8.103
+zonination:3:quan,zonination,many,quantity,20.519
+zonination:3:quan,zonination,a lot,quantity,66.391
+zonination:3:quan,zonination,dozens,quantity,26.156
+zonination:3:quan,zonination,scores of,quantity,147.85
+zonination:3:quan,zonination,hundreds of,quantity,375.624
+zonination:3:quan,zonination,fractions of,quantity,0.414
+zonination:4:quan,zonination,a couple,quantity,1.736
+zonination:4:quan,zonination,a few,quantity,1.271
+zonination:4:quan,zonination,some,quantity,7.782
+zonination:4:quan,zonination,several,quantity,3.237
+zonination:4:quan,zonination,many,quantity,28.519
+zonination:4:quan,zonination,a lot,quantity,45.256
+zonination:4:quan,zonination,dozens,quantity,67.295
+zonination:4:quan,zonination,scores of,quantity,54.648
+zonination:4:quan,zonination,hundreds of,quantity,1156.335
+zonination:4:quan,zonination,fractions of,quantity,0.125
+zonination:5:quan,zonination,a couple,quantity,1.574
+zonination:5:quan,zonination,a few,quantity,4.351
+zonination:5:quan,zonination,some,quantity,7.271
+zonination:5:quan,zonination,several,quantity,10.391
+zonination:5:quan,zonination,many,quantity,36.685
+zonination:5:quan,zonination,a lot,quantity,66.748
+zonination:5:quan,zonination,dozens,quantity,62.182
+zonination:5:quan,zonination,scores of,quantity,103.395
+zonination:5:quan,zonination,hundreds of,quantity,910.618
+zonination:5:quan,zonination,fractions of,quantity,0.426
+zonination:6:quan,zonination,a couple,quantity,1.714
+zonination:6:quan,zonination,a few,quantity,3.116
+zonination:6:quan,zonination,some,quantity,9.497
+zonination:6:quan,zonination,several,quantity,10.772
+zonination:6:quan,zonination,many,quantity,49.238
+zonination:6:quan,zonination,a lot,quantity,68.068
+zonination:6:quan,zonination,dozens,quantity,60.836
+zonination:6:quan,zonination,scores of,quantity,218.58
+zonination:6:quan,zonination,hundreds of,quantity,3816.664
+zonination:6:quan,zonination,fractions of,quantity,0.323
+zonination:7:quan,zonination,a couple,quantity,1.5
+zonination:7:quan,zonination,a few,quantity,1.208
+zonination:7:quan,zonination,some,quantity,6.525
+zonination:7:quan,zonination,several,quantity,6.539
+zonination:7:quan,zonination,many,quantity,18.117
+zonination:7:quan,zonination,a lot,quantity,53.683
+zonination:7:quan,zonination,dozens,quantity,29.455
+zonination:7:quan,zonination,scores of,quantity,65.131
+zonination:7:quan,zonination,hundreds of,quantity,1000.074
+zonination:7:quan,zonination,fractions of,quantity,0.67
+zonination:8:quan,zonination,a couple,quantity,0.677
+zonination:8:quan,zonination,a few,quantity,1.338
+zonination:8:quan,zonination,some,quantity,2.236
+zonination:8:quan,zonination,several,quantity,3.969
+zonination:8:quan,zonination,many,quantity,44.845
+zonination:8:quan,zonination,a lot,quantity,44.704
+zonination:8:quan,zonination,dozens,quantity,50.426
+zonination:8:quan,zonination,scores of,quantity,24.911
+zonination:8:quan,zonination,hundreds of,quantity,367.978
+zonination:8:quan,zonination,fractions of,quantity,0.138
+zonination:9:quan,zonination,a couple,quantity,5.172
+zonination:9:quan,zonination,a few,quantity,7.73
+zonination:9:quan,zonination,some,quantity,10.416
+zonination:9:quan,zonination,several,quantity,24.808
+zonination:9:quan,zonination,many,quantity,119.626
+zonination:9:quan,zonination,a lot,quantity,148.503
+zonination:9:quan,zonination,dozens,quantity,117.662
+zonination:9:quan,zonination,scores of,quantity,363.341
+zonination:9:quan,zonination,hundreds of,quantity,2297.6
+zonination:9:quan,zonination,fractions of,quantity,1.313
+zonination:10:quan,zonination,a couple,quantity,6.322
+zonination:10:quan,zonination,a few,quantity,2.575
+zonination:10:quan,zonination,some,quantity,5.538
+zonination:10:quan,zonination,several,quantity,12.172
+zonination:10:quan,zonination,many,quantity,41.511
+zonination:10:quan,zonination,a lot,quantity,61.913
+zonination:10:quan,zonination,dozens,quantity,19.375
+zonination:10:quan,zonination,scores of,quantity,91.904
+zonination:10:quan,zonination,hundreds of,quantity,305.527
+zonination:10:quan,zonination,fractions of,quantity,0.506
+zonination:11:quan,zonination,a couple,quantity,3.663
+zonination:11:quan,zonination,a few,quantity,6.212
+zonination:11:quan,zonination,some,quantity,5.998
+zonination:11:quan,zonination,several,quantity,19.385
+zonination:11:quan,zonination,many,quantity,51.657
+zonination:11:quan,zonination,a lot,quantity,44.945
+zonination:11:quan,zonination,dozens,quantity,133.031
+zonination:11:quan,zonination,scores of,quantity,138.082
+zonination:11:quan,zonination,hundreds of,quantity,220.798
+zonination:11:quan,zonination,fractions of,quantity,1.423
+zonination:12:quan,zonination,a couple,quantity,3.612
+zonination:12:quan,zonination,a few,quantity,6.135
+zonination:12:quan,zonination,some,quantity,11.363
+zonination:12:quan,zonination,several,quantity,9.075
+zonination:12:quan,zonination,many,quantity,35.234
+zonination:12:quan,zonination,a lot,quantity,24.605
+zonination:12:quan,zonination,dozens,quantity,33.582
+zonination:12:quan,zonination,scores of,quantity,72.882
+zonination:12:quan,zonination,hundreds of,quantity,814.459
+zonination:12:quan,zonination,fractions of,quantity,0.91
+zonination:13:quan,zonination,a couple,quantity,5.445
+zonination:13:quan,zonination,a few,quantity,2.8
+zonination:13:quan,zonination,some,quantity,7.974
+zonination:13:quan,zonination,several,quantity,9.089
+zonination:13:quan,zonination,many,quantity,19.293
+zonination:13:quan,zonination,a lot,quantity,50.193
+zonination:13:quan,zonination,dozens,quantity,39.959
+zonination:13:quan,zonination,scores of,quantity,50.098
+zonination:13:quan,zonination,hundreds of,quantity,279.317
+zonination:13:quan,zonination,fractions of,quantity,0.161
+zonination:14:quan,zonination,a couple,quantity,2.578
+zonination:14:quan,zonination,a few,quantity,2.101
+zonination:14:quan,zonination,some,quantity,7.913
+zonination:14:quan,zonination,several,quantity,9.203
+zonination:14:quan,zonination,many,quantity,50.29
+zonination:14:quan,zonination,a lot,quantity,41.177
+zonination:14:quan,zonination,dozens,quantity,19.95
+zonination:14:quan,zonination,scores of,quantity,57.836
+zonination:14:quan,zonination,hundreds of,quantity,199.264
+zonination:14:quan,zonination,fractions of,quantity,0.238
+zonination:15:quan,zonination,a couple,quantity,1.752
+zonination:15:quan,zonination,a few,quantity,2.828
+zonination:15:quan,zonination,some,quantity,11.931
+zonination:15:quan,zonination,several,quantity,12.717
+zonination:15:quan,zonination,many,quantity,70.256
+zonination:15:quan,zonination,a lot,quantity,60.835
+zonination:15:quan,zonination,dozens,quantity,26.352
+zonination:15:quan,zonination,scores of,quantity,99.234
+zonination:15:quan,zonination,hundreds of,quantity,683.108
+zonination:15:quan,zonination,fractions of,quantity,0.269
+zonination:16:quan,zonination,a couple,quantity,0.89
+zonination:16:quan,zonination,a few,quantity,2.115
+zonination:16:quan,zonination,some,quantity,4.029
+zonination:16:quan,zonination,several,quantity,3.076
+zonination:16:quan,zonination,many,quantity,16.628
+zonination:16:quan,zonination,a lot,quantity,21.709
+zonination:16:quan,zonination,dozens,quantity,31.921
+zonination:16:quan,zonination,scores of,quantity,89.169
+zonination:16:quan,zonination,hundreds of,quantity,466.916
+zonination:16:quan,zonination,fractions of,quantity,0.186
+zonination:17:quan,zonination,a couple,quantity,1.686
+zonination:17:quan,zonination,a few,quantity,1.228
+zonination:17:quan,zonination,some,quantity,2.89
+zonination:17:quan,zonination,several,quantity,1.54
+zonination:17:quan,zonination,many,quantity,14.234
+zonination:17:quan,zonination,a lot,quantity,34.2
+zonination:17:quan,zonination,dozens,quantity,31.012
+zonination:17:quan,zonination,scores of,quantity,41.496
+zonination:17:quan,zonination,hundreds of,quantity,188.619
+zonination:17:quan,zonination,fractions of,quantity,0.272
+zonination:18:quan,zonination,a couple,quantity,1.302
+zonination:18:quan,zonination,a few,quantity,1.503
+zonination:18:quan,zonination,some,quantity,2.183
+zonination:18:quan,zonination,several,quantity,4.252
+zonination:18:quan,zonination,many,quantity,13.173
+zonination:18:quan,zonination,a lot,quantity,49.1
+zonination:18:quan,zonination,dozens,quantity,43.863
+zonination:18:quan,zonination,scores of,quantity,156.332
+zonination:18:quan,zonination,hundreds of,quantity,646.617
+zonination:18:quan,zonination,fractions of,quantity,0.299
+zonination:19:quan,zonination,a couple,quantity,3.403
+zonination:19:quan,zonination,a few,quantity,7.135
+zonination:19:quan,zonination,some,quantity,7.361
+zonination:19:quan,zonination,several,quantity,14.218
+zonination:19:quan,zonination,many,quantity,27.224
+zonination:19:quan,zonination,a lot,quantity,28.654
+zonination:19:quan,zonination,dozens,quantity,101.619
+zonination:19:quan,zonination,scores of,quantity,125.522
+zonination:19:quan,zonination,hundreds of,quantity,407.678
+zonination:19:quan,zonination,fractions of,quantity,0.268
+zonination:20:quan,zonination,a couple,quantity,2.062
+zonination:20:quan,zonination,a few,quantity,4.587
+zonination:20:quan,zonination,some,quantity,3.02
+zonination:20:quan,zonination,several,quantity,2.058
+zonination:20:quan,zonination,many,quantity,24.628
+zonination:20:quan,zonination,a lot,quantity,20.649
+zonination:20:quan,zonination,dozens,quantity,33.082
+zonination:20:quan,zonination,scores of,quantity,17.057
+zonination:20:quan,zonination,hundreds of,quantity,49.661
+zonination:20:quan,zonination,fractions of,quantity,0.323
+zonination:21:quan,zonination,a couple,quantity,1.869
+zonination:21:quan,zonination,a few,quantity,4.498
+zonination:21:quan,zonination,some,quantity,3.35
+zonination:21:quan,zonination,several,quantity,23.045
+zonination:21:quan,zonination,many,quantity,32.677
+zonination:21:quan,zonination,a lot,quantity,53.928
+zonination:21:quan,zonination,dozens,quantity,62.006
+zonination:21:quan,zonination,scores of,quantity,80.28
+zonination:21:quan,zonination,hundreds of,quantity,393.106
+zonination:21:quan,zonination,fractions of,quantity,0.466
+zonination:22:quan,zonination,a couple,quantity,1.764
+zonination:22:quan,zonination,a few,quantity,3.514
+zonination:22:quan,zonination,some,quantity,2.673
+zonination:22:quan,zonination,several,quantity,10.929
+zonination:22:quan,zonination,many,quantity,18.804
+zonination:22:quan,zonination,a lot,quantity,43.546
+zonination:22:quan,zonination,dozens,quantity,104.079
+zonination:22:quan,zonination,scores of,quantity,73.877
+zonination:22:quan,zonination,hundreds of,quantity,222.361
+zonination:22:quan,zonination,fractions of,quantity,0.898
+zonination:23:quan,zonination,a couple,quantity,2.304
+zonination:23:quan,zonination,a few,quantity,1.187
+zonination:23:quan,zonination,some,quantity,2.041
+zonination:23:quan,zonination,several,quantity,7.717
+zonination:23:quan,zonination,many,quantity,14.207
+zonination:23:quan,zonination,a lot,quantity,14.303
+zonination:23:quan,zonination,dozens,quantity,8.271
+zonination:23:quan,zonination,scores of,quantity,53.212
+zonination:23:quan,zonination,hundreds of,quantity,109.916
+zonination:23:quan,zonination,fractions of,quantity,0.277
+zonination:24:quan,zonination,a couple,quantity,1.016
+zonination:24:quan,zonination,a few,quantity,1.702
+zonination:24:quan,zonination,some,quantity,8.78
+zonination:24:quan,zonination,several,quantity,8.701
+zonination:24:quan,zonination,many,quantity,21.076
+zonination:24:quan,zonination,a lot,quantity,25.541
+zonination:24:quan,zonination,dozens,quantity,62.611
+zonination:24:quan,zonination,scores of,quantity,60.488
+zonination:24:quan,zonination,hundreds of,quantity,501.342
+zonination:24:quan,zonination,fractions of,quantity,0.266
+zonination:25:quan,zonination,a couple,quantity,2.603
+zonination:25:quan,zonination,a few,quantity,2.118
+zonination:25:quan,zonination,some,quantity,6.08
+zonination:25:quan,zonination,several,quantity,1.973
+zonination:25:quan,zonination,many,quantity,25.217
+zonination:25:quan,zonination,a lot,quantity,78.45
+zonination:25:quan,zonination,dozens,quantity,34.871
+zonination:25:quan,zonination,scores of,quantity,124.112
+zonination:25:quan,zonination,hundreds of,quantity,435.779
+zonination:25:quan,zonination,fractions of,quantity,0.277
+zonination:26:quan,zonination,a couple,quantity,2.286
+zonination:26:quan,zonination,a few,quantity,2.38
+zonination:26:quan,zonination,some,quantity,3.094
+zonination:26:quan,zonination,several,quantity,2.379
+zonination:26:quan,zonination,many,quantity,17.366
+zonination:26:quan,zonination,a lot,quantity,21.409
+zonination:26:quan,zonination,dozens,quantity,57.527
+zonination:26:quan,zonination,scores of,quantity,71.272
+zonination:26:quan,zonination,hundreds of,quantity,195.318
+zonination:26:quan,zonination,fractions of,quantity,0.636
+zonination:27:quan,zonination,a couple,quantity,0.718
+zonination:27:quan,zonination,a few,quantity,0.886
+zonination:27:quan,zonination,some,quantity,2.901
+zonination:27:quan,zonination,several,quantity,7.23
+zonination:27:quan,zonination,many,quantity,23.353
+zonination:27:quan,zonination,a lot,quantity,24.344
+zonination:27:quan,zonination,dozens,quantity,34.736
+zonination:27:quan,zonination,scores of,quantity,95.124
+zonination:27:quan,zonination,hundreds of,quantity,118.849
+zonination:27:quan,zonination,fractions of,quantity,0.2
+zonination:28:quan,zonination,a couple,quantity,4.069
+zonination:28:quan,zonination,a few,quantity,3.525
+zonination:28:quan,zonination,some,quantity,6.532
+zonination:28:quan,zonination,several,quantity,5.828
+zonination:28:quan,zonination,many,quantity,25.386
+zonination:28:quan,zonination,a lot,quantity,56.967
+zonination:28:quan,zonination,dozens,quantity,21.976
+zonination:28:quan,zonination,scores of,quantity,44.846
+zonination:28:quan,zonination,hundreds of,quantity,158.436
+zonination:28:quan,zonination,fractions of,quantity,0.928
+zonination:29:quan,zonination,a couple,quantity,0.385
+zonination:29:quan,zonination,a few,quantity,1.239
+zonination:29:quan,zonination,some,quantity,7.01
+zonination:29:quan,zonination,several,quantity,2.906
+zonination:29:quan,zonination,many,quantity,19.151
+zonination:29:quan,zonination,a lot,quantity,15.614
+zonination:29:quan,zonination,dozens,quantity,38.342
+zonination:29:quan,zonination,scores of,quantity,52.081
+zonination:29:quan,zonination,hundreds of,quantity,455.341
+zonination:29:quan,zonination,fractions of,quantity,0.097
+zonination:30:quan,zonination,a couple,quantity,3.565
+zonination:30:quan,zonination,a few,quantity,2.004
+zonination:30:quan,zonination,some,quantity,3.43
+zonination:30:quan,zonination,several,quantity,5.264
+zonination:30:quan,zonination,many,quantity,24.726
+zonination:30:quan,zonination,a lot,quantity,30.252
+zonination:30:quan,zonination,dozens,quantity,13.962
+zonination:30:quan,zonination,scores of,quantity,81.245
+zonination:30:quan,zonination,hundreds of,quantity,169.894
+zonination:30:quan,zonination,fractions of,quantity,0.798
+zonination:31:quan,zonination,a couple,quantity,1.015
+zonination:31:quan,zonination,a few,quantity,1.492
+zonination:31:quan,zonination,some,quantity,2.88
+zonination:31:quan,zonination,several,quantity,4.124
+zonination:31:quan,zonination,many,quantity,15.365
+zonination:31:quan,zonination,a lot,quantity,8.119
+zonination:31:quan,zonination,dozens,quantity,36.236
+zonination:31:quan,zonination,scores of,quantity,43.207
+zonination:31:quan,zonination,hundreds of,quantity,126.118
+zonination:31:quan,zonination,fractions of,quantity,0.215
+zonination:32:quan,zonination,a couple,quantity,1.332
+zonination:32:quan,zonination,a few,quantity,1.594
+zonination:32:quan,zonination,some,quantity,3.272
+zonination:32:quan,zonination,several,quantity,7.717
+zonination:32:quan,zonination,many,quantity,41.487
+zonination:32:quan,zonination,a lot,quantity,56.696
+zonination:32:quan,zonination,dozens,quantity,20.832
+zonination:32:quan,zonination,scores of,quantity,37.938
+zonination:32:quan,zonination,hundreds of,quantity,410.833
+zonination:32:quan,zonination,fractions of,quantity,0.207
+zonination:33:quan,zonination,a couple,quantity,1.386
+zonination:33:quan,zonination,a few,quantity,4.168
+zonination:33:quan,zonination,some,quantity,2.127
+zonination:33:quan,zonination,several,quantity,5.041
+zonination:33:quan,zonination,many,quantity,5.813
+zonination:33:quan,zonination,a lot,quantity,12.822
+zonination:33:quan,zonination,dozens,quantity,9.548
+zonination:33:quan,zonination,scores of,quantity,23.678
+zonination:33:quan,zonination,hundreds of,quantity,88.803
+zonination:33:quan,zonination,fractions of,quantity,0.41
+zonination:34:quan,zonination,a couple,quantity,1.565
+zonination:34:quan,zonination,a few,quantity,1.62
+zonination:34:quan,zonination,some,quantity,2.051
+zonination:34:quan,zonination,several,quantity,4.12
+zonination:34:quan,zonination,many,quantity,10.197
+zonination:34:quan,zonination,a lot,quantity,8.125
+zonination:34:quan,zonination,dozens,quantity,28.623
+zonination:34:quan,zonination,scores of,quantity,20.427
+zonination:34:quan,zonination,hundreds of,quantity,51.108
+zonination:34:quan,zonination,fractions of,quantity,0.554
+zonination:35:quan,zonination,a couple,quantity,0.82
+zonination:35:quan,zonination,a few,quantity,1.153
+zonination:35:quan,zonination,some,quantity,3.256
+zonination:35:quan,zonination,several,quantity,2.838
+zonination:35:quan,zonination,many,quantity,20.294
+zonination:35:quan,zonination,a lot,quantity,36.183
+zonination:35:quan,zonination,dozens,quantity,22.308
+zonination:35:quan,zonination,scores of,quantity,83.047
+zonination:35:quan,zonination,hundreds of,quantity,181.908
+zonination:35:quan,zonination,fractions of,quantity,0.118
+zonination:36:quan,zonination,a couple,quantity,7.456
+zonination:36:quan,zonination,a few,quantity,2.438
+zonination:36:quan,zonination,some,quantity,6.962
+zonination:36:quan,zonination,several,quantity,17.843
+zonination:36:quan,zonination,many,quantity,34.333
+zonination:36:quan,zonination,a lot,quantity,39.033
+zonination:36:quan,zonination,dozens,quantity,57.045
+zonination:36:quan,zonination,scores of,quantity,200.559
+zonination:36:quan,zonination,hundreds of,quantity,382.486
+zonination:36:quan,zonination,fractions of,quantity,0.341
+zonination:37:quan,zonination,a couple,quantity,2.515
+zonination:37:quan,zonination,a few,quantity,1.906
+zonination:37:quan,zonination,some,quantity,3.769
+zonination:37:quan,zonination,several,quantity,5.148
+zonination:37:quan,zonination,many,quantity,14.373
+zonination:37:quan,zonination,a lot,quantity,47.152
+zonination:37:quan,zonination,dozens,quantity,25.572
+zonination:37:quan,zonination,scores of,quantity,56.583
+zonination:37:quan,zonination,hundreds of,quantity,114.172
+zonination:37:quan,zonination,fractions of,quantity,0.514
+zonination:38:quan,zonination,a couple,quantity,3.713
+zonination:38:quan,zonination,a few,quantity,2.603
+zonination:38:quan,zonination,some,quantity,5.987
+zonination:38:quan,zonination,several,quantity,3.404
+zonination:38:quan,zonination,many,quantity,7.293
+zonination:38:quan,zonination,a lot,quantity,20.097
+zonination:38:quan,zonination,dozens,quantity,32.759
+zonination:38:quan,zonination,scores of,quantity,18.149
+zonination:38:quan,zonination,hundreds of,quantity,65.789
+zonination:38:quan,zonination,fractions of,quantity,0.628
+zonination:39:quan,zonination,a couple,quantity,6.085
+zonination:39:quan,zonination,a few,quantity,4.509
+zonination:39:quan,zonination,some,quantity,9.272
+zonination:39:quan,zonination,several,quantity,9.875
+zonination:39:quan,zonination,many,quantity,61.524
+zonination:39:quan,zonination,a lot,quantity,55.154
+zonination:39:quan,zonination,dozens,quantity,68.715
+zonination:39:quan,zonination,scores of,quantity,212.919
+zonination:39:quan,zonination,hundreds of,quantity,914.253
+zonination:39:quan,zonination,fractions of,quantity,1.4
+zonination:40:quan,zonination,a couple,quantity,0.456
+zonination:40:quan,zonination,a few,quantity,1.481
+zonination:40:quan,zonination,some,quantity,3.963
+zonination:40:quan,zonination,several,quantity,2.577
+zonination:40:quan,zonination,many,quantity,21.205
+zonination:40:quan,zonination,a lot,quantity,37.239
+zonination:40:quan,zonination,dozens,quantity,18.958
+zonination:40:quan,zonination,scores of,quantity,100.026
+zonination:40:quan,zonination,hundreds of,quantity,656.675
+zonination:40:quan,zonination,fractions of,quantity,0.069
+zonination:41:quan,zonination,a couple,quantity,0.799
+zonination:41:quan,zonination,a few,quantity,2.721
+zonination:41:quan,zonination,some,quantity,5.435
+zonination:41:quan,zonination,several,quantity,4.695
+zonination:41:quan,zonination,many,quantity,20.544
+zonination:41:quan,zonination,a lot,quantity,39.003
+zonination:41:quan,zonination,dozens,quantity,33.617
+zonination:41:quan,zonination,scores of,quantity,179.897
+zonination:41:quan,zonination,hundreds of,quantity,605.571
+zonination:41:quan,zonination,fractions of,quantity,0.068
+zonination:42:quan,zonination,a couple,quantity,2.929
+zonination:42:quan,zonination,a few,quantity,4.353
+zonination:42:quan,zonination,some,quantity,5.96
+zonination:42:quan,zonination,several,quantity,6.963
+zonination:42:quan,zonination,many,quantity,24.89
+zonination:42:quan,zonination,a lot,quantity,21.405
+zonination:42:quan,zonination,dozens,quantity,23.982
+zonination:42:quan,zonination,scores of,quantity,131.898
+zonination:42:quan,zonination,hundreds of,quantity,52.796
+zonination:42:quan,zonination,fractions of,quantity,0.627
+zonination:43:quan,zonination,a couple,quantity,1.517
+zonination:43:quan,zonination,a few,quantity,1.874
+zonination:43:quan,zonination,some,quantity,2.805
+zonination:43:quan,zonination,several,quantity,8.351
+zonination:43:quan,zonination,many,quantity,11.837
+zonination:43:quan,zonination,a lot,quantity,17.751
+zonination:43:quan,zonination,dozens,quantity,36.626
+zonination:43:quan,zonination,scores of,quantity,60.456
+zonination:43:quan,zonination,hundreds of,quantity,300.33
+zonination:43:quan,zonination,fractions of,quantity,0.332
+zonination:44:quan,zonination,a couple,quantity,0.854
+zonination:44:quan,zonination,a few,quantity,0.766
+zonination:44:quan,zonination,some,quantity,3.182
+zonination:44:quan,zonination,several,quantity,3.907
+zonination:44:quan,zonination,many,quantity,13.081
+zonination:44:quan,zonination,a lot,quantity,7.73
+zonination:44:quan,zonination,dozens,quantity,39.424
+zonination:44:quan,zonination,scores of,quantity,43.798
+zonination:44:quan,zonination,hundreds of,quantity,322.811
+zonination:44:quan,zonination,fractions of,quantity,0.125
+illinois:0:prob,illinois,almost certainly,probability,95.0
+illinois:0:prob,illinois,highly likely,probability,85.0
+illinois:0:prob,illinois,very good chance,probability,85.0
+illinois:0:prob,illinois,probable,probability,60.0
+illinois:0:prob,illinois,likely,probability,80.0
+illinois:0:prob,illinois,probably,probability,75.0
+illinois:0:prob,illinois,we believe,probability,70.0
+illinois:0:prob,illinois,better than even,probability,65.0
+illinois:0:prob,illinois,about even,probability,55.0
+illinois:0:prob,illinois,we doubt,probability,15.0
+illinois:0:prob,illinois,improbable,probability,10.0
+illinois:0:prob,illinois,unlikely,probability,15.0
+illinois:0:prob,illinois,probably not,probability,25.0
+illinois:0:prob,illinois,little chance,probability,0.0
+illinois:0:prob,illinois,almost no chance,probability,15.0
+illinois:0:prob,illinois,highly unlikely,probability,10.0
+illinois:0:prob,illinois,chances are slight,probability,15.0
+illinois:1:prob,illinois,almost certainly,probability,85.0
+illinois:1:prob,illinois,highly likely,probability,95.0
+illinois:1:prob,illinois,very good chance,probability,85.0
+illinois:1:prob,illinois,probable,probability,80.0
+illinois:1:prob,illinois,likely,probability,75.0
+illinois:1:prob,illinois,probably,probability,80.0
+illinois:1:prob,illinois,we believe,probability,60.0
+illinois:1:prob,illinois,better than even,probability,60.0
+illinois:1:prob,illinois,about even,probability,50.0
+illinois:1:prob,illinois,we doubt,probability,15.0
+illinois:1:prob,illinois,improbable,probability,15.0
+illinois:1:prob,illinois,unlikely,probability,25.0
+illinois:1:prob,illinois,probably not,probability,30.0
+illinois:1:prob,illinois,little chance,probability,5.0
+illinois:1:prob,illinois,almost no chance,probability,15.0
+illinois:1:prob,illinois,highly unlikely,probability,5.0
+illinois:1:prob,illinois,chances are slight,probability,-0.0
+illinois:2:prob,illinois,almost certainly,probability,100.0
+illinois:2:prob,illinois,highly likely,probability,90.0
+illinois:2:prob,illinois,very good chance,probability,85.0
+illinois:2:prob,illinois,probable,probability,70.0
+illinois:2:prob,illinois,likely,probability,70.0
+illinois:2:prob,illinois,probably,probability,75.0
+illinois:2:prob,illinois,we believe,probability,70.0
+illinois:2:prob,illinois,better than even,probability,55.0
+illinois:2:prob,illinois,about even,probability,30.0
+illinois:2:prob,illinois,we doubt,probability,30.0
+illinois:2:prob,illinois,improbable,probability,5.0
+illinois:2:prob,illinois,unlikely,probability,15.0
+illinois:2:prob,illinois,probably not,probability,20.0
+illinois:2:prob,illinois,little chance,probability,10.0
+illinois:2:prob,illinois,almost no chance,probability,10.0
+illinois:2:prob,illinois,highly unlikely,probability,5.0
+illinois:2:prob,illinois,chances are slight,probability,10.0
+illinois:3:prob,illinois,almost certainly,probability,95.0
+illinois:3:prob,illinois,highly likely,probability,80.0
+illinois:3:prob,illinois,very good chance,probability,70.0
+illinois:3:prob,illinois,probable,probability,75.0
+illinois:3:prob,illinois,likely,probability,60.0
+illinois:3:prob,illinois,probably,probability,75.0
+illinois:3:prob,illinois,we believe,probability,65.0
+illinois:3:prob,illinois,better than even,probability,60.0
+illinois:3:prob,illinois,about even,probability,50.0
+illinois:3:prob,illinois,we doubt,probability,5.0
+illinois:3:prob,illinois,improbable,probability,0.0
+illinois:3:prob,illinois,unlikely,probability,15.0
+illinois:3:prob,illinois,probably not,probability,20.0
+illinois:3:prob,illinois,little chance,probability,0.0
+illinois:3:prob,illinois,almost no chance,probability,0.0
+illinois:3:prob,illinois,highly unlikely,probability,0.0
+illinois:3:prob,illinois,chances are slight,probability,-0.0
+illinois:4:prob,illinois,almost certainly,probability,85.0
+illinois:4:prob,illinois,highly likely,probability,90.0
+illinois:4:prob,illinois,very good chance,probability,80.0
+illinois:4:prob,illinois,probable,probability,70.0
+illinois:4:prob,illinois,likely,probability,65.0
+illinois:4:prob,illinois,probably,probability,70.0
+illinois:4:prob,illinois,we believe,probability,80.0
+illinois:4:prob,illinois,better than even,probability,55.0
+illinois:4:prob,illinois,about even,probability,60.0
+illinois:4:prob,illinois,we doubt,probability,5.0
+illinois:4:prob,illinois,improbable,probability,5.0
+illinois:4:prob,illinois,unlikely,probability,15.0
+illinois:4:prob,illinois,probably not,probability,20.0
+illinois:4:prob,illinois,little chance,probability,5.0
+illinois:4:prob,illinois,almost no chance,probability,0.0
+illinois:4:prob,illinois,highly unlikely,probability,-0.0
+illinois:4:prob,illinois,chances are slight,probability,5.0
+illinois:5:prob,illinois,almost certainly,probability,95.0
+illinois:5:prob,illinois,highly likely,probability,85.0
+illinois:5:prob,illinois,very good chance,probability,85.0
+illinois:5:prob,illinois,probable,probability,70.0
+illinois:5:prob,illinois,likely,probability,55.0
+illinois:5:prob,illinois,probably,probability,75.0
+illinois:5:prob,illinois,we believe,probability,65.0
+illinois:5:prob,illinois,better than even,probability,55.0
+illinois:5:prob,illinois,about even,probability,40.0
+illinois:5:prob,illinois,we doubt,probability,30.0
+illinois:5:prob,illinois,improbable,probability,0.0
+illinois:5:prob,illinois,unlikely,probability,10.0
+illinois:5:prob,illinois,probably not,probability,15.0
+illinois:5:prob,illinois,little chance,probability,5.0
+illinois:5:prob,illinois,almost no chance,probability,0.0
+illinois:5:prob,illinois,highly unlikely,probability,0.0
+illinois:5:prob,illinois,chances are slight,probability,0.0
+illinois:6:prob,illinois,almost certainly,probability,90.0
+illinois:6:prob,illinois,highly likely,probability,80.0
+illinois:6:prob,illinois,very good chance,probability,70.0
+illinois:6:prob,illinois,probable,probability,65.0
+illinois:6:prob,illinois,likely,probability,70.0
+illinois:6:prob,illinois,probably,probability,75.0
+illinois:6:prob,illinois,we believe,probability,60.0
+illinois:6:prob,illinois,better than even,probability,75.0
+illinois:6:prob,illinois,about even,probability,70.0
+illinois:6:prob,illinois,we doubt,probability,30.0
+illinois:6:prob,illinois,improbable,probability,15.0
+illinois:6:prob,illinois,unlikely,probability,25.0
+illinois:6:prob,illinois,probably not,probability,20.0
+illinois:6:prob,illinois,little chance,probability,25.0
+illinois:6:prob,illinois,almost no chance,probability,10.0
+illinois:6:prob,illinois,highly unlikely,probability,20.0
+illinois:6:prob,illinois,chances are slight,probability,10.0
+illinois:7:prob,illinois,almost certainly,probability,80.0
+illinois:7:prob,illinois,highly likely,probability,90.0
+illinois:7:prob,illinois,very good chance,probability,80.0
+illinois:7:prob,illinois,probable,probability,70.0
+illinois:7:prob,illinois,likely,probability,75.0
+illinois:7:prob,illinois,probably,probability,75.0
+illinois:7:prob,illinois,we believe,probability,65.0
+illinois:7:prob,illinois,better than even,probability,60.0
+illinois:7:prob,illinois,about even,probability,50.0
+illinois:7:prob,illinois,we doubt,probability,5.0
+illinois:7:prob,illinois,improbable,probability,20.0
+illinois:7:prob,illinois,unlikely,probability,10.0
+illinois:7:prob,illinois,probably not,probability,20.0
+illinois:7:prob,illinois,little chance,probability,15.0
+illinois:7:prob,illinois,almost no chance,probability,10.0
+illinois:7:prob,illinois,highly unlikely,probability,0.0
+illinois:7:prob,illinois,chances are slight,probability,5.0
+illinois:8:prob,illinois,almost certainly,probability,100.0
+illinois:8:prob,illinois,highly likely,probability,85.0
+illinois:8:prob,illinois,very good chance,probability,85.0
+illinois:8:prob,illinois,probable,probability,75.0
+illinois:8:prob,illinois,likely,probability,70.0
+illinois:8:prob,illinois,probably,probability,90.0
+illinois:8:prob,illinois,we believe,probability,80.0
+illinois:8:prob,illinois,better than even,probability,60.0
+illinois:8:prob,illinois,about even,probability,60.0
+illinois:8:prob,illinois,we doubt,probability,20.0
+illinois:8:prob,illinois,improbable,probability,5.0
+illinois:8:prob,illinois,unlikely,probability,15.0
+illinois:8:prob,illinois,probably not,probability,30.0
+illinois:8:prob,illinois,little chance,probability,20.0
+illinois:8:prob,illinois,almost no chance,probability,5.0
+illinois:8:prob,illinois,highly unlikely,probability,20.0
+illinois:8:prob,illinois,chances are slight,probability,20.0
+illinois:9:prob,illinois,almost certainly,probability,100.0
+illinois:9:prob,illinois,highly likely,probability,100.0
+illinois:9:prob,illinois,very good chance,probability,85.0
+illinois:9:prob,illinois,probable,probability,70.0
+illinois:9:prob,illinois,likely,probability,65.0
+illinois:9:prob,illinois,probably,probability,70.0
+illinois:9:prob,illinois,we believe,probability,80.0
+illinois:9:prob,illinois,better than even,probability,65.0
+illinois:9:prob,illinois,about even,probability,55.0
+illinois:9:prob,illinois,we doubt,probability,20.0
+illinois:9:prob,illinois,improbable,probability,10.0
+illinois:9:prob,illinois,unlikely,probability,15.0
+illinois:9:prob,illinois,probably not,probability,30.0
+illinois:9:prob,illinois,little chance,probability,15.0
+illinois:9:prob,illinois,almost no chance,probability,0.0
+illinois:9:prob,illinois,highly unlikely,probability,0.0
+illinois:9:prob,illinois,chances are slight,probability,15.0
+illinois:10:prob,illinois,almost certainly,probability,85.0
+illinois:10:prob,illinois,highly likely,probability,80.0
+illinois:10:prob,illinois,very good chance,probability,70.0
+illinois:10:prob,illinois,probable,probability,70.0
+illinois:10:prob,illinois,likely,probability,70.0
+illinois:10:prob,illinois,probably,probability,60.0
+illinois:10:prob,illinois,we believe,probability,70.0
+illinois:10:prob,illinois,better than even,probability,60.0
+illinois:10:prob,illinois,about even,probability,45.0
+illinois:10:prob,illinois,we doubt,probability,30.0
+illinois:10:prob,illinois,improbable,probability,15.0
+illinois:10:prob,illinois,unlikely,probability,15.0
+illinois:10:prob,illinois,probably not,probability,30.0
+illinois:10:prob,illinois,little chance,probability,20.0
+illinois:10:prob,illinois,almost no chance,probability,-0.0
+illinois:10:prob,illinois,highly unlikely,probability,20.0
+illinois:10:prob,illinois,chances are slight,probability,15.0
+illinois:11:prob,illinois,almost certainly,probability,90.0
+illinois:11:prob,illinois,highly likely,probability,95.0
+illinois:11:prob,illinois,very good chance,probability,90.0
+illinois:11:prob,illinois,probable,probability,85.0
+illinois:11:prob,illinois,likely,probability,70.0
+illinois:11:prob,illinois,probably,probability,75.0
+illinois:11:prob,illinois,we believe,probability,75.0
+illinois:11:prob,illinois,better than even,probability,55.0
+illinois:11:prob,illinois,about even,probability,55.0
+illinois:11:prob,illinois,we doubt,probability,35.0
+illinois:11:prob,illinois,improbable,probability,25.0
+illinois:11:prob,illinois,unlikely,probability,25.0
+illinois:11:prob,illinois,probably not,probability,25.0
+illinois:11:prob,illinois,little chance,probability,10.0
+illinois:11:prob,illinois,almost no chance,probability,20.0
+illinois:11:prob,illinois,highly unlikely,probability,15.0
+illinois:11:prob,illinois,chances are slight,probability,15.0
+illinois:12:prob,illinois,almost certainly,probability,95.0
+illinois:12:prob,illinois,highly likely,probability,95.0
+illinois:12:prob,illinois,very good chance,probability,85.0
+illinois:12:prob,illinois,probable,probability,75.0
+illinois:12:prob,illinois,likely,probability,75.0
+illinois:12:prob,illinois,probably,probability,75.0
+illinois:12:prob,illinois,we believe,probability,75.0
+illinois:12:prob,illinois,better than even,probability,60.0
+illinois:12:prob,illinois,about even,probability,45.0
+illinois:12:prob,illinois,we doubt,probability,20.0
+illinois:12:prob,illinois,improbable,probability,0.0
+illinois:12:prob,illinois,unlikely,probability,20.0
+illinois:12:prob,illinois,probably not,probability,10.0
+illinois:12:prob,illinois,little chance,probability,10.0
+illinois:12:prob,illinois,almost no chance,probability,0.0
+illinois:12:prob,illinois,highly unlikely,probability,0.0
+illinois:12:prob,illinois,chances are slight,probability,5.0
+illinois:13:prob,illinois,almost certainly,probability,85.0
+illinois:13:prob,illinois,highly likely,probability,80.0
+illinois:13:prob,illinois,very good chance,probability,60.0
+illinois:13:prob,illinois,probable,probability,60.0
+illinois:13:prob,illinois,likely,probability,70.0
+illinois:13:prob,illinois,probably,probability,70.0
+illinois:13:prob,illinois,we believe,probability,75.0
+illinois:13:prob,illinois,better than even,probability,45.0
+illinois:13:prob,illinois,about even,probability,60.0
+illinois:13:prob,illinois,we doubt,probability,20.0
+illinois:13:prob,illinois,improbable,probability,35.0
+illinois:13:prob,illinois,unlikely,probability,30.0
+illinois:13:prob,illinois,probably not,probability,30.0
+illinois:13:prob,illinois,little chance,probability,10.0
+illinois:13:prob,illinois,almost no chance,probability,10.0
+illinois:13:prob,illinois,highly unlikely,probability,15.0
+illinois:13:prob,illinois,chances are slight,probability,15.0
+illinois:14:prob,illinois,almost certainly,probability,85.0
+illinois:14:prob,illinois,highly likely,probability,80.0
+illinois:14:prob,illinois,very good chance,probability,70.0
+illinois:14:prob,illinois,probable,probability,60.0
+illinois:14:prob,illinois,likely,probability,65.0
+illinois:14:prob,illinois,probably,probability,65.0
+illinois:14:prob,illinois,we believe,probability,65.0
+illinois:14:prob,illinois,better than even,probability,50.0
+illinois:14:prob,illinois,about even,probability,45.0
+illinois:14:prob,illinois,we doubt,probability,25.0
+illinois:14:prob,illinois,improbable,probability,25.0
+illinois:14:prob,illinois,unlikely,probability,25.0
+illinois:14:prob,illinois,probably not,probability,35.0
+illinois:14:prob,illinois,little chance,probability,20.0
+illinois:14:prob,illinois,almost no chance,probability,10.0
+illinois:14:prob,illinois,highly unlikely,probability,5.0
+illinois:14:prob,illinois,chances are slight,probability,20.0
+illinois:15:prob,illinois,almost certainly,probability,95.0
+illinois:15:prob,illinois,highly likely,probability,80.0
+illinois:15:prob,illinois,very good chance,probability,85.0
+illinois:15:prob,illinois,probable,probability,70.0
+illinois:15:prob,illinois,likely,probability,80.0
+illinois:15:prob,illinois,probably,probability,75.0
+illinois:15:prob,illinois,we believe,probability,80.0
+illinois:15:prob,illinois,better than even,probability,70.0
+illinois:15:prob,illinois,about even,probability,55.0
+illinois:15:prob,illinois,we doubt,probability,35.0
+illinois:15:prob,illinois,improbable,probability,25.0
+illinois:15:prob,illinois,unlikely,probability,25.0
+illinois:15:prob,illinois,probably not,probability,25.0
+illinois:15:prob,illinois,little chance,probability,15.0
+illinois:15:prob,illinois,almost no chance,probability,10.0
+illinois:15:prob,illinois,highly unlikely,probability,15.0
+illinois:15:prob,illinois,chances are slight,probability,15.0
+illinois:16:prob,illinois,almost certainly,probability,95.0
+illinois:16:prob,illinois,highly likely,probability,80.0
+illinois:16:prob,illinois,very good chance,probability,70.0
+illinois:16:prob,illinois,probable,probability,70.0
+illinois:16:prob,illinois,likely,probability,75.0
+illinois:16:prob,illinois,probably,probability,65.0
+illinois:16:prob,illinois,we believe,probability,70.0
+illinois:16:prob,illinois,better than even,probability,65.0
+illinois:16:prob,illinois,about even,probability,45.0
+illinois:16:prob,illinois,we doubt,probability,20.0
+illinois:16:prob,illinois,improbable,probability,15.0
+illinois:16:prob,illinois,unlikely,probability,20.0
+illinois:16:prob,illinois,probably not,probability,25.0
+illinois:16:prob,illinois,little chance,probability,15.0
+illinois:16:prob,illinois,almost no chance,probability,10.0
+illinois:16:prob,illinois,highly unlikely,probability,5.0
+illinois:16:prob,illinois,chances are slight,probability,0.0
+illinois:17:prob,illinois,almost certainly,probability,95.0
+illinois:17:prob,illinois,highly likely,probability,75.0
+illinois:17:prob,illinois,very good chance,probability,75.0
+illinois:17:prob,illinois,probable,probability,60.0
+illinois:17:prob,illinois,likely,probability,60.0
+illinois:17:prob,illinois,probably,probability,65.0
+illinois:17:prob,illinois,we believe,probability,65.0
+illinois:17:prob,illinois,better than even,probability,60.0
+illinois:17:prob,illinois,about even,probability,40.0
+illinois:17:prob,illinois,we doubt,probability,10.0
+illinois:17:prob,illinois,improbable,probability,10.0
+illinois:17:prob,illinois,unlikely,probability,10.0
+illinois:17:prob,illinois,probably not,probability,10.0
+illinois:17:prob,illinois,little chance,probability,15.0
+illinois:17:prob,illinois,almost no chance,probability,0.0
+illinois:17:prob,illinois,highly unlikely,probability,0.0
+illinois:17:prob,illinois,chances are slight,probability,0.0
+illinois:18:prob,illinois,almost certainly,probability,85.0
+illinois:18:prob,illinois,highly likely,probability,90.0
+illinois:18:prob,illinois,very good chance,probability,70.0
+illinois:18:prob,illinois,probable,probability,75.0
+illinois:18:prob,illinois,likely,probability,75.0
+illinois:18:prob,illinois,probably,probability,70.0
+illinois:18:prob,illinois,we believe,probability,75.0
+illinois:18:prob,illinois,better than even,probability,60.0
+illinois:18:prob,illinois,about even,probability,55.0
+illinois:18:prob,illinois,we doubt,probability,35.0
+illinois:18:prob,illinois,improbable,probability,10.0
+illinois:18:prob,illinois,unlikely,probability,25.0
+illinois:18:prob,illinois,probably not,probability,20.0
+illinois:18:prob,illinois,little chance,probability,5.0
+illinois:18:prob,illinois,almost no chance,probability,15.0
+illinois:18:prob,illinois,highly unlikely,probability,10.0
+illinois:18:prob,illinois,chances are slight,probability,20.0
+illinois:19:prob,illinois,almost certainly,probability,100.0
+illinois:19:prob,illinois,highly likely,probability,95.0
+illinois:19:prob,illinois,very good chance,probability,80.0
+illinois:19:prob,illinois,probable,probability,75.0
+illinois:19:prob,illinois,likely,probability,75.0
+illinois:19:prob,illinois,probably,probability,85.0
+illinois:19:prob,illinois,we believe,probability,70.0
+illinois:19:prob,illinois,better than even,probability,55.0
+illinois:19:prob,illinois,about even,probability,55.0
+illinois:19:prob,illinois,we doubt,probability,25.0
+illinois:19:prob,illinois,improbable,probability,5.0
+illinois:19:prob,illinois,unlikely,probability,20.0
+illinois:19:prob,illinois,probably not,probability,20.0
+illinois:19:prob,illinois,little chance,probability,5.0
+illinois:19:prob,illinois,almost no chance,probability,0.0
+illinois:19:prob,illinois,highly unlikely,probability,0.0
+illinois:19:prob,illinois,chances are slight,probability,20.0
+illinois:20:prob,illinois,almost certainly,probability,80.0
+illinois:20:prob,illinois,highly likely,probability,80.0
+illinois:20:prob,illinois,very good chance,probability,75.0
+illinois:20:prob,illinois,probable,probability,60.0
+illinois:20:prob,illinois,likely,probability,65.0
+illinois:20:prob,illinois,probably,probability,65.0
+illinois:20:prob,illinois,we believe,probability,60.0
+illinois:20:prob,illinois,better than even,probability,70.0
+illinois:20:prob,illinois,about even,probability,40.0
+illinois:20:prob,illinois,we doubt,probability,20.0
+illinois:20:prob,illinois,improbable,probability,15.0
+illinois:20:prob,illinois,unlikely,probability,10.0
+illinois:20:prob,illinois,probably not,probability,25.0
+illinois:20:prob,illinois,little chance,probability,15.0
+illinois:20:prob,illinois,almost no chance,probability,5.0
+illinois:20:prob,illinois,highly unlikely,probability,0.0
+illinois:20:prob,illinois,chances are slight,probability,15.0
+illinois:21:prob,illinois,almost certainly,probability,85.0
+illinois:21:prob,illinois,highly likely,probability,95.0
+illinois:21:prob,illinois,very good chance,probability,75.0
+illinois:21:prob,illinois,probable,probability,65.0
+illinois:21:prob,illinois,likely,probability,70.0
+illinois:21:prob,illinois,probably,probability,60.0
+illinois:21:prob,illinois,we believe,probability,75.0
+illinois:21:prob,illinois,better than even,probability,50.0
+illinois:21:prob,illinois,about even,probability,50.0
+illinois:21:prob,illinois,we doubt,probability,20.0
+illinois:21:prob,illinois,improbable,probability,10.0
+illinois:21:prob,illinois,unlikely,probability,10.0
+illinois:21:prob,illinois,probably not,probability,15.0
+illinois:21:prob,illinois,little chance,probability,10.0
+illinois:21:prob,illinois,almost no chance,probability,5.0
+illinois:21:prob,illinois,highly unlikely,probability,10.0
+illinois:21:prob,illinois,chances are slight,probability,10.0
+illinois:22:prob,illinois,almost certainly,probability,90.0
+illinois:22:prob,illinois,highly likely,probability,80.0
+illinois:22:prob,illinois,very good chance,probability,65.0
+illinois:22:prob,illinois,probable,probability,50.0
+illinois:22:prob,illinois,likely,probability,70.0
+illinois:22:prob,illinois,probably,probability,65.0
+illinois:22:prob,illinois,we believe,probability,70.0
+illinois:22:prob,illinois,better than even,probability,65.0
+illinois:22:prob,illinois,about even,probability,45.0
+illinois:22:prob,illinois,we doubt,probability,5.0
+illinois:22:prob,illinois,improbable,probability,15.0
+illinois:22:prob,illinois,unlikely,probability,20.0
+illinois:22:prob,illinois,probably not,probability,20.0
+illinois:22:prob,illinois,little chance,probability,-0.0
+illinois:22:prob,illinois,almost no chance,probability,0.0
+illinois:22:prob,illinois,highly unlikely,probability,0.0
+illinois:22:prob,illinois,chances are slight,probability,-0.0
+illinois:23:prob,illinois,almost certainly,probability,100.0
+illinois:23:prob,illinois,highly likely,probability,80.0
+illinois:23:prob,illinois,very good chance,probability,75.0
+illinois:23:prob,illinois,probable,probability,70.0
+illinois:23:prob,illinois,likely,probability,80.0
+illinois:23:prob,illinois,probably,probability,65.0
+illinois:23:prob,illinois,we believe,probability,70.0
+illinois:23:prob,illinois,better than even,probability,55.0
+illinois:23:prob,illinois,about even,probability,50.0
+illinois:23:prob,illinois,we doubt,probability,35.0
+illinois:23:prob,illinois,improbable,probability,5.0
+illinois:23:prob,illinois,unlikely,probability,15.0
+illinois:23:prob,illinois,probably not,probability,20.0
+illinois:23:prob,illinois,little chance,probability,15.0
+illinois:23:prob,illinois,almost no chance,probability,5.0
+illinois:23:prob,illinois,highly unlikely,probability,5.0
+illinois:23:prob,illinois,chances are slight,probability,15.0
+illinois:24:prob,illinois,almost certainly,probability,100.0
+illinois:24:prob,illinois,highly likely,probability,95.0
+illinois:24:prob,illinois,very good chance,probability,70.0
+illinois:24:prob,illinois,probable,probability,75.0
+illinois:24:prob,illinois,likely,probability,70.0
+illinois:24:prob,illinois,probably,probability,75.0
+illinois:24:prob,illinois,we believe,probability,70.0
+illinois:24:prob,illinois,better than even,probability,75.0
+illinois:24:prob,illinois,about even,probability,55.0
+illinois:24:prob,illinois,we doubt,probability,25.0
+illinois:24:prob,illinois,improbable,probability,0.0
+illinois:24:prob,illinois,unlikely,probability,20.0
+illinois:24:prob,illinois,probably not,probability,30.0
+illinois:24:prob,illinois,little chance,probability,10.0
+illinois:24:prob,illinois,almost no chance,probability,0.0
+illinois:24:prob,illinois,highly unlikely,probability,5.0
+illinois:24:prob,illinois,chances are slight,probability,5.0
+illinois:25:prob,illinois,almost certainly,probability,95.0
+illinois:25:prob,illinois,highly likely,probability,100.0
+illinois:25:prob,illinois,very good chance,probability,85.0
+illinois:25:prob,illinois,probable,probability,85.0
+illinois:25:prob,illinois,likely,probability,80.0
+illinois:25:prob,illinois,probably,probability,80.0
+illinois:25:prob,illinois,we believe,probability,75.0
+illinois:25:prob,illinois,better than even,probability,70.0
+illinois:25:prob,illinois,about even,probability,60.0
+illinois:25:prob,illinois,we doubt,probability,30.0
+illinois:25:prob,illinois,improbable,probability,15.0
+illinois:25:prob,illinois,unlikely,probability,20.0
+illinois:25:prob,illinois,probably not,probability,20.0
+illinois:25:prob,illinois,little chance,probability,10.0
+illinois:25:prob,illinois,almost no chance,probability,-0.0
+illinois:25:prob,illinois,highly unlikely,probability,10.0
+illinois:25:prob,illinois,chances are slight,probability,15.0
+illinois:26:prob,illinois,almost certainly,probability,100.0
+illinois:26:prob,illinois,highly likely,probability,90.0
+illinois:26:prob,illinois,very good chance,probability,90.0
+illinois:26:prob,illinois,probable,probability,70.0
+illinois:26:prob,illinois,likely,probability,80.0
+illinois:26:prob,illinois,probably,probability,75.0
+illinois:26:prob,illinois,we believe,probability,80.0
+illinois:26:prob,illinois,better than even,probability,50.0
+illinois:26:prob,illinois,about even,probability,60.0
+illinois:26:prob,illinois,we doubt,probability,20.0
+illinois:26:prob,illinois,improbable,probability,5.0
+illinois:26:prob,illinois,unlikely,probability,15.0
+illinois:26:prob,illinois,probably not,probability,30.0
+illinois:26:prob,illinois,little chance,probability,5.0
+illinois:26:prob,illinois,almost no chance,probability,0.0
+illinois:26:prob,illinois,highly unlikely,probability,0.0
+illinois:26:prob,illinois,chances are slight,probability,-0.0
+illinois:27:prob,illinois,almost certainly,probability,95.0
+illinois:27:prob,illinois,highly likely,probability,90.0
+illinois:27:prob,illinois,very good chance,probability,75.0
+illinois:27:prob,illinois,probable,probability,65.0
+illinois:27:prob,illinois,likely,probability,55.0
+illinois:27:prob,illinois,probably,probability,60.0
+illinois:27:prob,illinois,we believe,probability,60.0
+illinois:27:prob,illinois,better than even,probability,50.0
+illinois:27:prob,illinois,about even,probability,55.0
+illinois:27:prob,illinois,we doubt,probability,20.0
+illinois:27:prob,illinois,improbable,probability,15.0
+illinois:27:prob,illinois,unlikely,probability,25.0
+illinois:27:prob,illinois,probably not,probability,25.0
+illinois:27:prob,illinois,little chance,probability,10.0
+illinois:27:prob,illinois,almost no chance,probability,15.0
+illinois:27:prob,illinois,highly unlikely,probability,0.0
+illinois:27:prob,illinois,chances are slight,probability,0.0
+illinois:28:prob,illinois,almost certainly,probability,95.0
+illinois:28:prob,illinois,highly likely,probability,95.0
+illinois:28:prob,illinois,very good chance,probability,95.0
+illinois:28:prob,illinois,probable,probability,80.0
+illinois:28:prob,illinois,likely,probability,70.0
+illinois:28:prob,illinois,probably,probability,80.0
+illinois:28:prob,illinois,we believe,probability,70.0
+illinois:28:prob,illinois,better than even,probability,60.0
+illinois:28:prob,illinois,about even,probability,55.0
+illinois:28:prob,illinois,we doubt,probability,15.0
+illinois:28:prob,illinois,improbable,probability,0.0
+illinois:28:prob,illinois,unlikely,probability,20.0
+illinois:28:prob,illinois,probably not,probability,30.0
+illinois:28:prob,illinois,little chance,probability,-0.0
+illinois:28:prob,illinois,almost no chance,probability,0.0
+illinois:28:prob,illinois,highly unlikely,probability,0.0
+illinois:28:prob,illinois,chances are slight,probability,0.0
+illinois:29:prob,illinois,almost certainly,probability,100.0
+illinois:29:prob,illinois,highly likely,probability,100.0
+illinois:29:prob,illinois,very good chance,probability,85.0
+illinois:29:prob,illinois,probable,probability,80.0
+illinois:29:prob,illinois,likely,probability,80.0
+illinois:29:prob,illinois,probably,probability,80.0
+illinois:29:prob,illinois,we believe,probability,75.0
+illinois:29:prob,illinois,better than even,probability,70.0
+illinois:29:prob,illinois,about even,probability,55.0
+illinois:29:prob,illinois,we doubt,probability,10.0
+illinois:29:prob,illinois,improbable,probability,15.0
+illinois:29:prob,illinois,unlikely,probability,15.0
+illinois:29:prob,illinois,probably not,probability,20.0
+illinois:29:prob,illinois,little chance,probability,-0.0
+illinois:29:prob,illinois,almost no chance,probability,0.0
+illinois:29:prob,illinois,highly unlikely,probability,5.0
+illinois:29:prob,illinois,chances are slight,probability,10.0
+illinois:30:prob,illinois,almost certainly,probability,100.0
+illinois:30:prob,illinois,highly likely,probability,85.0
+illinois:30:prob,illinois,very good chance,probability,90.0
+illinois:30:prob,illinois,probable,probability,70.0
+illinois:30:prob,illinois,likely,probability,65.0
+illinois:30:prob,illinois,probably,probability,75.0
+illinois:30:prob,illinois,we believe,probability,75.0
+illinois:30:prob,illinois,better than even,probability,55.0
+illinois:30:prob,illinois,about even,probability,45.0
+illinois:30:prob,illinois,we doubt,probability,25.0
+illinois:30:prob,illinois,improbable,probability,5.0
+illinois:30:prob,illinois,unlikely,probability,15.0
+illinois:30:prob,illinois,probably not,probability,30.0
+illinois:30:prob,illinois,little chance,probability,15.0
+illinois:30:prob,illinois,almost no chance,probability,0.0
+illinois:30:prob,illinois,highly unlikely,probability,0.0
+illinois:30:prob,illinois,chances are slight,probability,0.0
+illinois:31:prob,illinois,almost certainly,probability,90.0
+illinois:31:prob,illinois,highly likely,probability,80.0
+illinois:31:prob,illinois,very good chance,probability,70.0
+illinois:31:prob,illinois,probable,probability,70.0
+illinois:31:prob,illinois,likely,probability,55.0
+illinois:31:prob,illinois,probably,probability,65.0
+illinois:31:prob,illinois,we believe,probability,65.0
+illinois:31:prob,illinois,better than even,probability,55.0
+illinois:31:prob,illinois,about even,probability,40.0
+illinois:31:prob,illinois,we doubt,probability,40.0
+illinois:31:prob,illinois,improbable,probability,30.0
+illinois:31:prob,illinois,unlikely,probability,35.0
+illinois:31:prob,illinois,probably not,probability,30.0
+illinois:31:prob,illinois,little chance,probability,25.0
+illinois:31:prob,illinois,almost no chance,probability,5.0
+illinois:31:prob,illinois,highly unlikely,probability,25.0
+illinois:31:prob,illinois,chances are slight,probability,25.0
+illinois:32:prob,illinois,almost certainly,probability,85.0
+illinois:32:prob,illinois,highly likely,probability,85.0
+illinois:32:prob,illinois,very good chance,probability,65.0
+illinois:32:prob,illinois,probable,probability,70.0
+illinois:32:prob,illinois,likely,probability,70.0
+illinois:32:prob,illinois,probably,probability,75.0
+illinois:32:prob,illinois,we believe,probability,70.0
+illinois:32:prob,illinois,better than even,probability,50.0
+illinois:32:prob,illinois,about even,probability,50.0
+illinois:32:prob,illinois,we doubt,probability,30.0
+illinois:32:prob,illinois,improbable,probability,20.0
+illinois:32:prob,illinois,unlikely,probability,25.0
+illinois:32:prob,illinois,probably not,probability,30.0
+illinois:32:prob,illinois,little chance,probability,25.0
+illinois:32:prob,illinois,almost no chance,probability,10.0
+illinois:32:prob,illinois,highly unlikely,probability,10.0
+illinois:32:prob,illinois,chances are slight,probability,20.0
+illinois:33:prob,illinois,almost certainly,probability,100.0
+illinois:33:prob,illinois,highly likely,probability,90.0
+illinois:33:prob,illinois,very good chance,probability,95.0
+illinois:33:prob,illinois,probable,probability,70.0
+illinois:33:prob,illinois,likely,probability,70.0
+illinois:33:prob,illinois,probably,probability,65.0
+illinois:33:prob,illinois,we believe,probability,75.0
+illinois:33:prob,illinois,better than even,probability,60.0
+illinois:33:prob,illinois,about even,probability,50.0
+illinois:33:prob,illinois,we doubt,probability,10.0
+illinois:33:prob,illinois,improbable,probability,0.0
+illinois:33:prob,illinois,unlikely,probability,5.0
+illinois:33:prob,illinois,probably not,probability,10.0
+illinois:33:prob,illinois,little chance,probability,10.0
+illinois:33:prob,illinois,almost no chance,probability,5.0
+illinois:33:prob,illinois,highly unlikely,probability,0.0
+illinois:33:prob,illinois,chances are slight,probability,5.0
+illinois:34:prob,illinois,almost certainly,probability,90.0
+illinois:34:prob,illinois,highly likely,probability,80.0
+illinois:34:prob,illinois,very good chance,probability,70.0
+illinois:34:prob,illinois,probable,probability,65.0
+illinois:34:prob,illinois,likely,probability,60.0
+illinois:34:prob,illinois,probably,probability,70.0
+illinois:34:prob,illinois,we believe,probability,65.0
+illinois:34:prob,illinois,better than even,probability,45.0
+illinois:34:prob,illinois,about even,probability,40.0
+illinois:34:prob,illinois,we doubt,probability,10.0
+illinois:34:prob,illinois,improbable,probability,0.0
+illinois:34:prob,illinois,unlikely,probability,15.0
+illinois:34:prob,illinois,probably not,probability,15.0
+illinois:34:prob,illinois,little chance,probability,10.0
+illinois:34:prob,illinois,almost no chance,probability,0.0
+illinois:34:prob,illinois,highly unlikely,probability,0.0
+illinois:34:prob,illinois,chances are slight,probability,0.0
+illinois:35:prob,illinois,almost certainly,probability,100.0
+illinois:35:prob,illinois,highly likely,probability,80.0
+illinois:35:prob,illinois,very good chance,probability,90.0
+illinois:35:prob,illinois,probable,probability,75.0
+illinois:35:prob,illinois,likely,probability,70.0
+illinois:35:prob,illinois,probably,probability,75.0
+illinois:35:prob,illinois,we believe,probability,60.0
+illinois:35:prob,illinois,better than even,probability,50.0
+illinois:35:prob,illinois,about even,probability,45.0
+illinois:35:prob,illinois,we doubt,probability,25.0
+illinois:35:prob,illinois,improbable,probability,10.0
+illinois:35:prob,illinois,unlikely,probability,10.0
+illinois:35:prob,illinois,probably not,probability,25.0
+illinois:35:prob,illinois,little chance,probability,0.0
+illinois:35:prob,illinois,almost no chance,probability,0.0
+illinois:35:prob,illinois,highly unlikely,probability,-0.0
+illinois:35:prob,illinois,chances are slight,probability,10.0
+illinois:36:prob,illinois,almost certainly,probability,100.0
+illinois:36:prob,illinois,highly likely,probability,95.0
+illinois:36:prob,illinois,very good chance,probability,85.0
+illinois:36:prob,illinois,probable,probability,75.0
+illinois:36:prob,illinois,likely,probability,75.0
+illinois:36:prob,illinois,probably,probability,65.0
+illinois:36:prob,illinois,we believe,probability,85.0
+illinois:36:prob,illinois,better than even,probability,70.0
+illinois:36:prob,illinois,about even,probability,60.0
+illinois:36:prob,illinois,we doubt,probability,25.0
+illinois:36:prob,illinois,improbable,probability,25.0
+illinois:36:prob,illinois,unlikely,probability,25.0
+illinois:36:prob,illinois,probably not,probability,35.0
+illinois:36:prob,illinois,little chance,probability,20.0
+illinois:36:prob,illinois,almost no chance,probability,20.0
+illinois:36:prob,illinois,highly unlikely,probability,20.0
+illinois:36:prob,illinois,chances are slight,probability,20.0
+illinois:37:prob,illinois,almost certainly,probability,100.0
+illinois:37:prob,illinois,highly likely,probability,90.0
+illinois:37:prob,illinois,very good chance,probability,85.0
+illinois:37:prob,illinois,probable,probability,70.0
+illinois:37:prob,illinois,likely,probability,60.0
+illinois:37:prob,illinois,probably,probability,75.0
+illinois:37:prob,illinois,we believe,probability,70.0
+illinois:37:prob,illinois,better than even,probability,60.0
+illinois:37:prob,illinois,about even,probability,45.0
+illinois:37:prob,illinois,we doubt,probability,15.0
+illinois:37:prob,illinois,improbable,probability,0.0
+illinois:37:prob,illinois,unlikely,probability,15.0
+illinois:37:prob,illinois,probably not,probability,10.0
+illinois:37:prob,illinois,little chance,probability,-0.0
+illinois:37:prob,illinois,almost no chance,probability,0.0
+illinois:37:prob,illinois,highly unlikely,probability,0.0
+illinois:37:prob,illinois,chances are slight,probability,5.0
+illinois:38:prob,illinois,almost certainly,probability,90.0
+illinois:38:prob,illinois,highly likely,probability,85.0
+illinois:38:prob,illinois,very good chance,probability,70.0
+illinois:38:prob,illinois,probable,probability,65.0
+illinois:38:prob,illinois,likely,probability,60.0
+illinois:38:prob,illinois,probably,probability,65.0
+illinois:38:prob,illinois,we believe,probability,65.0
+illinois:38:prob,illinois,better than even,probability,50.0
+illinois:38:prob,illinois,about even,probability,45.0
+illinois:38:prob,illinois,we doubt,probability,25.0
+illinois:38:prob,illinois,improbable,probability,10.0
+illinois:38:prob,illinois,unlikely,probability,20.0
+illinois:38:prob,illinois,probably not,probability,20.0
+illinois:38:prob,illinois,little chance,probability,10.0
+illinois:38:prob,illinois,almost no chance,probability,5.0
+illinois:38:prob,illinois,highly unlikely,probability,5.0
+illinois:38:prob,illinois,chances are slight,probability,20.0
+illinois:39:prob,illinois,almost certainly,probability,100.0
+illinois:39:prob,illinois,highly likely,probability,100.0
+illinois:39:prob,illinois,very good chance,probability,85.0
+illinois:39:prob,illinois,probable,probability,80.0
+illinois:39:prob,illinois,likely,probability,70.0
+illinois:39:prob,illinois,probably,probability,80.0
+illinois:39:prob,illinois,we believe,probability,80.0
+illinois:39:prob,illinois,better than even,probability,70.0
+illinois:39:prob,illinois,about even,probability,45.0
+illinois:39:prob,illinois,we doubt,probability,15.0
+illinois:39:prob,illinois,improbable,probability,10.0
+illinois:39:prob,illinois,unlikely,probability,15.0
+illinois:39:prob,illinois,probably not,probability,25.0
+illinois:39:prob,illinois,little chance,probability,10.0
+illinois:39:prob,illinois,almost no chance,probability,0.0
+illinois:39:prob,illinois,highly unlikely,probability,0.0
+illinois:39:prob,illinois,chances are slight,probability,0.0
+illinois:40:prob,illinois,almost certainly,probability,80.0
+illinois:40:prob,illinois,highly likely,probability,70.0
+illinois:40:prob,illinois,very good chance,probability,60.0
+illinois:40:prob,illinois,probable,probability,60.0
+illinois:40:prob,illinois,likely,probability,55.0
+illinois:40:prob,illinois,probably,probability,65.0
+illinois:40:prob,illinois,we believe,probability,50.0
+illinois:40:prob,illinois,better than even,probability,55.0
+illinois:40:prob,illinois,about even,probability,55.0
+illinois:40:prob,illinois,we doubt,probability,35.0
+illinois:40:prob,illinois,improbable,probability,20.0
+illinois:40:prob,illinois,unlikely,probability,30.0
+illinois:40:prob,illinois,probably not,probability,35.0
+illinois:40:prob,illinois,little chance,probability,35.0
+illinois:40:prob,illinois,almost no chance,probability,25.0
+illinois:40:prob,illinois,highly unlikely,probability,25.0
+illinois:40:prob,illinois,chances are slight,probability,30.0
+illinois:41:prob,illinois,almost certainly,probability,100.0
+illinois:41:prob,illinois,highly likely,probability,100.0
+illinois:41:prob,illinois,very good chance,probability,75.0
+illinois:41:prob,illinois,probable,probability,75.0
+illinois:41:prob,illinois,likely,probability,75.0
+illinois:41:prob,illinois,probably,probability,75.0
+illinois:41:prob,illinois,we believe,probability,75.0
+illinois:41:prob,illinois,better than even,probability,55.0
+illinois:41:prob,illinois,about even,probability,40.0
+illinois:41:prob,illinois,we doubt,probability,15.0
+illinois:41:prob,illinois,improbable,probability,5.0
+illinois:41:prob,illinois,unlikely,probability,10.0
+illinois:41:prob,illinois,probably not,probability,30.0
+illinois:41:prob,illinois,little chance,probability,0.0
+illinois:41:prob,illinois,almost no chance,probability,0.0
+illinois:41:prob,illinois,highly unlikely,probability,0.0
+illinois:41:prob,illinois,chances are slight,probability,-0.0
+illinois:42:prob,illinois,almost certainly,probability,100.0
+illinois:42:prob,illinois,highly likely,probability,95.0
+illinois:42:prob,illinois,very good chance,probability,80.0
+illinois:42:prob,illinois,probable,probability,70.0
+illinois:42:prob,illinois,likely,probability,85.0
+illinois:42:prob,illinois,probably,probability,70.0
+illinois:42:prob,illinois,we believe,probability,70.0
+illinois:42:prob,illinois,better than even,probability,75.0
+illinois:42:prob,illinois,about even,probability,55.0
+illinois:42:prob,illinois,we doubt,probability,25.0
+illinois:42:prob,illinois,improbable,probability,20.0
+illinois:42:prob,illinois,unlikely,probability,20.0
+illinois:42:prob,illinois,probably not,probability,20.0
+illinois:42:prob,illinois,little chance,probability,20.0
+illinois:42:prob,illinois,almost no chance,probability,10.0
+illinois:42:prob,illinois,highly unlikely,probability,20.0
+illinois:42:prob,illinois,chances are slight,probability,10.0
+illinois:43:prob,illinois,almost certainly,probability,90.0
+illinois:43:prob,illinois,highly likely,probability,85.0
+illinois:43:prob,illinois,very good chance,probability,80.0
+illinois:43:prob,illinois,probable,probability,65.0
+illinois:43:prob,illinois,likely,probability,80.0
+illinois:43:prob,illinois,probably,probability,60.0
+illinois:43:prob,illinois,we believe,probability,65.0
+illinois:43:prob,illinois,better than even,probability,65.0
+illinois:43:prob,illinois,about even,probability,60.0
+illinois:43:prob,illinois,we doubt,probability,40.0
+illinois:43:prob,illinois,improbable,probability,25.0
+illinois:43:prob,illinois,unlikely,probability,30.0
+illinois:43:prob,illinois,probably not,probability,30.0
+illinois:43:prob,illinois,little chance,probability,35.0
+illinois:43:prob,illinois,almost no chance,probability,20.0
+illinois:43:prob,illinois,highly unlikely,probability,20.0
+illinois:43:prob,illinois,chances are slight,probability,20.0
+illinois:44:prob,illinois,almost certainly,probability,100.0
+illinois:44:prob,illinois,highly likely,probability,95.0
+illinois:44:prob,illinois,very good chance,probability,90.0
+illinois:44:prob,illinois,probable,probability,80.0
+illinois:44:prob,illinois,likely,probability,70.0
+illinois:44:prob,illinois,probably,probability,80.0
+illinois:44:prob,illinois,we believe,probability,80.0
+illinois:44:prob,illinois,better than even,probability,70.0
+illinois:44:prob,illinois,about even,probability,55.0
+illinois:44:prob,illinois,we doubt,probability,20.0
+illinois:44:prob,illinois,improbable,probability,10.0
+illinois:44:prob,illinois,unlikely,probability,20.0
+illinois:44:prob,illinois,probably not,probability,35.0
+illinois:44:prob,illinois,little chance,probability,10.0
+illinois:44:prob,illinois,almost no chance,probability,-0.0
+illinois:44:prob,illinois,highly unlikely,probability,10.0
+illinois:44:prob,illinois,chances are slight,probability,15.0

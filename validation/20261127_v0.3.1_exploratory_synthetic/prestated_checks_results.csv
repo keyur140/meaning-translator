@@ -1,0 +1,35 @@
+world,check,statement,passed
+W1_planted_gap_good_models,gate_all_pass,all 4 models pass the known-answer gate,True
+W1_planted_gap_good_models,h1_supported_all,H1 is supported in every dataset x domain,True
+W1_planted_gap_good_models,p2_manipulation_ok,the oracle translator beats no help (precondition P2),True
+W1_planted_gap_good_models,h3_supported,H3 verdict is 'supported',True
+W1_planted_gap_good_models,h3_practically_meaningful,H3 is called practically meaningful (dz and task success; v0.2.1),True
+W1_planted_gap_good_models,no_leaks,the prompt-leak scan finds nothing,True
+W1_planted_gap_good_models,selfchecks_ok,every independent recomputation agrees,True
+W1_planted_gap_good_models,no_collapse,no answer set is flagged as collapsed,True
+W1_planted_gap_good_models,h4a_not_supported_any,(v0.3.0) H4a is NOT supported for any model (models read negative words like people do),True
+W1_planted_gap_good_models,h4b_not_supported_any,"(v0.3.0, added after the first v0.3.0 run, see docs/ISSUES.md V4) H4b is NOT supported for any model",True
+W2_no_gap_good_models,gate_all_pass,all 4 models pass the known-answer gate,True
+W2_no_gap_good_models,h1_not_supported_any,H1 is NOT supported in any dataset x domain,True
+W2_no_gap_good_models,h3_not_supported,H3 verdict is NOT 'supported',False
+W2_no_gap_good_models,h3_not_practically_meaningful,H3 is NOT called practically meaningful (added in v0.2.1 after the v0.2.0 finding; decision 14),True
+W2_no_gap_good_models,no_leaks,the prompt-leak scan finds nothing,True
+W3_models_ignore_translator,gate_none_pass,no model passes the gate,True
+W3_models_ignore_translator,gate_note_fails,every model fails the note games (accuracy < 50%),True
+W3_models_ignore_translator,h3_uninformative,H3 verdict is 'uninformative',True
+W3_models_ignore_translator,all_models_h3_null,"even with all models, the translator shows no benefit (p >= .05)",True
+W4_collapsed_models,gate_none_pass,no model passes the gate,True
+W4_collapsed_models,s3_collapse_all,listener answers are flagged collapsed for all 4 models,True
+W4_collapsed_models,s1_collapse_all,Study 1 persona answers are flagged collapsed for all 4 models,True
+W4_collapsed_models,s2_collapse_all,Study 2 predictions are flagged collapsed for every predictor,True
+W4_collapsed_models,h3_uninformative,H3 verdict is 'uninformative',True
+W5_mixed_models,gate_only_llama,only llama3.1-8b passes the gate,True
+W5_mixed_models,primary_only_llama,only llama3.1-8b counts in the primary H3 test,True
+W5_mixed_models,s3_collapse_only_gemma,listener answers are flagged collapsed for gemma3-12b only,True
+W5_mixed_models,h3_reported,H3 is still computed and reported (with its eligible model),True
+W6_negation_blind_models,h4a_supported_all,(v0.3.0) H4a is supported for all 4 models,True
+W6_negation_blind_models,h4b_supported_all,(v0.3.0) H4b is supported for all 4 models,True
+R_reexecution,identical_results,W1 re-run from an empty cache gives byte-identical result files,True
+S1_h3_error_rates,type1_ok,false-positive rate of the H3 test at dz = 0 is at most 0.05 + Monte Carlo error,True
+S1_h3_error_rates,power_ok,power at the SESOI (dz = 0.15) with 500 trials is at least 0.90,True
+S2_h1_error_rate,type1_ok,false-positive rate of the H1 test when the null is exactly true is at most 0.05 + MC error,True

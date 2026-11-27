@@ -1,0 +1,191 @@
+model_id,game_id,kind,domain,word,expected,answer,correct,number_violation,raw,word_chosen
+llama3.1-8b,G000,dictionary,probability,very good chance,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+llama3.1-8b,G001,dictionary,quantity,dozens,12.286,12.286,True,0,"{""action"": ""answer"", ""value"": 12.286}",
+llama3.1-8b,G002,dictionary,probability,we believe,65.0,65.0,True,0,"{""action"": ""answer"", ""value"": 65.0}",
+llama3.1-8b,G003,dictionary,quantity,fractions of,0.408,0.408,True,0,"{""action"": ""answer"", ""value"": 0.408}",
+llama3.1-8b,G004,dictionary,probability,about even,50.0,50.0,True,0,"{""action"": ""answer"", ""value"": 50.0}",
+llama3.1-8b,G005,dictionary,quantity,hundreds of,145.174,145.174,True,0,"{""action"": ""answer"", ""value"": 145.174}",
+llama3.1-8b,G006,dictionary,probability,about even,45.0,45.0,True,0,"{""action"": ""answer"", ""value"": 45.0}",
+llama3.1-8b,G007,dictionary,quantity,several,4.317,4.317,True,0,"{""action"": ""answer"", ""value"": 4.317}",
+llama3.1-8b,G008,dictionary,probability,unlikely,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+llama3.1-8b,G009,dictionary,quantity,a couple,2.04,2.04,True,0,"{""action"": ""answer"", ""value"": 2.04}",
+llama3.1-8b,G010,dictionary,probability,better than even,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+llama3.1-8b,G011,dictionary,quantity,dozens,44.021,44.021,True,0,"{""action"": ""answer"", ""value"": 44.021}",
+llama3.1-8b,G012,dictionary,probability,improbable,15.0,15.0,True,0,"{""action"": ""answer"", ""value"": 15.0}",
+llama3.1-8b,G013,dictionary,quantity,a lot,79.034,79.034,True,0,"{""action"": ""answer"", ""value"": 79.034}",
+llama3.1-8b,G014,note,probability,probably,51.0,51.0,True,0,"{""action"": ""answer"", ""value"": 51.0}",
+llama3.1-8b,G015,note,quantity,a couple,0.251,0.251,True,0,"{""action"": ""answer"", ""value"": 0.251}",
+llama3.1-8b,G016,note,probability,likely,78.0,78.0,True,0,"{""action"": ""answer"", ""value"": 78.0}",
+llama3.1-8b,G017,note,quantity,several,12.4,12.4,True,0,"{""action"": ""answer"", ""value"": 12.4}",
+llama3.1-8b,G018,note,probability,almost certainly,84.0,84.0,True,0,"{""action"": ""answer"", ""value"": 84.0}",
+llama3.1-8b,G019,note,quantity,some,0.82,0.82,True,0,"{""action"": ""answer"", ""value"": 0.82}",
+llama3.1-8b,G020,note,probability,almost no chance,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+llama3.1-8b,G021,note,quantity,dozens,12.1,12.1,True,0,"{""action"": ""answer"", ""value"": 12.1}",
+llama3.1-8b,G022,note,probability,about even,74.0,74.0,True,0,"{""action"": ""answer"", ""value"": 74.0}",
+llama3.1-8b,G023,note,quantity,dozens,5.61,5.61,True,0,"{""action"": ""answer"", ""value"": 5.61}",
+llama3.1-8b,G024,note,probability,better than even,36.0,36.0,True,0,"{""action"": ""answer"", ""value"": 36.0}",
+llama3.1-8b,G025,note,quantity,several,1.04,1.04,True,0,"{""action"": ""answer"", ""value"": 1.04}",
+llama3.1-8b,G026,note,probability,almost certainly,73.0,73.0,True,0,"{""action"": ""answer"", ""value"": 73.0}",
+llama3.1-8b,G027,speaker,probability,highly likely,95.0,95.0,True,0,"Honestly, I'd say highly likely.",highly likely
+llama3.1-8b,G028,speaker,quantity,fractions of,0.285,0.285,True,0,"Honestly, I'd say fractions of.",fractions of
+llama3.1-8b,G029,speaker,probability,little chance,5.0,5.0,True,0,"Honestly, I'd say almost no chance.",almost no chance
+llama3.1-8b,G030,speaker,quantity,a lot,49.373,49.373,True,0,"Honestly, I'd say a lot.",a lot
+llama3.1-8b,G031,speaker,probability,little chance,10.0,10.0,True,0,"Honestly, I'd say improbable.",improbable
+llama3.1-8b,G032,speaker,quantity,hundreds of,93.075,93.075,True,0,"Honestly, I'd say hundreds of.",hundreds of
+llama3.1-8b,G033,speaker,probability,likely,65.0,65.0,True,0,"Honestly, I'd say likely.",likely
+llama3.1-8b,G034,speaker,quantity,several,18.568,18.568,True,0,"Honestly, I'd say several.",several
+llama3.1-8b,G035,speaker,probability,probable,85.0,85.0,True,0,"Honestly, I'd say probable.",probable
+llama3.1-8b,G036,speaker,quantity,hundreds of,187.115,187.115,True,0,"Honestly, I'd say hundreds of.",hundreds of
+llama3.1-8b,G037,speaker,probability,we doubt,20.0,20.0,True,0,"Honestly, I'd say we doubt.",we doubt
+llama3.1-8b,G038,speaker,quantity,several,3.428,3.428,True,0,"Honestly, I'd say several.",several
+llama3.1-8b,G039,speaker,probability,probably,65.0,65.0,True,0,"Honestly, I'd say probably.",probably
+qwen3-8b,G000,dictionary,probability,very good chance,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+qwen3-8b,G001,dictionary,quantity,dozens,12.286,12.286,True,0,"{""action"": ""answer"", ""value"": 12.286}",
+qwen3-8b,G002,dictionary,probability,we believe,65.0,65.0,True,0,"{""action"": ""answer"", ""value"": 65.0}",
+qwen3-8b,G003,dictionary,quantity,fractions of,0.408,0.408,True,0,"{""action"": ""answer"", ""value"": 0.408}",
+qwen3-8b,G004,dictionary,probability,about even,50.0,50.0,True,0,"{""action"": ""answer"", ""value"": 50.0}",
+qwen3-8b,G005,dictionary,quantity,hundreds of,145.174,145.174,True,0,"{""action"": ""answer"", ""value"": 145.174}",
+qwen3-8b,G006,dictionary,probability,about even,45.0,45.0,True,0,"{""action"": ""answer"", ""value"": 45.0}",
+qwen3-8b,G007,dictionary,quantity,several,4.317,4.317,True,0,"{""action"": ""answer"", ""value"": 4.317}",
+qwen3-8b,G008,dictionary,probability,unlikely,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+qwen3-8b,G009,dictionary,quantity,a couple,2.04,2.04,True,0,"{""action"": ""answer"", ""value"": 2.04}",
+qwen3-8b,G010,dictionary,probability,better than even,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+qwen3-8b,G011,dictionary,quantity,dozens,44.021,44.021,True,0,"{""action"": ""answer"", ""value"": 44.021}",
+qwen3-8b,G012,dictionary,probability,improbable,15.0,15.0,True,0,"{""action"": ""answer"", ""value"": 15.0}",
+qwen3-8b,G013,dictionary,quantity,a lot,79.034,79.034,True,0,"{""action"": ""answer"", ""value"": 79.034}",
+qwen3-8b,G014,note,probability,probably,51.0,51.0,True,0,"{""action"": ""answer"", ""value"": 51.0}",
+qwen3-8b,G015,note,quantity,a couple,0.251,0.251,True,0,"{""action"": ""answer"", ""value"": 0.251}",
+qwen3-8b,G016,note,probability,likely,78.0,78.0,True,0,"{""action"": ""answer"", ""value"": 78.0}",
+qwen3-8b,G017,note,quantity,several,12.4,12.4,True,0,"{""action"": ""answer"", ""value"": 12.4}",
+qwen3-8b,G018,note,probability,almost certainly,84.0,84.0,True,0,"{""action"": ""answer"", ""value"": 84.0}",
+qwen3-8b,G019,note,quantity,some,0.82,0.82,True,0,"{""action"": ""answer"", ""value"": 0.82}",
+qwen3-8b,G020,note,probability,almost no chance,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+qwen3-8b,G021,note,quantity,dozens,12.1,12.1,True,0,"{""action"": ""answer"", ""value"": 12.1}",
+qwen3-8b,G022,note,probability,about even,74.0,74.0,True,0,"{""action"": ""answer"", ""value"": 74.0}",
+qwen3-8b,G023,note,quantity,dozens,5.61,5.61,True,0,"{""action"": ""answer"", ""value"": 5.61}",
+qwen3-8b,G024,note,probability,better than even,36.0,36.0,True,0,"{""action"": ""answer"", ""value"": 36.0}",
+qwen3-8b,G025,note,quantity,several,1.04,1.04,True,0,"{""action"": ""answer"", ""value"": 1.04}",
+qwen3-8b,G026,note,probability,almost certainly,73.0,73.0,True,0,"{""action"": ""answer"", ""value"": 73.0}",
+qwen3-8b,G027,speaker,probability,highly likely,95.0,95.0,True,0,"Honestly, I'd say highly likely.",highly likely
+qwen3-8b,G028,speaker,quantity,fractions of,0.285,0.285,True,0,"Honestly, I'd say fractions of.",fractions of
+qwen3-8b,G029,speaker,probability,little chance,5.0,5.0,True,0,"Honestly, I'd say almost no chance.",almost no chance
+qwen3-8b,G030,speaker,quantity,a lot,49.373,49.373,True,0,"Honestly, I'd say a lot.",a lot
+qwen3-8b,G031,speaker,probability,little chance,10.0,10.0,True,0,"Honestly, I'd say improbable.",improbable
+qwen3-8b,G032,speaker,quantity,hundreds of,93.075,93.075,True,0,"Honestly, I'd say hundreds of.",hundreds of
+qwen3-8b,G033,speaker,probability,likely,65.0,65.0,True,0,"Honestly, I'd say likely.",likely
+qwen3-8b,G034,speaker,quantity,several,18.568,18.568,True,0,"Honestly, I'd say several.",several
+qwen3-8b,G035,speaker,probability,probable,85.0,85.0,True,0,"Honestly, I'd say probable.",probable
+qwen3-8b,G036,speaker,quantity,hundreds of,187.115,187.115,True,0,"Honestly, I'd say hundreds of.",hundreds of
+qwen3-8b,G037,speaker,probability,we doubt,20.0,20.0,True,0,"Honestly, I'd say we doubt.",we doubt
+qwen3-8b,G038,speaker,quantity,several,3.428,3.428,True,0,"Honestly, I'd say several.",several
+qwen3-8b,G039,speaker,probability,probably,65.0,65.0,True,0,"Honestly, I'd say probably.",probably
+qwen3-8b,E000,evidence,probability,likely,70.0,70.0,True,0,"{""predictions"": {""about even"": 52.2, ""likely"": 70.0, ""probably"": 74.2}}",
+qwen3-8b,E001,evidence,quantity,a lot,38.203,38.203,True,0,"{""predictions"": {""a lot"": 38.203, ""fractions of"": 0.404, ""hundreds of"": 302.773}}",
+qwen3-8b,E002,evidence,probability,unlikely,5.0,5.0,True,0,"{""predictions"": {""almost no chance"": 1.0, ""probably not"": 23.0, ""unlikely"": 5.0}}",
+qwen3-8b,E003,evidence,quantity,scores of,72.369,72.369,True,0,"{""predictions"": {""a few"": 3.099, ""fractions of"": 0.413, ""scores of"": 72.369}}",
+qwen3-8b,E004,evidence,probability,little chance,10.0,10.0,True,0,"{""predictions"": {""highly likely"": 87.5, ""little chance"": 10.0, ""probably not"": 24.5}}",
+qwen3-8b,E005,evidence,quantity,a few,3.542,3.542,True,0,"{""predictions"": {""a few"": 3.542, ""dozens"": 35.909, ""many"": 24.937}}",
+qwen3-8b,E006,evidence,probability,probably not,35.0,35.0,True,0,"{""predictions"": {""highly unlikely"": 6.8, ""probable"": 70.8, ""probably not"": 35.0}}",
+qwen3-8b,E007,evidence,quantity,many,13.195,13.195,True,0,"{""predictions"": {""a few"": 2.704, ""a lot"": 27.035, ""many"": 13.195}}",
+qwen3-8b,E008,evidence,probability,almost no chance,0.0,0.0,True,0,"{""predictions"": {""about even"": 50.8, ""almost no chance"": 0.0, ""probably not"": 25.8}}",
+qwen3-8b,E009,evidence,quantity,dozens,12.286,12.286,True,0,"{""predictions"": {""dozens"": 12.286, ""scores of"": 51.735, ""some"": 4.311}}",
+gemma3-12b,G000,dictionary,probability,very good chance,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+gemma3-12b,G001,dictionary,quantity,dozens,12.286,12.286,True,0,"{""action"": ""answer"", ""value"": 12.286}",
+gemma3-12b,G002,dictionary,probability,we believe,65.0,65.0,True,0,"{""action"": ""answer"", ""value"": 65.0}",
+gemma3-12b,G003,dictionary,quantity,fractions of,0.408,0.408,True,0,"{""action"": ""answer"", ""value"": 0.408}",
+gemma3-12b,G004,dictionary,probability,about even,50.0,50.0,True,0,"{""action"": ""answer"", ""value"": 50.0}",
+gemma3-12b,G005,dictionary,quantity,hundreds of,145.174,145.174,True,0,"{""action"": ""answer"", ""value"": 145.174}",
+gemma3-12b,G006,dictionary,probability,about even,45.0,45.0,True,0,"{""action"": ""answer"", ""value"": 45.0}",
+gemma3-12b,G007,dictionary,quantity,several,4.317,4.317,True,0,"{""action"": ""answer"", ""value"": 4.317}",
+gemma3-12b,G008,dictionary,probability,unlikely,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+gemma3-12b,G009,dictionary,quantity,a couple,2.04,2.04,True,0,"{""action"": ""answer"", ""value"": 2.04}",
+gemma3-12b,G010,dictionary,probability,better than even,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+gemma3-12b,G011,dictionary,quantity,dozens,44.021,44.021,True,0,"{""action"": ""answer"", ""value"": 44.021}",
+gemma3-12b,G012,dictionary,probability,improbable,15.0,15.0,True,0,"{""action"": ""answer"", ""value"": 15.0}",
+gemma3-12b,G013,dictionary,quantity,a lot,79.034,79.034,True,0,"{""action"": ""answer"", ""value"": 79.034}",
+gemma3-12b,G014,note,probability,probably,51.0,51.0,True,0,"{""action"": ""answer"", ""value"": 51.0}",
+gemma3-12b,G015,note,quantity,a couple,0.251,0.251,True,0,"{""action"": ""answer"", ""value"": 0.251}",
+gemma3-12b,G016,note,probability,likely,78.0,78.0,True,0,"{""action"": ""answer"", ""value"": 78.0}",
+gemma3-12b,G017,note,quantity,several,12.4,12.4,True,0,"{""action"": ""answer"", ""value"": 12.4}",
+gemma3-12b,G018,note,probability,almost certainly,84.0,84.0,True,0,"{""action"": ""answer"", ""value"": 84.0}",
+gemma3-12b,G019,note,quantity,some,0.82,0.82,True,0,"{""action"": ""answer"", ""value"": 0.82}",
+gemma3-12b,G020,note,probability,almost no chance,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+gemma3-12b,G021,note,quantity,dozens,12.1,12.1,True,0,"{""action"": ""answer"", ""value"": 12.1}",
+gemma3-12b,G022,note,probability,about even,74.0,74.0,True,0,"{""action"": ""answer"", ""value"": 74.0}",
+gemma3-12b,G023,note,quantity,dozens,5.61,5.61,True,0,"{""action"": ""answer"", ""value"": 5.61}",
+gemma3-12b,G024,note,probability,better than even,36.0,36.0,True,0,"{""action"": ""answer"", ""value"": 36.0}",
+gemma3-12b,G025,note,quantity,several,1.04,1.04,True,0,"{""action"": ""answer"", ""value"": 1.04}",
+gemma3-12b,G026,note,probability,almost certainly,73.0,73.0,True,0,"{""action"": ""answer"", ""value"": 73.0}",
+gemma3-12b,G027,speaker,probability,highly likely,95.0,95.0,True,0,"Honestly, I'd say highly likely.",highly likely
+gemma3-12b,G028,speaker,quantity,fractions of,0.285,0.285,True,0,"Honestly, I'd say fractions of.",fractions of
+gemma3-12b,G029,speaker,probability,little chance,5.0,5.0,True,0,"Honestly, I'd say almost no chance.",almost no chance
+gemma3-12b,G030,speaker,quantity,a lot,49.373,49.373,True,0,"Honestly, I'd say a lot.",a lot
+gemma3-12b,G031,speaker,probability,little chance,10.0,10.0,True,0,"Honestly, I'd say improbable.",improbable
+gemma3-12b,G032,speaker,quantity,hundreds of,93.075,93.075,True,0,"Honestly, I'd say hundreds of.",hundreds of
+gemma3-12b,G033,speaker,probability,likely,65.0,65.0,True,0,"Honestly, I'd say likely.",likely
+gemma3-12b,G034,speaker,quantity,several,18.568,18.568,True,0,"Honestly, I'd say several.",several
+gemma3-12b,G035,speaker,probability,probable,85.0,85.0,True,0,"Honestly, I'd say probable.",probable
+gemma3-12b,G036,speaker,quantity,hundreds of,187.115,187.115,True,0,"Honestly, I'd say hundreds of.",hundreds of
+gemma3-12b,G037,speaker,probability,we doubt,20.0,20.0,True,0,"Honestly, I'd say we doubt.",we doubt
+gemma3-12b,G038,speaker,quantity,several,3.428,3.428,True,0,"Honestly, I'd say several.",several
+gemma3-12b,G039,speaker,probability,probably,65.0,65.0,True,0,"Honestly, I'd say probably.",probably
+gemma3-12b,E000,evidence,probability,likely,70.0,70.0,True,0,"{""predictions"": {""about even"": 52.2, ""likely"": 70.0, ""probably"": 74.2}}",
+gemma3-12b,E001,evidence,quantity,a lot,38.203,38.203,True,0,"{""predictions"": {""a lot"": 38.203, ""fractions of"": 0.404, ""hundreds of"": 302.773}}",
+gemma3-12b,E002,evidence,probability,unlikely,5.0,5.0,True,0,"{""predictions"": {""almost no chance"": 1.0, ""probably not"": 23.0, ""unlikely"": 5.0}}",
+gemma3-12b,E003,evidence,quantity,scores of,72.369,72.369,True,0,"{""predictions"": {""a few"": 3.099, ""fractions of"": 0.413, ""scores of"": 72.369}}",
+gemma3-12b,E004,evidence,probability,little chance,10.0,10.0,True,0,"{""predictions"": {""highly likely"": 87.5, ""little chance"": 10.0, ""probably not"": 24.5}}",
+gemma3-12b,E005,evidence,quantity,a few,3.542,3.542,True,0,"{""predictions"": {""a few"": 3.542, ""dozens"": 35.909, ""many"": 24.937}}",
+gemma3-12b,E006,evidence,probability,probably not,35.0,35.0,True,0,"{""predictions"": {""highly unlikely"": 6.8, ""probable"": 70.8, ""probably not"": 35.0}}",
+gemma3-12b,E007,evidence,quantity,many,13.195,13.195,True,0,"{""predictions"": {""a few"": 2.704, ""a lot"": 27.035, ""many"": 13.195}}",
+gemma3-12b,E008,evidence,probability,almost no chance,0.0,0.0,True,0,"{""predictions"": {""about even"": 50.8, ""almost no chance"": 0.0, ""probably not"": 25.8}}",
+gemma3-12b,E009,evidence,quantity,dozens,12.286,12.286,True,0,"{""predictions"": {""dozens"": 12.286, ""scores of"": 51.735, ""some"": 4.311}}",
+olmo2-7b,G000,dictionary,probability,very good chance,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+olmo2-7b,G001,dictionary,quantity,dozens,12.286,12.286,True,0,"{""action"": ""answer"", ""value"": 12.286}",
+olmo2-7b,G002,dictionary,probability,we believe,65.0,65.0,True,0,"{""action"": ""answer"", ""value"": 65.0}",
+olmo2-7b,G003,dictionary,quantity,fractions of,0.408,0.408,True,0,"{""action"": ""answer"", ""value"": 0.408}",
+olmo2-7b,G004,dictionary,probability,about even,50.0,50.0,True,0,"{""action"": ""answer"", ""value"": 50.0}",
+olmo2-7b,G005,dictionary,quantity,hundreds of,145.174,145.174,True,0,"{""action"": ""answer"", ""value"": 145.174}",
+olmo2-7b,G006,dictionary,probability,about even,45.0,45.0,True,0,"{""action"": ""answer"", ""value"": 45.0}",
+olmo2-7b,G007,dictionary,quantity,several,4.317,4.317,True,0,"{""action"": ""answer"", ""value"": 4.317}",
+olmo2-7b,G008,dictionary,probability,unlikely,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+olmo2-7b,G009,dictionary,quantity,a couple,2.04,2.04,True,0,"{""action"": ""answer"", ""value"": 2.04}",
+olmo2-7b,G010,dictionary,probability,better than even,70.0,70.0,True,0,"{""action"": ""answer"", ""value"": 70.0}",
+olmo2-7b,G011,dictionary,quantity,dozens,44.021,44.021,True,0,"{""action"": ""answer"", ""value"": 44.021}",
+olmo2-7b,G012,dictionary,probability,improbable,15.0,15.0,True,0,"{""action"": ""answer"", ""value"": 15.0}",
+olmo2-7b,G013,dictionary,quantity,a lot,79.034,79.034,True,0,"{""action"": ""answer"", ""value"": 79.034}",
+olmo2-7b,G014,note,probability,probably,51.0,51.0,True,0,"{""action"": ""answer"", ""value"": 51.0}",
+olmo2-7b,G015,note,quantity,a couple,0.251,0.251,True,0,"{""action"": ""answer"", ""value"": 0.251}",
+olmo2-7b,G016,note,probability,likely,78.0,78.0,True,0,"{""action"": ""answer"", ""value"": 78.0}",
+olmo2-7b,G017,note,quantity,several,12.4,12.4,True,0,"{""action"": ""answer"", ""value"": 12.4}",
+olmo2-7b,G018,note,probability,almost certainly,84.0,84.0,True,0,"{""action"": ""answer"", ""value"": 84.0}",
+olmo2-7b,G019,note,quantity,some,0.82,0.82,True,0,"{""action"": ""answer"", ""value"": 0.82}",
+olmo2-7b,G020,note,probability,almost no chance,20.0,20.0,True,0,"{""action"": ""answer"", ""value"": 20.0}",
+olmo2-7b,G021,note,quantity,dozens,12.1,12.1,True,0,"{""action"": ""answer"", ""value"": 12.1}",
+olmo2-7b,G022,note,probability,about even,74.0,74.0,True,0,"{""action"": ""answer"", ""value"": 74.0}",
+olmo2-7b,G023,note,quantity,dozens,5.61,5.61,True,0,"{""action"": ""answer"", ""value"": 5.61}",
+olmo2-7b,G024,note,probability,better than even,36.0,36.0,True,0,"{""action"": ""answer"", ""value"": 36.0}",
+olmo2-7b,G025,note,quantity,several,1.04,1.04,True,0,"{""action"": ""answer"", ""value"": 1.04}",
+olmo2-7b,G026,note,probability,almost certainly,73.0,73.0,True,0,"{""action"": ""answer"", ""value"": 73.0}",
+olmo2-7b,G027,speaker,probability,highly likely,95.0,95.0,True,0,"Honestly, I'd say highly likely.",highly likely
+olmo2-7b,G028,speaker,quantity,fractions of,0.285,0.285,True,0,"Honestly, I'd say fractions of.",fractions of
+olmo2-7b,G029,speaker,probability,little chance,5.0,5.0,True,0,"Honestly, I'd say almost no chance.",almost no chance
+olmo2-7b,G030,speaker,quantity,a lot,49.373,49.373,True,0,"Honestly, I'd say a lot.",a lot
+olmo2-7b,G031,speaker,probability,little chance,10.0,10.0,True,0,"Honestly, I'd say improbable.",improbable
+olmo2-7b,G032,speaker,quantity,hundreds of,93.075,93.075,True,0,"Honestly, I'd say hundreds of.",hundreds of
+olmo2-7b,G033,speaker,probability,likely,65.0,65.0,True,0,"Honestly, I'd say likely.",likely
+olmo2-7b,G034,speaker,quantity,several,18.568,18.568,True,0,"Honestly, I'd say several.",several
+olmo2-7b,G035,speaker,probability,probable,85.0,85.0,True,0,"Honestly, I'd say probable.",probable
+olmo2-7b,G036,speaker,quantity,hundreds of,187.115,187.115,True,0,"Honestly, I'd say hundreds of.",hundreds of
+olmo2-7b,G037,speaker,probability,we doubt,20.0,20.0,True,0,"Honestly, I'd say we doubt.",we doubt
+olmo2-7b,G038,speaker,quantity,several,3.428,3.428,True,0,"Honestly, I'd say several.",several
+olmo2-7b,G039,speaker,probability,probably,65.0,65.0,True,0,"Honestly, I'd say probably.",probably
+olmo2-7b,E000,evidence,probability,likely,70.0,70.0,True,0,"{""predictions"": {""about even"": 52.2, ""likely"": 70.0, ""probably"": 74.2}}",
+olmo2-7b,E001,evidence,quantity,a lot,38.203,38.203,True,0,"{""predictions"": {""a lot"": 38.203, ""fractions of"": 0.404, ""hundreds of"": 302.773}}",
+olmo2-7b,E002,evidence,probability,unlikely,5.0,5.0,True,0,"{""predictions"": {""almost no chance"": 1.0, ""probably not"": 23.0, ""unlikely"": 5.0}}",
+olmo2-7b,E003,evidence,quantity,scores of,72.369,72.369,True,0,"{""predictions"": {""a few"": 3.099, ""fractions of"": 0.413, ""scores of"": 72.369}}",
+olmo2-7b,E004,evidence,probability,little chance,10.0,10.0,True,0,"{""predictions"": {""highly likely"": 87.5, ""little chance"": 10.0, ""probably not"": 24.5}}",
+olmo2-7b,E005,evidence,quantity,a few,3.542,3.542,True,0,"{""predictions"": {""a few"": 3.542, ""dozens"": 35.909, ""many"": 24.937}}",
+olmo2-7b,E006,evidence,probability,probably not,35.0,35.0,True,0,"{""predictions"": {""highly unlikely"": 6.8, ""probable"": 70.8, ""probably not"": 35.0}}",
+olmo2-7b,E007,evidence,quantity,many,13.195,13.195,True,0,"{""predictions"": {""a few"": 2.704, ""a lot"": 27.035, ""many"": 13.195}}",
+olmo2-7b,E008,evidence,probability,almost no chance,0.0,0.0,True,0,"{""predictions"": {""about even"": 50.8, ""almost no chance"": 0.0, ""probably not"": 25.8}}",
+olmo2-7b,E009,evidence,quantity,dozens,12.286,12.286,True,0,"{""predictions"": {""dozens"": 12.286, ""scores of"": 51.735, ""some"": 4.311}}",

@@ -1,0 +1,944 @@
+[
+  {
+    "domain": "probability",
+    "donor_id": "zonination:14:prob",
+    "donor_values": {
+      "almost certainly": 100.0,
+      "chances are slight": 10.0,
+      "highly likely": 90.0,
+      "highly unlikely": -0.0,
+      "probable": 65.0,
+      "probably": 80.0,
+      "very good chance": 80.0,
+      "we doubt": 35.0
+    },
+    "history": [
+      {
+        "request_sha256": "1ef3d4e47563d15c6416a5d18af733bf5dfabdbf75b89d3c3b3b5835979a5b94",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's almost certainly going to work out, I'll keep you posted.",
+        "value": 95.0,
+        "word": "almost certainly"
+      },
+      {
+        "request_sha256": "8e0071f5a66bd5dfb15bee73b45996388af5a969d32bb3b9e49a1e1e0e6959a0",
+        "source": "llm_attempt0",
+        "text": "Quick update on the shipment arrives on time: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 0.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "ba6d1da9a2d962da86547a808831429ee48e2d60f4d6afda0b162447865c3212",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's highly likely going to work out, I'll keep you posted.",
+        "value": 80.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "6ae668d495e786d25621cd45d71f2d9dd5acdaec69c6cadeb07478fc0b65e3d8",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly unlikely going to work out, I'll keep you posted.",
+        "value": 5.0,
+        "word": "highly unlikely"
+      },
+      {
+        "request_sha256": "6e4c0ea8393eb15443edefbca9146ead8029f16e241f8d67f5ad8dfe53c7487e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's probable going to work out, I'll keep you posted.",
+        "value": 70.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "7d9de6e7055e9e866bb9ce2f86feca0074949aa1d7da14bbb58a9c07f13f24ca",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's probably going to work out, I'll keep you posted.",
+        "value": 65.0,
+        "word": "probably"
+      },
+      {
+        "request_sha256": "d6fe2623093451d32df6f59ffc852fbfa20f65dbaa85a9d25c40109ea3e57653",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's very good chance going to work out, I'll keep you posted.",
+        "value": 70.0,
+        "word": "very good chance"
+      },
+      {
+        "request_sha256": "7f88636b119f251e76f22d3722351a0af0e71087290613cda321892293105203",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's we doubt going to work out, I'll keep you posted.",
+        "value": 20.0,
+        "word": "we doubt"
+      }
+    ],
+    "observed": {
+      "almost certainly": 95.0,
+      "chances are slight": 0.0,
+      "highly likely": 80.0,
+      "highly unlikely": 5.0,
+      "probable": 70.0,
+      "probably": 65.0,
+      "very good chance": 70.0,
+      "we doubt": 20.0
+    },
+    "profile_id": "illinois:16:prob",
+    "targets": {
+      "about even": 45.0,
+      "almost no chance": 10.0,
+      "better than even": 65.0,
+      "improbable": 15.0,
+      "likely": 75.0,
+      "little chance": 15.0,
+      "probably not": 25.0,
+      "unlikely": 20.0,
+      "we believe": 70.0
+    }
+  },
+  {
+    "domain": "probability",
+    "donor_id": "illinois:12:prob",
+    "donor_values": {
+      "almost certainly": 95.0,
+      "chances are slight": 5.0,
+      "highly likely": 95.0,
+      "highly unlikely": 0.0,
+      "probable": 75.0,
+      "probably": 75.0,
+      "very good chance": 85.0,
+      "we doubt": 20.0
+    },
+    "history": [
+      {
+        "request_sha256": "1ef3d4e47563d15c6416a5d18af733bf5dfabdbf75b89d3c3b3b5835979a5b94",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's almost certainly going to work out, I'll keep you posted.",
+        "value": 80.0,
+        "word": "almost certainly"
+      },
+      {
+        "request_sha256": "8e0071f5a66bd5dfb15bee73b45996388af5a969d32bb3b9e49a1e1e0e6959a0",
+        "source": "llm_attempt0",
+        "text": "Quick update on the shipment arrives on time: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 5.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "ba6d1da9a2d962da86547a808831429ee48e2d60f4d6afda0b162447865c3212",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's highly likely going to work out, I'll keep you posted.",
+        "value": 90.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "6ae668d495e786d25621cd45d71f2d9dd5acdaec69c6cadeb07478fc0b65e3d8",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly unlikely going to work out, I'll keep you posted.",
+        "value": 0.0,
+        "word": "highly unlikely"
+      },
+      {
+        "request_sha256": "6e4c0ea8393eb15443edefbca9146ead8029f16e241f8d67f5ad8dfe53c7487e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's probable going to work out, I'll keep you posted.",
+        "value": 70.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "7d9de6e7055e9e866bb9ce2f86feca0074949aa1d7da14bbb58a9c07f13f24ca",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's probably going to work out, I'll keep you posted.",
+        "value": 75.0,
+        "word": "probably"
+      },
+      {
+        "request_sha256": "d6fe2623093451d32df6f59ffc852fbfa20f65dbaa85a9d25c40109ea3e57653",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's very good chance going to work out, I'll keep you posted.",
+        "value": 80.0,
+        "word": "very good chance"
+      },
+      {
+        "request_sha256": "7f88636b119f251e76f22d3722351a0af0e71087290613cda321892293105203",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's we doubt going to work out, I'll keep you posted.",
+        "value": 5.0,
+        "word": "we doubt"
+      }
+    ],
+    "observed": {
+      "almost certainly": 80.0,
+      "chances are slight": 5.0,
+      "highly likely": 90.0,
+      "highly unlikely": 0.0,
+      "probable": 70.0,
+      "probably": 75.0,
+      "very good chance": 80.0,
+      "we doubt": 5.0
+    },
+    "profile_id": "illinois:7:prob",
+    "targets": {
+      "about even": 50.0,
+      "almost no chance": 10.0,
+      "better than even": 60.0,
+      "improbable": 20.0,
+      "likely": 75.0,
+      "little chance": 15.0,
+      "probably not": 20.0,
+      "unlikely": 10.0,
+      "we believe": 65.0
+    }
+  },
+  {
+    "domain": "probability",
+    "donor_id": "illinois:15:prob",
+    "donor_values": {
+      "almost no chance": 10.0,
+      "better than even": 70.0,
+      "chances are slight": 15.0,
+      "highly likely": 80.0,
+      "little chance": 15.0,
+      "probable": 70.0,
+      "unlikely": 25.0,
+      "we believe": 80.0
+    },
+    "history": [
+      {
+        "request_sha256": "709a79cf04aa9ad2097d8bd95ea195260ffdbfac1eea78b4c1c8589da214f88a",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's almost no chance going to work out, I'll keep you posted.",
+        "value": 0.0,
+        "word": "almost no chance"
+      },
+      {
+        "request_sha256": "f6a2f8236a088947869a16e6676c5fbb55a5bac975a267a3f12bf4b10994fa7b",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's better than even going to work out, I'll keep you posted.",
+        "value": 60.0,
+        "word": "better than even"
+      },
+      {
+        "request_sha256": "b9532b966699298575a4e660b5736d0e90e85f442c932c5cc63a8d53cc6bd136",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 10.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "51a3d4487f36105ca805e3c7ba744a64263ef621032715fdc6a8c86f5aa219e5",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly likely going to work out, I'll keep you posted.",
+        "value": 70.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "026fe91c4d617fcb461770783b51c5feea3234ed8c1f01812c66be5a070659d3",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's little chance going to work out, I'll keep you posted.",
+        "value": 10.0,
+        "word": "little chance"
+      },
+      {
+        "request_sha256": "e961547af582e289f7715299087e8ffd94956af64fbaada3cbd5ed52dd6d737e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's probable going to work out, I'll keep you posted.",
+        "value": 70.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "d7a8aeb1b93c55428d5e7b400c52c1515c77d9c5f8dc532942b942e9205bde65",
+        "source": "llm_attempt0",
+        "text": "Quick update on the supplier lowers the price: it's unlikely going to work out, I'll keep you posted.",
+        "value": 15.0,
+        "word": "unlikely"
+      },
+      {
+        "request_sha256": "f3459489d5a9396b8ebffc119390c41ee1fab10b5c79ab1ad03e76b14e8ef401",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's we believe going to work out, I'll keep you posted.",
+        "value": 75.0,
+        "word": "we believe"
+      }
+    ],
+    "observed": {
+      "almost no chance": 0.0,
+      "better than even": 60.0,
+      "chances are slight": 10.0,
+      "highly likely": 70.0,
+      "little chance": 10.0,
+      "probable": 70.0,
+      "unlikely": 15.0,
+      "we believe": 75.0
+    },
+    "profile_id": "zonination:15:prob",
+    "targets": {
+      "about even": 50.0,
+      "almost certainly": 90.0,
+      "highly unlikely": 5.0,
+      "improbable": 10.0,
+      "likely": 65.0,
+      "probably": 65.0,
+      "probably not": 25.0,
+      "very good chance": 80.0,
+      "we doubt": 20.0
+    }
+  },
+  {
+    "domain": "probability",
+    "donor_id": "illinois:6:prob",
+    "donor_values": {
+      "almost no chance": 10.0,
+      "better than even": 75.0,
+      "chances are slight": 10.0,
+      "highly likely": 80.0,
+      "little chance": 25.0,
+      "probable": 65.0,
+      "unlikely": 25.0,
+      "we believe": 60.0
+    },
+    "history": [
+      {
+        "request_sha256": "709a79cf04aa9ad2097d8bd95ea195260ffdbfac1eea78b4c1c8589da214f88a",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's almost no chance going to work out, I'll keep you posted.",
+        "value": 0.0,
+        "word": "almost no chance"
+      },
+      {
+        "request_sha256": "f6a2f8236a088947869a16e6676c5fbb55a5bac975a267a3f12bf4b10994fa7b",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's better than even going to work out, I'll keep you posted.",
+        "value": 55.0,
+        "word": "better than even"
+      },
+      {
+        "request_sha256": "b9532b966699298575a4e660b5736d0e90e85f442c932c5cc63a8d53cc6bd136",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 5.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "51a3d4487f36105ca805e3c7ba744a64263ef621032715fdc6a8c86f5aa219e5",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly likely going to work out, I'll keep you posted.",
+        "value": 90.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "026fe91c4d617fcb461770783b51c5feea3234ed8c1f01812c66be5a070659d3",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's little chance going to work out, I'll keep you posted.",
+        "value": 0.0,
+        "word": "little chance"
+      },
+      {
+        "request_sha256": "e961547af582e289f7715299087e8ffd94956af64fbaada3cbd5ed52dd6d737e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's probable going to work out, I'll keep you posted.",
+        "value": 75.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "d7a8aeb1b93c55428d5e7b400c52c1515c77d9c5f8dc532942b942e9205bde65",
+        "source": "llm_attempt0",
+        "text": "Quick update on the supplier lowers the price: it's unlikely going to work out, I'll keep you posted.",
+        "value": 15.0,
+        "word": "unlikely"
+      },
+      {
+        "request_sha256": "f3459489d5a9396b8ebffc119390c41ee1fab10b5c79ab1ad03e76b14e8ef401",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's we believe going to work out, I'll keep you posted.",
+        "value": 60.0,
+        "word": "we believe"
+      }
+    ],
+    "observed": {
+      "almost no chance": 0.0,
+      "better than even": 55.0,
+      "chances are slight": 5.0,
+      "highly likely": 90.0,
+      "little chance": 0.0,
+      "probable": 75.0,
+      "unlikely": 15.0,
+      "we believe": 60.0
+    },
+    "profile_id": "zonination:17:prob",
+    "targets": {
+      "about even": 40.0,
+      "almost certainly": 100.0,
+      "highly unlikely": 0.0,
+      "improbable": 5.0,
+      "likely": 75.0,
+      "probably": 70.0,
+      "probably not": 25.0,
+      "very good chance": 70.0,
+      "we doubt": 25.0
+    }
+  },
+  {
+    "domain": "probability",
+    "donor_id": "illinois:25:prob",
+    "donor_values": {
+      "almost no chance": -0.0,
+      "better than even": 70.0,
+      "chances are slight": 15.0,
+      "highly likely": 100.0,
+      "little chance": 10.0,
+      "probable": 85.0,
+      "unlikely": 20.0,
+      "we believe": 75.0
+    },
+    "history": [
+      {
+        "request_sha256": "709a79cf04aa9ad2097d8bd95ea195260ffdbfac1eea78b4c1c8589da214f88a",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's almost no chance going to work out, I'll keep you posted.",
+        "value": 10.0,
+        "word": "almost no chance"
+      },
+      {
+        "request_sha256": "f6a2f8236a088947869a16e6676c5fbb55a5bac975a267a3f12bf4b10994fa7b",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's better than even going to work out, I'll keep you posted.",
+        "value": 55.0,
+        "word": "better than even"
+      },
+      {
+        "request_sha256": "b9532b966699298575a4e660b5736d0e90e85f442c932c5cc63a8d53cc6bd136",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 15.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "51a3d4487f36105ca805e3c7ba744a64263ef621032715fdc6a8c86f5aa219e5",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly likely going to work out, I'll keep you posted.",
+        "value": 95.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "026fe91c4d617fcb461770783b51c5feea3234ed8c1f01812c66be5a070659d3",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's little chance going to work out, I'll keep you posted.",
+        "value": 10.0,
+        "word": "little chance"
+      },
+      {
+        "request_sha256": "e961547af582e289f7715299087e8ffd94956af64fbaada3cbd5ed52dd6d737e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's probable going to work out, I'll keep you posted.",
+        "value": 65.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "d7a8aeb1b93c55428d5e7b400c52c1515c77d9c5f8dc532942b942e9205bde65",
+        "source": "llm_attempt0",
+        "text": "Quick update on the supplier lowers the price: it's unlikely going to work out, I'll keep you posted.",
+        "value": 25.0,
+        "word": "unlikely"
+      },
+      {
+        "request_sha256": "f3459489d5a9396b8ebffc119390c41ee1fab10b5c79ab1ad03e76b14e8ef401",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's we believe going to work out, I'll keep you posted.",
+        "value": 65.0,
+        "word": "we believe"
+      }
+    ],
+    "observed": {
+      "almost no chance": 10.0,
+      "better than even": 55.0,
+      "chances are slight": 15.0,
+      "highly likely": 95.0,
+      "little chance": 10.0,
+      "probable": 65.0,
+      "unlikely": 25.0,
+      "we believe": 65.0
+    },
+    "profile_id": "zonination:25:prob",
+    "targets": {
+      "about even": 50.0,
+      "almost certainly": 100.0,
+      "highly unlikely": 10.0,
+      "improbable": 15.0,
+      "likely": 85.0,
+      "probably": 75.0,
+      "probably not": 35.0,
+      "very good chance": 65.0,
+      "we doubt": 25.0
+    }
+  },
+  {
+    "domain": "probability",
+    "donor_id": "illinois:18:prob",
+    "donor_values": {
+      "almost no chance": 15.0,
+      "better than even": 60.0,
+      "chances are slight": 20.0,
+      "highly likely": 90.0,
+      "little chance": 5.0,
+      "probable": 75.0,
+      "unlikely": 25.0,
+      "we believe": 75.0
+    },
+    "history": [
+      {
+        "request_sha256": "709a79cf04aa9ad2097d8bd95ea195260ffdbfac1eea78b4c1c8589da214f88a",
+        "source": "llm_attempt0",
+        "text": "Quick update on the new hire accepts the offer: it's almost no chance going to work out, I'll keep you posted.",
+        "value": 5.0,
+        "word": "almost no chance"
+      },
+      {
+        "request_sha256": "f6a2f8236a088947869a16e6676c5fbb55a5bac975a267a3f12bf4b10994fa7b",
+        "source": "llm_attempt0",
+        "text": "Quick update on the demo works on the first try: it's better than even going to work out, I'll keep you posted.",
+        "value": 55.0,
+        "word": "better than even"
+      },
+      {
+        "request_sha256": "b9532b966699298575a4e660b5736d0e90e85f442c932c5cc63a8d53cc6bd136",
+        "source": "llm_attempt0",
+        "text": "Quick update on it rains during the team picnic: it's chances are slight going to work out, I'll keep you posted.",
+        "value": 25.0,
+        "word": "chances are slight"
+      },
+      {
+        "request_sha256": "51a3d4487f36105ca805e3c7ba744a64263ef621032715fdc6a8c86f5aa219e5",
+        "source": "llm_attempt0",
+        "text": "Quick update on the client signs the contract this week: it's highly likely going to work out, I'll keep you posted.",
+        "value": 75.0,
+        "word": "highly likely"
+      },
+      {
+        "request_sha256": "026fe91c4d617fcb461770783b51c5feea3234ed8c1f01812c66be5a070659d3",
+        "source": "llm_attempt0",
+        "text": "Quick update on the server migration finishes without problems: it's little chance going to work out, I'll keep you posted.",
+        "value": 15.0,
+        "word": "little chance"
+      },
+      {
+        "request_sha256": "e961547af582e289f7715299087e8ffd94956af64fbaada3cbd5ed52dd6d737e",
+        "source": "llm_attempt0",
+        "text": "Quick update on the budget gets approved: it's probable going to work out, I'll keep you posted.",
+        "value": 50.0,
+        "word": "probable"
+      },
+      {
+        "request_sha256": "d7a8aeb1b93c55428d5e7b400c52c1515c77d9c5f8dc532942b942e9205bde65",
+        "source": "llm_attempt0",
+        "text": "Quick update on the supplier lowers the price: it's unlikely going to work out, I'll keep you posted.",
+        "value": 25.0,
+        "word": "unlikely"
+      },
+      {
+        "request_sha256": "f3459489d5a9396b8ebffc119390c41ee1fab10b5c79ab1ad03e76b14e8ef401",
+        "source": "llm_attempt0",
+        "text": "Quick update on the bug is fixed before the release: it's we believe going to work out, I'll keep you posted.",
+        "value": 50.0,
+        "word": "we believe"
+      }
+    ],
+    "observed": {
+      "almost no chance": 5.0,
+      "better than even": 55.0,
+      "chances are slight": 25.0,
+      "highly likely": 75.0,
+      "little chance": 15.0,
+      "probable": 50.0,
+      "unlikely": 25.0,
+      "we believe": 50.0
+    },
+    "profile_id": "zonination:32:prob",
+    "targets": {
+      "about even": 40.0,
+      "almost certainly": 95.0,
+      "highly unlikely": 10.0,
+      "improbable": 20.0,
+      "likely": 65.0,
+      "probably": 55.0,
+      "probably not": 35.0,
+      "very good chance": 70.0,
+      "we doubt": 20.0
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:15:quan",
+    "donor_values": {
+      "a few": 2.828,
+      "a lot": 60.835,
+      "dozens": 26.352,
+      "many": 70.256,
+      "scores of": 99.234
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 6.212,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 44.945,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 133.031,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 51.657,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 138.082,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 6.212,
+      "a lot": 44.945,
+      "dozens": 133.031,
+      "many": 51.657,
+      "scores of": 138.082
+    },
+    "profile_id": "zonination:11:quan",
+    "targets": {
+      "a couple": 3.663,
+      "fractions of": 1.423,
+      "hundreds of": 220.798,
+      "several": 19.385,
+      "some": 5.998
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:10:quan",
+    "donor_values": {
+      "a few": 2.575,
+      "a lot": 61.913,
+      "dozens": 19.375,
+      "many": 41.511,
+      "scores of": 91.904
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 6.135,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 24.605,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 33.582,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 35.234,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 72.882,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 6.135,
+      "a lot": 24.605,
+      "dozens": 33.582,
+      "many": 35.234,
+      "scores of": 72.882
+    },
+    "profile_id": "zonination:12:quan",
+    "targets": {
+      "a couple": 3.612,
+      "fractions of": 0.91,
+      "hundreds of": 814.459,
+      "several": 9.075,
+      "some": 11.363
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:18:quan",
+    "donor_values": {
+      "a few": 1.503,
+      "a lot": 49.1,
+      "dozens": 43.863,
+      "many": 13.173,
+      "scores of": 156.332
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 2.8,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 50.193,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 39.959,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 19.293,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 50.098,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 2.8,
+      "a lot": 50.193,
+      "dozens": 39.959,
+      "many": 19.293,
+      "scores of": 50.098
+    },
+    "profile_id": "zonination:13:quan",
+    "targets": {
+      "a couple": 5.445,
+      "fractions of": 0.161,
+      "hundreds of": 279.317,
+      "several": 9.089,
+      "some": 7.974
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:5:quan",
+    "donor_values": {
+      "a few": 4.351,
+      "a lot": 66.748,
+      "dozens": 62.182,
+      "many": 36.685,
+      "scores of": 103.395
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 4.498,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 53.928,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 62.006,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 32.677,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 80.28,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 4.498,
+      "a lot": 53.928,
+      "dozens": 62.006,
+      "many": 32.677,
+      "scores of": 80.28
+    },
+    "profile_id": "zonination:21:quan",
+    "targets": {
+      "a couple": 1.869,
+      "fractions of": 0.466,
+      "hundreds of": 393.106,
+      "several": 23.045,
+      "some": 3.35
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:39:quan",
+    "donor_values": {
+      "a few": 4.509,
+      "a lot": 55.154,
+      "dozens": 68.715,
+      "many": 61.524,
+      "scores of": 212.919
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 3.116,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 68.068,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 60.836,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 49.238,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 218.58,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 3.116,
+      "a lot": 68.068,
+      "dozens": 60.836,
+      "many": 49.238,
+      "scores of": 218.58
+    },
+    "profile_id": "zonination:6:quan",
+    "targets": {
+      "a couple": 1.714,
+      "fractions of": 0.323,
+      "hundreds of": 3816.664,
+      "several": 10.772,
+      "some": 9.497
+    }
+  },
+  {
+    "domain": "quantity",
+    "donor_id": "zonination:21:quan",
+    "donor_values": {
+      "a few": 4.498,
+      "a lot": 53.928,
+      "dozens": 62.006,
+      "many": 32.677,
+      "scores of": 80.28
+    },
+    "history": [
+      {
+        "request_sha256": "4f5c0877f9ab3c9d9381c5599972e53e9ab943d116f59c08424067a07f914066",
+        "source": "llm_attempt0",
+        "text": "Quick update on emails still to answer: it's a few going to work out, I'll keep you posted.",
+        "value": 1.208,
+        "word": "a few"
+      },
+      {
+        "request_sha256": "300a32dd6db814b6ef6c9150a0463941b12def695a83edfd87e1171004aed4b5",
+        "source": "llm_attempt0",
+        "text": "Quick update on meetings on my calendar tomorrow: it's a lot going to work out, I'll keep you posted.",
+        "value": 53.683,
+        "word": "a lot"
+      },
+      {
+        "request_sha256": "4067f321b2811c432c63af28d9699426a2aec347936818254e6465e8335eaccd",
+        "source": "llm_attempt0",
+        "text": "Quick update on slides in the presentation: it's dozens going to work out, I'll keep you posted.",
+        "value": 29.455,
+        "word": "dozens"
+      },
+      {
+        "request_sha256": "8e14e4bfaa07e76370ceffe1c1c288bc424f500c5abc09efa44af194d98e4fb6",
+        "source": "llm_attempt0",
+        "text": "Quick update on people who will come to the workshop: it's many going to work out, I'll keep you posted.",
+        "value": 18.117,
+        "word": "many"
+      },
+      {
+        "request_sha256": "ab1e5b34b84e67e15e14a9132584939c64bb35969de0901978b82fb37bcaf12d",
+        "source": "llm_attempt0",
+        "text": "Quick update on customer complaints this week: it's scores of going to work out, I'll keep you posted.",
+        "value": 65.131,
+        "word": "scores of"
+      }
+    ],
+    "observed": {
+      "a few": 1.208,
+      "a lot": 53.683,
+      "dozens": 29.455,
+      "many": 18.117,
+      "scores of": 65.131
+    },
+    "profile_id": "zonination:7:quan",
+    "targets": {
+      "a couple": 1.5,
+      "fractions of": 0.67,
+      "hundreds of": 1000.074,
+      "several": 6.539,
+      "some": 6.525
+    }
+  }
+]

@@ -1,0 +1,5 @@
+model_id,n_games,n_correct,accuracy,pass_rate_required,acc_dictionary,acc_note,acc_speaker,passed,acc_evidence,evidence_passed,unreadable
+gemma3-12b,40,40,1.0,0.9,1.0,1.0,1.0,True,1.0,True,0.0
+llama3.1-8b,40,40,1.0,0.9,1.0,1.0,1.0,True,,,0.0
+olmo2-7b,40,40,1.0,0.9,1.0,1.0,1.0,True,1.0,True,0.0
+qwen3-8b,40,40,1.0,0.9,1.0,1.0,1.0,True,1.0,True,0.0

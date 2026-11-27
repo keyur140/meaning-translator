@@ -1,0 +1,49 @@
+{
+  "contrast": "mediator_predicted - generic_clarify",
+  "estimate": {
+    "ci_hi": -0.35769727570943605,
+    "ci_lo": -1.0855494328337725,
+    "dz": -1.0872481170325898,
+    "mde_dz_80pct_power": 0.9781560855355952,
+    "mean_diff": -0.7227499183962953,
+    "n_trials": 8,
+    "p": 0.005988023952095809,
+    "tost_p_sesoi": 0.9835515636808301
+  },
+  "hypothesis": "H3",
+  "models_included": [
+    "llama3.1-8b",
+    "qwen3-8b",
+    "gemma3-12b",
+    "olmo2-7b"
+  ],
+  "preconditions": [
+    {
+      "check": "at least one model passed the known-answer gate and did not collapse",
+      "detail": "llama3.1-8b, qwen3-8b, gemma3-12b, olmo2-7b",
+      "id": "P1",
+      "ok": true
+    },
+    {
+      "check": "manipulation check: the oracle translator lowers error vs no help (one-sided p < .05)",
+      "detail": "dz = -2.143, p = 0.0080",
+      "id": "P2",
+      "ok": true
+    },
+    {
+      "check": "prompt-leak scan: no listener prompt contained hidden information",
+      "detail": "0 leaking prompts",
+      "id": "P3",
+      "ok": true
+    }
+  ],
+  "scope": "pooled (eligible models)",
+  "task_success": {
+    "diff": 0.25,
+    "n_trials": 8,
+    "p_greater": 0.2375249500998004,
+    "success_ctrl": 0.375,
+    "success_treat": 0.625
+  },
+  "verdict": "supported but not practically meaningful: dz reaches the SESOI but task success did not improve (decision 14)"
+}

@@ -1,0 +1,47 @@
+# --------------------------------------------------------------------------
+# The Meaning Translator
+# Author: KEYUR SHAILESHKUMAR PATEL
+# ORCID: https://orcid.org/0009-0008-5261-043X
+# Affiliations: (1) MSc Artificial Intelligence student, Department of Computer
+#   Science, Brunel University London, UK; (2) Independent researcher
+# Conducted independently; not an official Brunel University London project.
+# SPDX-License-Identifier: MIT
+# --------------------------------------------------------------------------
+# Public human datasets. Each file is verified against its SHA-256 before use.
+# If expected_sha256 is null, the hash is recorded on first download and the
+# run is flagged so you can pin it here (copy the hash from the run manifest).
+# Pin hashes BEFORE the confirmatory run and before submitting the OSF
+# preregistration.
+
+zonination:
+  description: >
+    /r/samplesize poll (2015, updated 2017) by Zoni Nation: "What
+    [probability/number] would you assign to the phrase [phrase]?"
+    46 respondents, 17 probability phrases and 10 quantity phrases.
+    Inspired by Sherman Kent's CIA study.
+  source_url: "https://github.com/zonination/perceptions"
+  license: "MIT (see data/raw/ZONINATION_LICENSE.txt)"
+  bundled: true
+  files:
+    probability:
+      path: "data/raw/zonination_probly.csv"
+      url: "https://raw.githubusercontent.com/zonination/perceptions/master/probly.csv"
+      expected_sha256: "235c1b22fc8bd096f8235b93e8d4801bcaf5b6f042dd90cc81a0d3afa45e4ee9"
+    quantity:
+      path: "data/raw/zonination_numberly.csv"
+      url: "https://raw.githubusercontent.com/zonination/perceptions/master/numberly.csv"
+      expected_sha256: "92e6bfc13eed3c9019fb85dfe7303abac999e2c67ec199a2d20d44650ef7b5e6"
+
+illinois:
+  description: >
+    "Perception of Probability Words" survey by Wade Fagen-Ulmschneider,
+    University of Illinois (Data Science Discovery). 17 probability phrases
+    rated 0-100. Downloaded at run time (no license stated, so not bundled).
+  source_url: "https://discovery.cs.illinois.edu/dataset/words/"
+  license: "Not stated by the source. Cite the source; do not redistribute the raw file."
+  bundled: false
+  files:
+    probability:
+      path: "data/raw/illinois_words.csv"
+      url: "https://waf.cs.illinois.edu/discovery/words.csv"
+      expected_sha256: "61f3805174b6616dfa2d96110e01bf921a49375391d39cee4ff587b4d4859fad"   # pinned 2026-11-14 by `mtrans fetch` (not analysed)

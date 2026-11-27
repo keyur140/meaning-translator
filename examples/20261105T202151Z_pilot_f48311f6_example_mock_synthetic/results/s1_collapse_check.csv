@@ -1,0 +1,5 @@
+measure,model_id,n_items,n_items_judged,share_items_collapsed,median_identical_share,limit,collapsed,judged
+s1_persona_population,gemma3-12b,27,0,,,0.95,False,False
+s1_persona_population,llama3.1-8b,27,0,,,0.95,False,False
+s1_persona_population,olmo2-7b,27,0,,,0.95,False,False
+s1_persona_population,qwen3-8b,27,0,,,0.95,False,False

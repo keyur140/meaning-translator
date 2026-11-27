@@ -1,0 +1,30 @@
+[
+  {
+    "backend": "mock",
+    "digest": "mock-8754b77c7eee26e4",
+    "id": "llama3.1-8b",
+    "mock_behaviour": "good",
+    "name": "llama3.1:8b"
+  },
+  {
+    "backend": "mock",
+    "digest": "mock-801dcad02f38c489",
+    "id": "qwen3-8b",
+    "mock_behaviour": "good",
+    "name": "qwen3:8b"
+  },
+  {
+    "backend": "mock",
+    "digest": "mock-2e2d38fdd5101b9e",
+    "id": "gemma3-12b",
+    "mock_behaviour": "good",
+    "name": "gemma3:12b"
+  },
+  {
+    "backend": "mock",
+    "digest": "mock-28c3d9a775ae502d",
+    "id": "olmo2-7b",
+    "mock_behaviour": "good",
+    "name": "olmo2:7b"
+  }
+]

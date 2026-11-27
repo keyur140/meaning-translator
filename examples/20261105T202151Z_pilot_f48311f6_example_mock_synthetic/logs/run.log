@@ -1,0 +1,81 @@
+2026-11-05T20:21:51 INFO    Run 20261105T202151Z_pilot_f48311f6_example_mock_synthetic started (config f48311f6492e, analysis fingerprint 02cc935fbe7a)
+2026-11-05T20:21:51 WARNING Using SYNTHETIC human data (testing mode). Results are not about real people.
+2026-11-05T20:21:51 WARNING DEVIATION synthetic_data: synthetic human data used (testing mode)
+2026-11-05T20:21:51 INFO    Human data: 1980 rows (135 respondents) after exclusions; excluded 0 rows
+2026-11-05T20:21:51 INFO    Known-answer gate: 40 games per model (190 calls)
+2026-11-05T20:21:51 INFO      gate games: 19/190
+2026-11-05T20:21:52 INFO      gate games: 38/190
+2026-11-05T20:21:52 INFO      gate games: 57/190
+2026-11-05T20:21:52 INFO      gate games: 76/190
+2026-11-05T20:21:52 INFO      gate games: 95/190
+2026-11-05T20:21:52 INFO      gate games: 114/190
+2026-11-05T20:21:52 INFO      gate games: 133/190
+2026-11-05T20:21:52 INFO      gate games: 152/190
+2026-11-05T20:21:52 INFO      gate games: 171/190
+2026-11-05T20:21:52 INFO      gate games: 190/190
+2026-11-05T20:21:52 INFO    Gate PASS  gemma3-12b: 40/40 calibration games correct (100%; dictionary 100%, note 100%, speaker 100%)
+2026-11-05T20:21:52 INFO    Gate PASS  llama3.1-8b: 40/40 calibration games correct (100%; dictionary 100%, note 100%, speaker 100%)
+2026-11-05T20:21:52 INFO    Gate PASS  olmo2-7b: 40/40 calibration games correct (100%; dictionary 100%, note 100%, speaker 100%)
+2026-11-05T20:21:52 INFO    Gate PASS  qwen3-8b: 40/40 calibration games correct (100%; dictionary 100%, note 100%, speaker 100%)
+2026-11-05T20:21:52 INFO    Study 1A (primary): human pseudo-pair gaps
+2026-11-05T20:21:57 INFO    Study 1A (robustness_no_exclusions): human pseudo-pair gaps
+2026-11-05T20:22:07 INFO    Study 1B: 1372 LLM survey questions
+2026-11-05T20:22:07 INFO      S1 LLM survey: 137/1372
+2026-11-05T20:22:07 INFO      S1 LLM survey: 274/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 411/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 548/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 685/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 822/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 959/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 1096/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 1233/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 1370/1372
+2026-11-05T20:22:08 INFO      S1 LLM survey: 1372/1372
+2026-11-05T20:22:09 INFO    Study 2: 12 profiles
+2026-11-05T20:22:09 INFO      S2 histories: 7/78
+2026-11-05T20:22:09 INFO      S2 histories: 14/78
+2026-11-05T20:22:09 INFO      S2 histories: 21/78
+2026-11-05T20:22:09 INFO      S2 histories: 28/78
+2026-11-05T20:22:09 INFO      S2 histories: 35/78
+2026-11-05T20:22:09 INFO      S2 histories: 42/78
+2026-11-05T20:22:09 INFO      S2 histories: 49/78
+2026-11-05T20:22:09 INFO      S2 histories: 56/78
+2026-11-05T20:22:09 INFO      S2 histories: 63/78
+2026-11-05T20:22:09 INFO      S2 histories: 70/78
+2026-11-05T20:22:09 INFO      S2 histories: 77/78
+2026-11-05T20:22:09 INFO      S2 histories: 78/78
+2026-11-05T20:22:09 INFO      S2 predictions: 10/108
+2026-11-05T20:22:09 INFO      S2 predictions: 20/108
+2026-11-05T20:22:09 INFO      S2 predictions: 30/108
+2026-11-05T20:22:09 INFO      S2 predictions: 40/108
+2026-11-05T20:22:09 INFO      S2 predictions: 50/108
+2026-11-05T20:22:09 INFO      S2 predictions: 60/108
+2026-11-05T20:22:09 INFO      S2 predictions: 70/108
+2026-11-05T20:22:09 INFO      S2 predictions: 80/108
+2026-11-05T20:22:09 INFO      S2 predictions: 90/108
+2026-11-05T20:22:09 INFO      S2 predictions: 100/108
+2026-11-05T20:22:09 INFO      S2 predictions: 108/108
+2026-11-05T20:22:10 INFO    Study 3: 8 trials x 6 arms x 4 models
+2026-11-05T20:22:11 INFO      S3 conversations: 19/192
+2026-11-05T20:22:11 INFO      S3 conversations: 38/192
+2026-11-05T20:22:11 INFO      S3 conversations: 57/192
+2026-11-05T20:22:11 INFO      S3 conversations: 76/192
+2026-11-05T20:22:11 INFO      S3 conversations: 95/192
+2026-11-05T20:22:11 INFO      S3 conversations: 114/192
+2026-11-05T20:22:11 INFO      S3 conversations: 133/192
+2026-11-05T20:22:11 INFO      S3 conversations: 152/192
+2026-11-05T20:22:11 INFO      S3 conversations: 171/192
+2026-11-05T20:22:11 INFO      S3 conversations: 190/192
+2026-11-05T20:22:11 INFO      S3 conversations: 192/192
+2026-11-05T20:22:14 INFO    H3 verdict: supported but not practically meaningful: dz reaches the SESOI but task success did not improve (decision 14)
+2026-11-05T20:22:15 INFO      S3 planning: 4/40
+2026-11-05T20:22:15 INFO      S3 planning: 8/40
+2026-11-05T20:22:15 INFO      S3 planning: 12/40
+2026-11-05T20:22:15 INFO      S3 planning: 16/40
+2026-11-05T20:22:15 INFO      S3 planning: 20/40
+2026-11-05T20:22:15 INFO      S3 planning: 24/40
+2026-11-05T20:22:15 INFO      S3 planning: 28/40
+2026-11-05T20:22:15 INFO      S3 planning: 32/40
+2026-11-05T20:22:15 INFO      S3 planning: 36/40
+2026-11-05T20:22:15 INFO      S3 planning: 40/40
+2026-11-05T20:22:19 INFO    Finalizing run: hashing all outputs.

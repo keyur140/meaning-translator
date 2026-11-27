@@ -1,0 +1,56 @@
+{
+  "analysis_fingerprint": "02cc935fbe7a8f07d6833293e820e0031bf48a438a587fa0cfffeae1687a0e7d",
+  "author": {
+    "affiliations": [
+      "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK",
+      "Independent researcher"
+    ],
+    "name": "KEYUR SHAILESHKUMAR PATEL",
+    "note": "Conducted independently; not an official Brunel University London project.",
+    "orcid": "https://orcid.org/0009-0008-5261-043X"
+  },
+  "budget": "pilot",
+  "config_sha256": "f48311f6492e5aa53cd61a6077039b8fa12980e1b9ac5da23986ffc951b0112f",
+  "finished_utc": "2026-11-05T20:22:19Z",
+  "master_seed": 20261025,
+  "n_deviations": 1,
+  "notes": {
+    "exclusions": {},
+    "gate_evidence_failed": [],
+    "gate_passed": [
+      "gemma3-12b",
+      "llama3.1-8b",
+      "olmo2-7b",
+      "qwen3-8b"
+    ],
+    "h3_verdict": "supported but not practically meaningful: dz reaches the SESOI but task success did not improve (decision 14)",
+    "human_respondents_used": 135,
+    "human_rows_raw": 1980,
+    "human_rows_used": 1980,
+    "llm_cached": 415,
+    "llm_calls": 2404,
+    "mock_models": true,
+    "s1_parse_failure_rate": 0.0,
+    "s2_history_sources": {
+      "llm_attempt0": 78
+    },
+    "s2_llm_missing_rate": 0.0,
+    "s3_primary_models": [
+      "llama3.1-8b",
+      "qwen3-8b",
+      "gemma3-12b",
+      "olmo2-7b"
+    ],
+    "selfcheck_all_ok": true,
+    "strict_mode": false,
+    "studies": [
+      1,
+      2,
+      3
+    ],
+    "synthetic_human_data": true
+  },
+  "run_id": "20261105T202151Z_pilot_f48311f6_example_mock_synthetic",
+  "started_utc": "2026-11-05T20:21:51Z",
+  "status": "completed"
+}

@@ -1,0 +1,7 @@
+measure,model_condition,n_items,n_items_judged,share_items_collapsed,median_identical_share,limit,collapsed,judged
+s2_predictions_across_people,llm:gemma3-12b:history,19,0,,,0.95,False,False
+s2_predictions_across_people,llm:gemma3-12b:shuffled_history,19,0,,,0.95,False,False
+s2_predictions_across_people,llm:olmo2-7b:history,19,0,,,0.95,False,False
+s2_predictions_across_people,llm:olmo2-7b:shuffled_history,19,0,,,0.95,False,False
+s2_predictions_across_people,llm:qwen3-8b:history,19,0,,,0.95,False,False
+s2_predictions_across_people,llm:qwen3-8b:shuffled_history,19,0,,,0.95,False,False
