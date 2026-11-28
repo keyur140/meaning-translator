@@ -3,7 +3,9 @@
 The Meaning Translator study is preregistered on OSF.
 
 - **Registration:** https://osf.io/839bn/
-- **Submitted:** 2026-11-28 (00:30 UTC), template "OSF Preregistration", immediate release (public once OSF's approval period ends).
+- **DOI:** [10.17605/OSF.IO/839BN](https://doi.org/10.17605/OSF.IO/839BN)
+- **Status:** public (checked signed out on 2026-11-28; all 13 registered files visible with matching SHA-256)
+- **Submitted:** 2026-11-28 (00:30 UTC), template "OSF Preregistration", immediate release.
 - **Author:** KEYUR SHAILESHKUMAR PATEL, ORCID https://orcid.org/0009-0008-5261-043X. Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher. Conducted independently; not an official Brunel University London project.
 - **Licence:** CC BY 4.0
 
