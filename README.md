@@ -5,7 +5,7 @@
 ![version](https://img.shields.io/badge/version-0.3.1-0072B2)
 ![licence](https://img.shields.io/badge/licence-MIT-009E73)
 ![python](https://img.shields.io/badge/python-3.10%2B-56B4E9)
-[![preregistration](https://img.shields.io/badge/OSF_preregistration-submitted_2026--11--28-009E73)](https://osf.io/839bn/)
+[![preregistration](https://img.shields.io/badge/OSF_preregistration-10.17605%2FOSF.IO%2F839BN-009E73)](https://doi.org/10.17605/OSF.IO/839BN)
 ![models](https://img.shields.io/badge/models-6_open--weight-CC79A7)
 ![tests](https://img.shields.io/badge/offline_tests-37_passing-009E73)
 
@@ -20,7 +20,7 @@
 > participants, and every step is pre-registered and fingerprinted with SHA-256.
 
 **Status (27 Nov 2026):** software v0.3.1 is built and tested; an **exploratory** run on a fixed 20% of the real
-respondents is done; the OSF preregistration was submitted on 2026-11-28 ([osf.io/839bn](https://osf.io/839bn/); see `OSF_REGISTRATION.md`); the registered (confirmatory) run on the locked 80% comes
+respondents is done; the study was preregistered on OSF on 2026-11-28 (DOI [10.17605/OSF.IO/839BN](https://doi.org/10.17605/OSF.IO/839BN); see `OSF_REGISTRATION.md`); the registered (confirmatory) run on the locked 80% comes
 after registration. Every result below is exploratory.
 
 ## The three studies
