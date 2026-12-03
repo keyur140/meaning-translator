@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Preregistration on OSF
+    url: https://doi.org/10.17605/OSF.IO/839BN
+    about: The registered study plan, frozen hashes and package
