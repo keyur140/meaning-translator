@@ -93,10 +93,10 @@ for f in ROOT.rglob("*"):
         except Exception:
             continue
         for m in email.findall(t):
-            if not m.endswith(("noreply@anthropic.com", "users.noreply.github.com")) and "example" not in m:
+            if not m.endswith(("noreply@anthropic.com", "users.noreply.github.com")) and m != "kp26.research.lab@gmail.com" and "example" not in m:
                 bad.append(f"{f.relative_to(ROOT)}: {m}")
-check("No email address in any project text file", not bad, "; ".join(bad[:5]))
-for f in ["README.md", "CITATION.cff", "LICENSE", "osf/preregistration.md"]:
+check("No email address in any project text file (except the lab contact)", not bad, "; ".join(bad[:5]))
+for f in ["README.md", "CITATION.cff", "NOTICE.md", "osf/preregistration.md"]:
     t = (ROOT / f).read_text() if (ROOT / f).exists() else ""
     check("Author name + ORCID in %s" % f, "PATEL" in t and "0009-0008-5261-043X" in t)
 

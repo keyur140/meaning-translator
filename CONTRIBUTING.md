@@ -14,3 +14,6 @@ This repository holds a **preregistered study** (OSF, DOI [10.17605/OSF.IO/839BN
 - Run `python -m pytest -q` before opening a pull request.
 
 Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Licence of contributions
+Versions after 0.3.1 are dual-licensed (AGPL-3.0-only or a commercial licence; see `NOTICE.md` and `COMMERCIAL.md`). A code contribution can be merged only if you agree in writing that the author may release it under both licences.

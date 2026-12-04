@@ -3,15 +3,19 @@
 **Measuring, predicting and fixing the private meanings of vague words.**
 
 ![version](https://img.shields.io/badge/version-0.3.1-0072B2)
-![licence](https://img.shields.io/badge/licence-MIT-009E73)
+[![licence](https://img.shields.io/badge/licence-AGPL--3.0_%2B_commercial_(v0.3.1%3A_MIT)-009E73)](NOTICE.md)
 ![python](https://img.shields.io/badge/python-3.10%2B-56B4E9)
 [![preregistration](https://img.shields.io/badge/OSF_preregistration-10.17605%2FOSF.IO%2F839BN-009E73)](https://doi.org/10.17605/OSF.IO/839BN)
 ![models](https://img.shields.io/badge/models-6_open--weight-CC79A7)
 ![tests](https://img.shields.io/badge/offline_tests-37_passing-009E73)
 
-**Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
+**A KP26 Research Lab project**
+
+**Author:** KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent) · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 **Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher
 *Conducted independently; not an official Brunel University London project.*
+*KP26 Research Lab is the author's personal research name. It is not a registered company.*
+**Lab contact:** kp26.research.lab@gmail.com
 
 > **In plain words.** When you say "probably not", how likely do you mean? People answer about 20%. Four small open AI
 > models answered 60–75%. Everyday words like "probably", "a few" or "unlikely" carry a different number in each of our
@@ -19,7 +23,7 @@
 > an AI "translator" can stop the misunderstandings. It uses public survey data and open models, needs no new
 > participants, and every step is pre-registered and fingerprinted with SHA-256.
 
-**Status (27 Nov 2026):** software v0.3.1 is built and tested; an **exploratory** run on a fixed 20% of the real
+**Status (4 Dec 2026):** software v0.3.1 is built, tested and registered; an **exploratory** run on a fixed 20% of the real
 respondents is done; the study was preregistered on OSF on 2026-11-28 (DOI [10.17605/OSF.IO/839BN](https://doi.org/10.17605/OSF.IO/839BN); see `OSF_REGISTRATION.md`); the registered (confirmatory) run on the locked 80% comes
 after registration. Every result below is exploratory.
 
@@ -111,7 +115,7 @@ flowchart TB
 ```
 
 Every scientific choice is in `config/study.yaml` and was made by the researcher (28 decisions, `docs/DESIGN_DECISIONS.md`).
-The OSF preregistration draft is `osf/preregistration.md`; `scripts/audit_prereg.py` checks it against the config.
+The registered plan is `osf/preregistration.md`; `scripts/audit_prereg.py` checks it against the config.
 
 ### Safeguards
 
@@ -289,7 +293,12 @@ On macOS/Linux use `./run.sh <command>`; on Windows use `run.bat <command>`. Or,
 - W. Fagen-Ulmschneider, *Perception of Probability Words*, University of Illinois: https://discovery.cs.illinois.edu/dataset/words/ (downloaded at run time; not redistributed)
 - Inspired by Sherman Kent's "Words of Estimative Probability" (CIA, 1964).
 
-Code: MIT licence.
+## Licence
+
+- **Versions after 0.3.1:** GNU AGPL-3.0-only ([`LICENSE`](LICENSE)). Free for research, teaching and open-source use. If you run a changed version as an online service, you must share your changed source code with its users.
+- **Paid option:** a commercial licence for closed products or paid services, from the author. See [`COMMERCIAL.md`](COMMERCIAL.md).
+- **Version 0.3.1 and earlier stay MIT forever** ([`LICENSE-MIT-v0.3.1.txt`](LICENSE-MIT-v0.3.1.txt)), including the registered package (SHA-256 `d12d07f381a743a469818b4e0c1621ecad37ceb948ba6d1a4da69fb209b8d1f9`) and every file here that is identical to it. The code, prompt and configuration files keep their MIT headers unchanged because the preregistered run checks their SHA-256.
+- **Documents, figures and derived results:** CC BY 4.0. Third-party data keep their own terms. Details: [`NOTICE.md`](NOTICE.md).
 
 ## How to cite
 
@@ -307,7 +316,9 @@ If you use this software, its data or its results, please cite:
 }
 ```
 
-Machine-readable metadata is in `CITATION.cff` (GitHub, Zenodo and Zotero read it automatically). When the OSF registration and DOI exist, add them here and in `CITATION.cff`.
+Please also cite the preregistration: PATEL, KEYUR SHAILESHKUMAR (2026). *The Meaning Translator* [Preregistration]. OSF. https://doi.org/10.17605/OSF.IO/839BN
+
+Machine-readable metadata is in `CITATION.cff` (GitHub, Zenodo and Zotero read it automatically).
 
 ## Author
 
