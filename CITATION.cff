@@ -6,16 +6,26 @@ authors:
     given-names: "KEYUR SHAILESHKUMAR"
     orcid: "https://orcid.org/0009-0008-5261-043X"
     affiliation: "MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; Independent researcher"
+contact:
+  - name: "KP26 Research Lab"
+    email: "kp26.research.lab@gmail.com"
 abstract: >-
   A fully computational, pre-registered study of private meanings of vague words
   ("probably", "a few", "soon"): measuring the gap between people with public
   human data, predicting it with open language models, and testing whether an
   AI translator reduces miscommunication. Conducted independently; not an
-  official Brunel University London project.
+  official Brunel University London project. A KP26 Research Lab project;
+  KP26 Research Lab is the author's personal research name (independent; not
+  a registered company).
 version: 0.3.1
 date-released: 2026-11-27
-license: MIT
+license: AGPL-3.0-only
 type: software
+identifiers:
+  - type: doi
+    value: 10.17605/OSF.IO/839BN
+    description: "OSF preregistration"
+repository-code: "https://github.com/keyur140/meaning-translator"
 keywords: [vague language, verbal probability, vague quantifiers, miscommunication, LLM, mediation, preregistration, open science]
 references:
   - type: data
