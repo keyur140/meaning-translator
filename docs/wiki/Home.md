@@ -2,9 +2,13 @@
 
 **Measuring, predicting and fixing the private meanings of vague words.** A preregistered computational study.
 
-**Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
+**A KP26 Research Lab project**
+
+**Author:** KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent) · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 **Affiliations:** (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher
 *Conducted independently; not an official Brunel University London project.*
+*KP26 Research Lab is the author's personal research name. It is not a registered company.*
+**Lab contact:** kp26.research.lab@gmail.com
 
 > **In plain words.** When you say "probably not", how likely do you mean? People answer about 20%. Four small open AI
 > models answered 60–75%. Everyday words like "probably", "a few" or "unlikely" carry a different number in each of our
