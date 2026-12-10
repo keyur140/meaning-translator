@@ -59,7 +59,7 @@ Respondent split: `sha256("meaning-translator-split-2026-11-20" | respondent_id)
 ## 5. Environment used for the freeze
 
 Python 3.13.18 on Linux x86-64; PyYAML 6.0.3, matplotlib 3.11.2, numpy 2.5.4, pandas 3.1.1, requests 2.34.2, scipy 1.18.1
-(exact pins in `requirements-lock.txt`). Ollama 0.40.15. `Dockerfile` gives a locked environment. Other versions usually work; `drift` lists any differences.
+(exact pins in `requirements-lock.txt`). `Dockerfile` gives a locked environment. Other versions usually work; `drift` lists any differences.
 
 ## 6. Commands
 
