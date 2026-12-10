@@ -137,6 +137,8 @@ The registered plan is `osf/preregistration.md`; `scripts/audit_prereg.py` check
 
 ---
 
+**Reproduce or verify:** see [`REPRODUCE.md`](REPRODUCE.md) (exact commands, model weight hashes, seeds) and run `sha256sum -c SHA256SUMS`.
+
 ## Quick start
 
 ### 0. What you need
