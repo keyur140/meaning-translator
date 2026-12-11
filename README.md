@@ -14,6 +14,7 @@
 ![tests](https://img.shields.io/badge/offline_tests-37_passing-009E73)
 [![Zenodo DOI](https://zenodo.org/badge/1474808584.svg)](https://zenodo.org/badge/latestdoi/1474808584)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/keyur140/meaning-translator/badge)](https://scorecard.dev/viewer/?uri=github.com/keyur140/meaning-translator)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18007/badge)](https://www.bestpractices.dev/projects/18007)
 [![tests](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml/badge.svg)](https://github.com/keyur140/meaning-translator/actions/workflows/tests.yml)
 
 **A KP26 Research Lab project**
