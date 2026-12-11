@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:009E73,50:0072B2,100:6C5CE7&height=150&section=header&text=The%20Meaning%20Translator&fontColor=ffffff&fontSize=44&desc=Measuring%2C%20predicting%20and%20fixing%20the%20private%20meanings%20of%20vague%20words&descSize=15&descAlignY=72" alt="The Meaning Translator" width="100%"/>
+</p>
+
 # The Meaning Translator
 
 **Measuring, predicting and fixing the private meanings of vague words.**
