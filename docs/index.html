@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Meaning Translator · live ledger</title>
+<meta name="description" content="Preregistered study of the private meanings of vague words. Live ledger of hypotheses, exploratory results and lock fingerprints.">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--ink:#1b2330;--muted:#5a6475;--line:#e3e7ee;--blue:#0072B2;--sky:#56B4E9;--orange:#E69F00;--green:#009E73;--pink:#CC79A7;--yellow:#F0E442;--red:#D55E00}
+@media (prefers-color-scheme:dark){:root{--bg:#10141b;--card:#18202b;--ink:#e8edf4;--muted:#a3adbd;--line:#2a3442}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue)}@media (prefers-color-scheme:dark){a{color:var(--sky)}}
+header{background:linear-gradient(120deg,var(--blue),var(--pink));color:#fff;padding:32px 16px 28px}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header h1{margin:0 0 6px;font-size:clamp(26px,6vw,40px)}header p{margin:4px 0;opacity:.95}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pill{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:4px 12px;font-size:14px;color:#fff;text-decoration:none}
+nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:5}nav .wrap{display:flex;gap:16px;overflow-x:auto;padding:10px 16px;white-space:nowrap}nav a{text-decoration:none;font-weight:600;font-size:15px}
+section{margin:28px auto}h2{font-size:24px;margin:0 0 12px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:12px 0}
+.plain{border-left:6px solid var(--orange)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.study{border-top:6px solid var(--sky)}.study.s2{border-top-color:var(--orange)}.study.s3{border-top-color:var(--pink)}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
+.tbl{overflow-x:auto}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
+.sealed{background:#e8eef7;color:#24405f}.sup{background:#d7f1e8;color:#00573f}.nsup{background:#fbe3d6;color:#7a2f00}.unin{background:#f3eecd;color:#5d5300}
+@media (prefers-color-scheme:dark){.sealed{background:#24364d;color:#cfe0f5}}
+.fig img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}.fig figcaption{color:var(--muted);font-size:14px;margin-top:6px}
+.warn{background:#fff6dc;border:1px solid #f0d58a;color:#5d4600;border-radius:12px;padding:10px 14px;font-size:15px}
+@media (prefers-color-scheme:dark){.warn{background:#3a3115;border-color:#6b5a20;color:#f4e3a6}}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+.hash td:last-child{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all}
+footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px solid var(--line);margin-top:36px}
+.step{display:flex;gap:12px;align-items:flex-start;margin:10px 0}.dot{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p style="font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:13px">A KP26 Research Lab project · Preregistered study</p>
+<h1>The Meaning Translator</h1>
+<p>Measuring, predicting and fixing the private meanings of vague words like “probably”, “a few” and “unlikely”.</p>
+<div class="pills">
+<a class="pill" href="https://doi.org/10.17605/OSF.IO/839BN">OSF preregistration · 10.17605/OSF.IO/839BN</a>
+<a class="pill" href="https://github.com/keyur140/meaning-translator">Code on GitHub</a>
+<a class="pill" href="https://github.com/keyur140/meaning-translator/blob/main/REPRODUCE.md">Reproduce it</a>
+</div>
+</div></header>
+<nav><div class="wrap"><a href="#plain">In plain words</a><a href="#ledger">Ledger</a><a href="#studies">Studies</a><a href="#explore">Exploratory results</a><a href="#gate">Benchmark</a><a href="#locks">Lock fingerprints</a><a href="#timeline">Timeline</a></div></nav>
+<main class="wrap">
+
+<section id="plain"><h2>In plain words</h2>
+<div class="card plain">
+<p>When you say <b>“probably not”</b>, how likely do you mean? In our first look at real survey answers, people said about <b>20%</b>. Four small open AI models said <b>60–75%</b>.</p>
+<p>Everyday words carry a different number in each of our heads. This project measures how big that gap is, tests whether AI can guess one person’s meaning, and tests whether an AI “translator” note can stop the misunderstandings.</p>
+<p>The plan was written and locked <b>before</b> the main data were analysed, and registered publicly on OSF. Only 20% of the people were looked at beforehand; the other 80% stay sealed until the registered run. This page is the public ledger: each hypothesis gets its result here, whatever it turns out to be.</p>
+</div></section>
+
+<section id="ledger"><h2>Hypothesis ledger</h2>
+<p class="warn">Status today: <b>registered, confirmatory run not yet started.</b> The 80% confirmatory sample is still sealed. Every result column below fills in after the registered run, including null and negative results.</p>
+<div class="card tbl"><table>
+<thead><tr><th>Hypothesis</th><th>What it tests</th><th>Exploratory hint (20%)</th><th>Registered result (80%)</th></tr></thead>
+<tbody>
+<tr><td><b>H1</b></td><td>Two people usually mean measurably different numbers by the same vague word (median pair-mismatch rate above 0.5; 3 tests, Holm).</td><td>Probability words: 0.80 (Illinois), 0.76 (Zonination). Quantity: 0.47 with only 6 people.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H2a–d</b></td><td>An open model, given a person’s message history, predicts that person’s meanings better than the group average and uses person-specific evidence.</td><td>No model beat the group average (8.8 vs 9.3 points for the best model); 6 people per domain.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H3</b> (primary)</td><td>A model-predicted translator note lowers the listener’s error more than a plain “please clarify” reminder (pooled over gate-passing models).</td><td>Right direction but tiny (dz = −0.09, p = .28); formally uninformative because no local model passed the gate.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H4</b></td><td>Open models read <i>negative</i> probability words higher than people do (only unseen model answers count).</td><td>Negative words 24–39 points higher than people; positive words within about 6 points.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
+</tbody></table></div>
+<p style="color:var(--muted);font-size:14px">Exploratory hints come from run <code>20261120T155336Z_pilot_9c4ca5ed_explore20_real</code> (run hash <code>6c26442a…</code>, 33 respondents). They are excluded from every confirmatory test. Exact wording of each hypothesis: <a href="https://github.com/keyur140/meaning-translator/blob/main/osf/preregistration.md">registered plan</a>.</p>
+</section>
+
+<section id="studies"><h2>The three studies</h2>
+<div class="grid">
+<div class="card study"><h3>1 · Measure</h3><p>How often do two real people mean different numbers by “probably” or “a few”? How do AI models read the same words?</p><p style="color:var(--muted);font-size:14px">Public surveys (Zonination, Illinois), 167 respondents.</p></div>
+<div class="card study s2"><h3>2 · Predict</h3><p>Can an AI guess one person’s private meaning from how they used words before?</p><p style="color:var(--muted);font-size:14px">Real people’s ratings plus model-written message histories.</p></div>
+<div class="card study s3"><h3>3 · Fix</h3><p>Does a translator note (“for this speaker, ‘probably’ is about 80%”) reduce misunderstandings?</p><p style="color:var(--muted);font-size:14px">Six-arm simulated experiment; AI agents carry real people’s dictionaries.</p></div>
+</div></section>
+
+<section id="explore"><h2>Exploratory results (20% of respondents)</h2>
+<p class="warn">Exploratory only: 33 people, read before registration. First signs, not findings.</p>
+<div class="grid">
+<figure class="card fig"><img src="figures/negative_words_gap.png" alt="Gap between model and human readings for negative and positive probability words" loading="lazy"><figcaption>Negative words: models read them 24–39 points higher than people.</figcaption></figure>
+<figure class="card fig"><img src="figures/h1_disagreement.png" alt="Share of respondent pairs who disagree on each word" loading="lazy"><figcaption>Pairs of people disagree on most probability words (H1 hint).</figcaption></figure>
+<figure class="card fig"><img src="figures/study3_arms.png" alt="Listener error by translator arm in Study 3" loading="lazy"><figcaption>Any help lowered listener error (no help 1.35 → 0.93–1.08).</figcaption></figure>
+<figure class="card fig"><img src="figures/gate_leaderboard.png" alt="Known-answer gate scores by model" loading="lazy"><figcaption>Known-answer gate: only the two larger models pass the 90% line.</figcaption></figure>
+</div></section>
+
+<section id="gate"><h2>Benchmark: Meaning Gate</h2>
+<div class="card tbl"><table>
+<thead><tr><th>Model</th><th>Access</th><th>Correct of 40</th><th>Pass (90%)</th></tr></thead>
+<tbody>
+<tr><td>gpt-oss-120b</td><td>Groq API</td><td>40</td><td><span class="badge sup">yes</span></td></tr>
+<tr><td>Qwen 3.8 27B</td><td>Groq API</td><td>40</td><td><span class="badge sup">yes</span></td></tr>
+<tr><td>Llama 3.1 8B</td><td>local</td><td>35</td><td><span class="badge nsup">no</span></td></tr>
+<tr><td>Qwen3 8B</td><td>local</td><td>32</td><td><span class="badge nsup">no</span></td></tr>
+<tr><td>OLMo 2 7B</td><td>local</td><td>29</td><td><span class="badge nsup">no</span></td></tr>
+<tr><td>Gemma 3 12B</td><td>local</td><td>25</td><td><span class="badge nsup">no</span></td></tr>
+</tbody></table>
+<p style="color:var(--muted);font-size:14px">40 known-answer games, no human data. Run it on any model: <a href="https://github.com/keyur140/meaning-translator/tree/main/benchmark">benchmark/</a>.</p></div></section>
+
+<section id="locks"><h2>Lock fingerprints</h2>
+<p>Anyone can check that the study was not changed after registration. Download the repository and run <code>sha256sum -c SHA256SUMS</code>, or compare these SHA-256 values with the <a href="https://osf.io/839bn/">OSF registration</a>.</p>
+<div class="card tbl"><table class="hash">
+<tbody>
+<tr><td>Registered package (v0.3.1 zip)</td><td>d12d07f381a743a469818b4e0c1621ecad37ceb948ba6d1a4da69fb209b8d1f9</td></tr>
+<tr><td>Analysis fingerprint (code, prompts, config, data registry)</td><td>1235c01dd565955a351ff981fdf88657fc25f30becc3edec9d4442299ce3cf87</td></tr>
+<tr><td>osf/FREEZE.json</td><td>29cd74d7ef7e70e30104e19110d5a63005b7ee18a80b0867abd901883c9afcb8</td></tr>
+<tr><td>Registered plan (preregistration.md)</td><td>68cdae723c7469ec6311848a087c0e001340551cff825fabe9fc1f423b11560d</td></tr>
+<tr><td>20/80 split (HUMAN_SPLIT.csv)</td><td>de18db733c6a923c849b24699e13e392654e439ec152fdd81d48d4133becdb84</td></tr>
+<tr><td>Seen ledger (5,592 earlier requests)</td><td>f1b656dbf652105cd5623959576aa5f5fa556da6e10d59109d3e503d142ddb1e</td></tr>
+<tr><td>Master seed</td><td>20261025</td></tr>
+</tbody></table></div></section>
+
+<section id="timeline"><h2>Timeline</h2>
+<div class="card">
+<div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>Oct–Nov 2026</b> · software built and tested on synthetic data; real-model pilot on synthetic people (disclosed).</div></div>
+<div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>20 Nov 2026</b> · fixed 20% of respondents explored; 80% sealed.</div></div>
+<div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>28 Nov 2026</b> · preregistered on OSF (DOI 10.17605/OSF.IO/839BN); code and package public.</div></div>
+<div class="step"><div class="dot" style="background:var(--orange)">…</div><div><b>Next</b> · registered confirmatory run on the sealed 80%; this ledger fills in, whatever the results.</div></div>
+<div class="step"><div class="dot" style="background:var(--line);color:var(--muted)">○</div><div><b>After</b> · results report and paper.</div></div>
+</div></section>
+
+<footer>
+<p><b>Author:</b> KEYUR SHAILESHKUMAR PATEL, KP26 Research Lab (independent) · ORCID <a href="https://orcid.org/0009-0008-5261-043X">0009-0008-5261-043X</a><br>
+Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Science, Brunel University London, UK; (2) Independent researcher.<br>
+<i>Conducted independently; not an official Brunel University London project. KP26 Research Lab is the author's personal research name; it is not a registered company.</i></p>
+<p>Code: v0.3.1 MIT; later versions AGPL-3.0 or commercial (<a href="https://github.com/keyur140/meaning-translator/blob/main/NOTICE.md">NOTICE</a>). Page and figures: CC BY 4.0.<br>
+AI assistance: an AI coding assistant (Claude, Anthropic) wrote software and documentation drafts under the author's direction; the author made every scientific decision.</p>
+</footer>
+</main>
+</body>
+</html>
