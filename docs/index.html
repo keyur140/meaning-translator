@@ -27,10 +27,21 @@ table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;p
 .fig img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}.fig figcaption{color:var(--muted);font-size:14px;margin-top:6px}
 .warn{background:#fff6dc;border:1px solid #f0d58a;color:#5d4600;border-radius:12px;padding:10px 14px;font-size:15px}
 @media (prefers-color-scheme:dark){.warn{background:#3a3115;border-color:#6b5a20;color:#f4e3a6}}
-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;word-break:break-all}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;overflow-wrap:anywhere}
 .hash td:last-child{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all}
 footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px solid var(--line);margin-top:36px}
 .step{display:flex;gap:12px;align-items:flex-start;margin:10px 0}.dot{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:14px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.tile{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:12px 14px}.tile b{display:block;font-size:24px;line-height:1.2}.tile span{color:var(--muted);font-size:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:14px}.figs .card{margin:0}
+.run td:first-child{white-space:nowrap}.run td:last-child{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;word-break:break-all;color:var(--muted)}
+@media (max-width:720px){
+.tiles{grid-template-columns:1fr 1fr}
+.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
+.stack tr{padding:12px 0;border-bottom:1px solid var(--line)}.stack tr:last-child{border-bottom:0}
+.stack td{border:0;padding:4px 0}.stack td:first-child{font-size:18px}
+.stack td[data-l]::before{content:attr(data-l);display:block;color:var(--muted);font:600 13px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+}
 </style>
 </head>
 <body>
@@ -44,7 +55,7 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 <a class="pill" href="https://github.com/keyur140/meaning-translator/blob/main/REPRODUCE.md">Reproduce it</a>
 </div>
 </div></header>
-<nav><div class="wrap"><a href="#plain">In plain words</a><a href="#ledger">Ledger</a><a href="#studies">Studies</a><a href="#explore">Exploratory results</a><a href="#gate">Benchmark</a><a href="#locks">Lock fingerprints</a><a href="#timeline">Timeline</a></div></nav>
+<nav><div class="wrap"><a href="#plain">In plain words</a><a href="#ledger">Ledger</a><a href="#studies">Studies</a><a href="#explore">Exploratory results</a><a href="#gate">Benchmark</a><a href="#record">Track record</a><a href="#locks">Lock fingerprints</a><a href="#timeline">Timeline</a></div></nav>
 <main class="wrap">
 
 <section id="plain"><h2>In plain words</h2>
@@ -55,14 +66,20 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 </div></section>
 
 <section id="ledger"><h2>Hypothesis ledger</h2>
+<div class="tiles">
+<div class="tile" style="--c:var(--blue)"><b>0 of 4</b><span>hypotheses answered</span></div>
+<div class="tile" style="--c:var(--orange)"><b>134</b><span>people still sealed (80%)</span></div>
+<div class="tile" style="--c:var(--green)"><b>28 Nov 2026</b><span>plan locked on OSF</span></div>
+<div class="tile" style="--c:var(--pink)"><b>Not started</b><span>registered run</span></div>
+</div>
 <p class="warn">Status today: <b>registered, confirmatory run not yet started.</b> The 80% confirmatory sample is still sealed. Every result column below fills in after the registered run, including null and negative results.</p>
-<div class="card tbl"><table>
+<div class="card tbl"><table class="stack">
 <thead><tr><th>Hypothesis</th><th>What it tests</th><th>Exploratory hint (20%)</th><th>Registered result (80%)</th></tr></thead>
 <tbody>
-<tr><td><b>H1</b></td><td>Two people usually mean measurably different numbers by the same vague word (median pair-mismatch rate above 0.5; 3 tests, Holm).</td><td>Probability words: 0.80 (Illinois), 0.76 (Zonination). Quantity: 0.47 with only 6 people.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
-<tr><td><b>H2a–d</b></td><td>An open model, given a person’s message history, predicts that person’s meanings better than the group average and uses person-specific evidence.</td><td>No model beat the group average (8.8 vs 9.3 points for the best model); 6 people per domain.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
-<tr><td><b>H3</b> (primary)</td><td>A model-predicted translator note lowers the listener’s error more than a plain “please clarify” reminder (pooled over gate-passing models).</td><td>Right direction but tiny (dz = −0.09, p = .28); formally uninformative because no local model passed the gate.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
-<tr><td><b>H4</b></td><td>Open models read <i>negative</i> probability words higher than people do (only unseen model answers count).</td><td>Negative words 24–39 points higher than people; positive words within about 6 points.</td><td><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H1</b></td><td data-l="What it tests">Two people usually mean measurably different numbers by the same vague word (median pair-mismatch rate above 0.5; 3 tests, Holm).</td><td data-l="Exploratory hint (20%)">Probability words: 0.80 (Illinois), 0.76 (Zonination). Quantity: 0.47 with only 6 people.</td><td data-l="Registered result (80%)"><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H2a–d</b></td><td data-l="What it tests">An open model, given a person’s message history, predicts that person’s meanings better than the group average and uses person-specific evidence.</td><td data-l="Exploratory hint (20%)">No model beat the group average: typical error 9.3 points for the best model, 8.8 for the average (probability words; 6 people per domain).</td><td data-l="Registered result (80%)"><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H3</b> (primary)</td><td data-l="What it tests">A model-predicted translator note lowers the listener’s error more than a plain “please clarify” reminder (pooled over gate-passing models).</td><td data-l="Exploratory hint (20%)">Right direction but tiny (dz = −0.09, p = .28); formally uninformative because no local model passed the gate.</td><td data-l="Registered result (80%)"><span class="badge sealed">sealed · not yet run</span></td></tr>
+<tr><td><b>H4</b></td><td data-l="What it tests">Open models read <i>negative</i> probability words higher than people do (only unseen model answers count).</td><td data-l="Exploratory hint (20%)">Negative words 24–39 points higher than people; positive words within about 6 points.</td><td data-l="Registered result (80%)"><span class="badge sealed">sealed · not yet run</span></td></tr>
 </tbody></table></div>
 <p style="color:var(--muted);font-size:14px">Exploratory hints come from run <code>20261120T155336Z_pilot_9c4ca5ed_explore20_real</code> (run hash <code>6c26442a…</code>, 33 respondents). They are excluded from every confirmatory test. Exact wording of each hypothesis: <a href="https://github.com/keyur140/meaning-translator/blob/main/osf/preregistration.md">registered plan</a>.</p>
 </section>
@@ -76,11 +93,11 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 
 <section id="explore"><h2>Exploratory results (20% of respondents)</h2>
 <p class="warn">Exploratory only: 33 people, read before registration. First signs, not findings.</p>
-<div class="grid">
-<figure class="card fig"><img src="figures/negative_words_gap.png" alt="Gap between model and human readings for negative and positive probability words" loading="lazy"><figcaption>Negative words: models read them 24–39 points higher than people.</figcaption></figure>
-<figure class="card fig"><img src="figures/h1_disagreement.png" alt="Share of respondent pairs who disagree on each word" loading="lazy"><figcaption>Pairs of people disagree on most probability words (H1 hint).</figcaption></figure>
-<figure class="card fig"><img src="figures/study3_arms.png" alt="Listener error by translator arm in Study 3" loading="lazy"><figcaption>Any help lowered listener error (no help 1.35 → 0.93–1.08).</figcaption></figure>
-<figure class="card fig"><img src="figures/gate_leaderboard.png" alt="Known-answer gate scores by model" loading="lazy"><figcaption>Known-answer gate: only the two larger models pass the 90% line.</figcaption></figure>
+<div class="figs">
+<figure class="card fig"><a href="figures/negative_words_gap.svg"><img src="figures/negative_words_gap.png" alt="Gap between model and human readings for negative and positive probability words" loading="lazy"></a><figcaption>Negative words: models read them 24–39 points higher than people.</figcaption></figure>
+<figure class="card fig"><a href="figures/h1_disagreement.svg"><img src="figures/h1_disagreement.png" alt="Share of respondent pairs who disagree on each word" loading="lazy"></a><figcaption>Pairs of people disagree on most probability words (H1 hint).</figcaption></figure>
+<figure class="card fig"><a href="figures/study3_arms.svg"><img src="figures/study3_arms.png" alt="Listener error by translator arm in Study 3" loading="lazy"></a><figcaption>Any help lowered listener error (no help 1.35 → 0.93–1.08).</figcaption></figure>
+<figure class="card fig"><a href="figures/gate_leaderboard.svg"><img src="figures/gate_leaderboard.png" alt="Known-answer gate scores by model" loading="lazy"></a><figcaption>Known-answer gate: only the two larger models pass the 90% line.</figcaption></figure>
 </div></section>
 
 <section id="gate"><h2>Benchmark: Meaning Gate</h2>
@@ -96,9 +113,25 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 </tbody></table>
 <p style="color:var(--muted);font-size:14px">40 known-answer games, no human data. Run it on any model: <a href="https://github.com/keyur140/meaning-translator/tree/main/benchmark">benchmark/</a>.</p></div></section>
 
+<section id="record"><h2>Track record</h2>
+<p>The study’s runs with real AI models so far, including the ones that were stopped. A run hash changes if any file of that run changes.</p>
+<div class="card tbl"><table class="stack run">
+<thead><tr><th>Date</th><th>Run</th><th>Data</th><th>Status</th><th>Run hash (SHA-256)</th></tr></thead>
+<tbody>
+<tr><td><b>7 Nov 2026</b></td><td data-l="Run">Two early runs, stopped to fix problems (empty Qwen answers, unclear note)</td><td data-l="Data">made-up people</td><td data-l="Status"><span class="badge nsup">stopped</span></td><td data-l="Run hash (SHA-256)">not finished, so no hash</td></tr>
+<tr><td><b>7 Nov 2026</b></td><td data-l="Run">Practice gate, four local models</td><td data-l="Data">made-up games</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">8c68cc85729bd400ef1b9cae2ef65818cd96001fbbbedad7597a31fd9e84dad2</td></tr>
+<tr><td><b>7 Nov 2026</b></td><td data-l="Run">Practice gate again, after the note fix</td><td data-l="Data">made-up games</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">56ffeb4e3b43049ab83ef2be2bfcfa7eb733f4da6be48e1fab032fb367b1d711</td></tr>
+<tr><td><b>7 Nov 2026</b></td><td data-l="Run">Full pilot, four local models</td><td data-l="Data">made-up people</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">9e94edcba6bb42f120225369961d4c31b44e1ff0b3ea052d710344b5b5ca7dbc</td></tr>
+<tr><td><b>14 Nov 2026</b></td><td data-l="Run">Larger Study 1 check</td><td data-l="Data">made-up people</td><td data-l="Status"><span class="badge nsup">stopped</span></td><td data-l="Run hash (SHA-256)">machine restarted, so no hash</td></tr>
+<tr><td><b>20 Nov 2026</b></td><td data-l="Run">Gate for the two larger models</td><td data-l="Data">made-up games</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">ec3df24571b35a83162b9e1c8f31062a7bbfba6a6b22fbaf9dba7085447f2dbc</td></tr>
+<tr><td><b>20 Nov 2026</b></td><td data-l="Run">Exploratory run</td><td data-l="Data">33 real people (the 20%)</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">6c26442a4386b7da2894714130d5763fc9ea0f8f0b3d7fd6f2d0ff564f74e29d</td></tr>
+<tr><td><b>20 Nov 2026</b></td><td data-l="Run">Study 2 scored again with the minimum-spread rule</td><td data-l="Data">the same 33 people</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">9ed784967b718f87888b7718042eb782e8b3e28e6d322322c3c467413a0e2855</td></tr>
+<tr><td><b>Next</b></td><td data-l="Run">Registered run</td><td data-l="Data">134 sealed people</td><td data-l="Status"><span class="badge sealed">not started</span></td><td data-l="Run hash (SHA-256)">added here when it finishes</td></tr>
+</tbody></table></div></section>
+
 <section id="locks"><h2>Lock fingerprints</h2>
 <p>Anyone can check that the study was not changed after registration. Download the repository and run <code>sha256sum -c SHA256SUMS</code>, or compare these SHA-256 values with the <a href="https://osf.io/839bn/">OSF registration</a>.</p>
-<div class="card tbl"><table class="hash">
+<div class="card tbl"><table class="hash stack">
 <tbody>
 <tr><td>Registered package (v0.3.1 zip)</td><td>d12d07f381a743a469818b4e0c1621ecad37ceb948ba6d1a4da69fb209b8d1f9</td></tr>
 <tr><td>Analysis fingerprint (code, prompts, config, data registry)</td><td>1235c01dd565955a351ff981fdf88657fc25f30becc3edec9d4442299ce3cf87</td></tr>
