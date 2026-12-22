@@ -49,6 +49,38 @@ every call fail after its retries. Now the client reads `x-ratelimit-reset-reque
 the quota resets (at most 24 h). The researcher chose to stay on the free tier and run slowly (2026-11-27).
 
 
+## P10 (2026-12-22) Groq's free limit fell from 1,000 to 100 requests a day: answers are collected day by day, OPEN (running)
+**What happened.** On 2026-12-21 Groq's response headers showed 100 requests per day per model on the free tier (1,000 on
+2026-11-20, see P9), and at most 10 per minute. One hosted model needs roughly 14,000-27,500 different requests for the
+whole registered run, so the run cannot finish in one sitting. The researcher chose to stay on the free tier with the
+registered models (2026-12-21) instead of paying or running downloadable copies of the two models.
+
+**What is done.** Since 2026-12-22 `scripts/collect_hosted.py` asks the two hosted models the registered questions that
+need no survey answers (the 40 known-answer games and the 8,446 different Study 1 questions), as many as the daily limit
+allows, and keeps the answers in the study's answer cache. The registered strict run reads them from there later.
+
+**What changes and what does not.** The questions, models, settings, seeds, sample and tests are the registered ones. What
+changes is the procedure: these answers are requested over months and before `run --strict` starts, by a script that is
+not part of the registered package. This is logged as a deviation in [`DEVIATIONS.md`](DEVIATIONS.md).
+
+**Safeguards.**
+- The script uses the functions of the registered version and refuses to start if the analysis fingerprint differs from
+  `osf/FREEZE.json`. It loads no survey answers. It prints counts and the gate score, never a Study 1 answer.
+- The requests are the registered run's own: for each hosted model all 8,486 request fingerprints are identical to those
+  the registered run would send (checked with the package versions in `osf/FREEZE.json`). None of the Study 1 requests is
+  in the list of requests made before registration, so H4 can use them as registered.
+- The Study 1 questions are asked in one fixed random order, the same for both models, so that a change on the provider's
+  side would touch all words alike. (The first 24 and 26 of them, on 2026-12-22, were asked in the registered order.)
+- Every answer is logged with its time, the model name and `system_fingerprint` the provider reports, and the SHA-256 of
+  the request and the answer.
+- Hosted weights cannot be pinned. As a check for a changed model, the 80 gate requests of 2026-11-20 were asked again on
+  2026-12-22: 77 answers were word for word the same and 3 (gpt-oss-120b) worded an opening sentence differently; no
+  decision and no number changed, and both models again passed 40 of 40 games. The gate will be repeated about once a
+  month while the collection runs.
+
+**Known risk.** If the provider changes or retires one of the two models before the end, that will be reported here, and
+missing answers will not be filled from another source without a disclosed change.
+
 ## V5 (2026-11-27) Validation worlds assumed four models: FIXED in 0.3.1
 The first v0.3.1 synthetic validation (kept in `validation/history/20261127_v0.3.1_first_run_6_models`) failed 13 of 34
 checks because decision 28 added two hosted models while the fake worlds (and checks such as "all 4 models ...") were

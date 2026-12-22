@@ -72,6 +72,15 @@ Python 3.13.18 on Linux x86-64; PyYAML 6.0.3, matplotlib 3.11.2, numpy 2.5.4, pa
 ./run.sh run --budget full --strict   # the registered confirmatory run
 ./run.sh verify runs/<run_folder>  # re-checks every file hash in a finished run
 ```
+**Hosted models on a small free limit.** The two hosted models need `GROQ_API_KEY` in the environment. When the free tier
+allows only a few requests a day, collect their gate and Study 1 answers first, a little every day; the registered run then
+finds them in its answer cache (`cache/llm`) and asks only what is missing ([`docs/ISSUES.md`](docs/ISSUES.md), P10):
+
+```bash
+python scripts/collect_hosted.py . cache/llm collection_log.jsonl --minutes 20   # once a day; safe to repeat
+python scripts/collect_hosted.py . "$(mktemp -d)" requests.txt --dry             # sends nothing, lists every request SHA-256
+```
+
 Strict mode refuses to start if code, prompts, config, data, the split file, the seen ledger or local model weights differ
 from `osf/FREEZE.json`. Each run folder holds `MANIFEST.sha256` (works with `sha256sum -c`), `RUN_HASH.txt`,
 `llm/calls.jsonl` (every prompt and answer) and `report.html`.
@@ -83,4 +92,4 @@ To reproduce only the exploratory 20% results shown in the README, run without `
 
 - Code: v0.3.1 and identical files MIT; later versions AGPL-3.0-only or commercial. See [`NOTICE.md`](NOTICE.md), [`COMMERCIAL.md`](COMMERCIAL.md).
 - Cite: [`CITATION.cff`](CITATION.cff) and the OSF DOI above.
-- Known issues and every deviation: [`docs/ISSUES.md`](docs/ISSUES.md), [`docs/DEVIATIONS_TEMPLATE.md`](docs/DEVIATIONS_TEMPLATE.md).
+- Known issues and every deviation: [`docs/ISSUES.md`](docs/ISSUES.md), [`docs/DEVIATIONS.md`](docs/DEVIATIONS.md).

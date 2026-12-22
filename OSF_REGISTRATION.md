@@ -29,4 +29,4 @@ sha256sum osf/preregistration.md osf/FREEZE.json osf/HUMAN_SPLIT.csv osf/SEEN_RE
 python -m mtrans drift --budget full     # should print NO DRIFT
 ```
 
-The confirmatory 80% of the human data had not been analysed at registration. It loads only with `python -m mtrans run --strict`, which refuses to run if any frozen hash differs. Any change after registration is logged in `osf/DEVIATIONS_TEMPLATE.md` and `docs/ISSUES.md`.
+The confirmatory 80% of the human data had not been analysed at registration. It loads only with `python -m mtrans run --strict`, which refuses to run if any frozen hash differs. Any change after registration is logged in `docs/DEVIATIONS.md` and `docs/ISSUES.md`.
