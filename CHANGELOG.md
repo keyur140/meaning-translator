@@ -3,6 +3,12 @@
 **Author:** KEYUR SHAILESHKUMAR PATEL · ORCID [0009-0008-5261-043X](https://orcid.org/0009-0008-5261-043X)
 *Conducted independently; not an official Brunel University London project.*
 
+## Unreleased (the registered package v0.3.1 is unchanged)
+
+- `scripts/collect_hosted.py`: collects the two hosted models' answers to the registered gate and Study 1 questions day by
+  day, because Groq's free limit fell to 100 requests a day (`docs/ISSUES.md`, P10; `docs/DEVIATIONS.md`, row 1).
+- Live page: progress of that collection, read from the public file `progress.csv` on the branch `progress`.
+
 ## 0.3.1 (2026-11-27): 20/80 split, larger models, benchmark
 
 Researcher's decisions 26-28 (`docs/DESIGN_DECISIONS.md`).

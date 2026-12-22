@@ -31,9 +31,11 @@
 > an AI "translator" can stop the misunderstandings. It uses public survey data and open models, needs no new
 > participants, and every step is pre-registered and fingerprinted with SHA-256.
 
-**Status (4 Dec 2026):** software v0.3.1 is built, tested and registered; an **exploratory** run on a fixed 20% of the real
-respondents is done; the study was preregistered on OSF on 2026-11-28 (DOI [10.17605/OSF.IO/839BN](https://doi.org/10.17605/OSF.IO/839BN); see `OSF_REGISTRATION.md`); the registered (confirmatory) run on the locked 80% comes
-after registration. Every result below is exploratory.
+**Status (22 Dec 2026):** software v0.3.1 is built, tested and registered; an **exploratory** run on a fixed 20% of the real
+respondents is done; the study was preregistered on OSF on 2026-11-28 (DOI [10.17605/OSF.IO/839BN](https://doi.org/10.17605/OSF.IO/839BN); see `OSF_REGISTRATION.md`).
+For the registered (confirmatory) run, the answers of the two hosted models are now collected day by day within the free
+limit of 100 requests a day ([`docs/ISSUES.md`](docs/ISSUES.md), P10; daily counts in [`progress.csv`](https://github.com/keyur140/meaning-translator/blob/progress/progress.csv)).
+The locked 80% of the respondents is still unopened. Every result below is exploratory.
 
 ## The three studies
 
@@ -210,7 +212,7 @@ Useful options: `--studies 1` (only Study 1), `--label mytest`, `--mock` (offlin
    to start if code, prompts, config, data or model weights differ from `FREEZE.json`.
 9. `./run.sh verify <run_folder>` checks every file hash. `./run.sh export <run_folder>` makes an open-data
    release folder (it strips raw rows that a licence does not allow to be shared).
-10. Record every deviation in `docs/DEVIATIONS_TEMPLATE.md`.
+10. Record every deviation in `docs/DEVIATIONS.md`.
 
 Docker (optional, locked environment): `docker build -t meaning-translator:0.3.1 .` then run any command
 with `docker run --rm -v "$PWD/runs:/app/runs" -e OLLAMA_BASE_URL=http://host.docker.internal:11434/v1
@@ -261,7 +263,7 @@ docs/DESIGN_DECISIONS.md who decided what, and when
 docs/PROJECT_BRIEF.pdf   plain-language project brief with charts (source: PROJECT_BRIEF.html)
 docs/ISSUES.md           known issues and what the validation found
 docs/GLOSSARY.md         plain meanings of every term
-docs/DEVIATIONS_TEMPLATE.md  table for deviations after registration
+docs/DEVIATIONS.md       deviations after registration (empty form: DEVIATIONS_TEMPLATE.md)
 validation/              exploratory synthetic validation (EXPLORATORY, SYNTHETIC, NOT DATA)
 CHANGELOG.md             what changed in each version
 Dockerfile               locked environment

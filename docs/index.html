@@ -21,6 +21,8 @@ section{margin:28px auto}h2{font-size:24px;margin:0 0 12px}.card{background:var(
 .study{border-top:6px solid var(--sky)}.study.s2{border-top-color:var(--orange)}.study.s3{border-top-color:var(--pink)}
 table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600}
 .tbl{overflow-x:auto}
+.prog{margin:14px 0}.prog .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px}.prog .track{height:14px;border-radius:999px;background:var(--line);overflow:hidden;margin-top:6px}.prog .track i{display:block;height:100%;min-width:6px;border-radius:999px;background:var(--c,var(--blue))}
+.small{color:var(--muted);font-size:14px}.small code{overflow-wrap:anywhere}
 .badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:700;white-space:nowrap}
 .sealed{background:#e8eef7;color:#24405f}.sup{background:#d7f1e8;color:#00573f}.nsup{background:#fbe3d6;color:#7a2f00}.unin{background:#f3eecd;color:#5d5300}
 @media (prefers-color-scheme:dark){.sealed{background:#24364d;color:#cfe0f5}}
@@ -55,7 +57,7 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 <a class="pill" href="https://github.com/keyur140/meaning-translator/blob/main/REPRODUCE.md">Reproduce it</a>
 </div>
 </div></header>
-<nav><div class="wrap"><a href="#plain">In plain words</a><a href="#ledger">Ledger</a><a href="#studies">Studies</a><a href="#explore">Exploratory results</a><a href="#gate">Benchmark</a><a href="#record">Track record</a><a href="#locks">Lock fingerprints</a><a href="#timeline">Timeline</a></div></nav>
+<nav><div class="wrap"><a href="#plain">In plain words</a><a href="#ledger">Ledger</a><a href="#progress">Progress</a><a href="#studies">Studies</a><a href="#explore">Exploratory results</a><a href="#gate">Benchmark</a><a href="#record">Track record</a><a href="#locks">Lock fingerprints</a><a href="#timeline">Timeline</a></div></nav>
 <main class="wrap">
 
 <section id="plain"><h2>In plain words</h2>
@@ -70,9 +72,9 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 <div class="tile" style="--c:var(--blue)"><b>0 of 4</b><span>hypotheses answered</span></div>
 <div class="tile" style="--c:var(--orange)"><b>134</b><span>people still sealed (80%)</span></div>
 <div class="tile" style="--c:var(--green)"><b>28 Nov 2026</b><span>plan locked on OSF</span></div>
-<div class="tile" style="--c:var(--pink)"><b>Not started</b><span>registered run</span></div>
+<div class="tile" style="--c:var(--pink)"><b>Collecting</b><span>AI answers for the registered run</span></div>
 </div>
-<p class="warn">Status today: <b>registered, confirmatory run not yet started.</b> The 80% confirmatory sample is still sealed. Every result column below fills in after the registered run, including null and negative results.</p>
+<p class="warn">Status since 22 Dec 2026: <b>registered, AI answers coming in, sealed 80% still unopened.</b> Every result column below fills in after the registered run, including null and negative results.</p>
 <div class="card tbl"><table class="stack">
 <thead><tr><th>Hypothesis</th><th>What it tests</th><th>Exploratory hint (20%)</th><th>Registered result (80%)</th></tr></thead>
 <tbody>
@@ -83,6 +85,15 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 </tbody></table></div>
 <p style="color:var(--muted);font-size:14px">Exploratory hints come from run <code>20261120T155336Z_pilot_9c4ca5ed_explore20_real</code> (run hash <code>6c26442a…</code>, 33 respondents). They are excluded from every confirmatory test. Exact wording of each hypothesis: <a href="https://github.com/keyur140/meaning-translator/blob/main/osf/preregistration.md">registered plan</a>.</p>
 </section>
+
+<section id="progress"><h2>Answers coming in</h2>
+<div class="card">
+<p>Six AI models answer the registered questions. Two of them run on a free online service that allows 100 questions a day each, so their answers arrive a little every day. They stay unread until the registered run; this page only counts them.</p>
+<div class="prog"><div class="lab"><b>gpt-oss-120b</b><span><b id="n1">96</b> of 8,486</span></div><div class="track" role="progressbar" aria-label="gpt-oss-120b answers" aria-valuemin="0" aria-valuemax="8486" aria-valuenow="96" id="t1"><i style="width:1.13%"></i></div></div>
+<div class="prog" style="--c:var(--orange)"><div class="lab"><b>Qwen 3.8 27B</b><span><b id="n2">99</b> of 8,486</span></div><div class="track" role="progressbar" aria-label="Qwen 3.8 27B answers" aria-valuemin="0" aria-valuemax="8486" aria-valuenow="99" id="t2"><i style="width:1.17%"></i></div></div>
+<p class="small">Counted up to <span id="pd">22 Dec 2026</span>. At 100 a day this first part takes about 85 days; the simulated conversations (Study 3) come after it. Fingerprint (SHA-256) of the answers file: <code id="ph">5b44c79af99d4961bd9f51cebc8487879c3ab6fc42dff772c2144d1e64ff661b</code></p>
+<p class="small"><a href="https://github.com/keyur140/meaning-translator/commits/progress">Every daily entry</a> · <a href="https://github.com/keyur140/meaning-translator/blob/main/docs/ISSUES.md">Why it takes months (issue P10)</a> · <a href="https://github.com/keyur140/meaning-translator/blob/main/docs/DEVIATIONS.md">Changes from the plan</a></p>
+</div></section>
 
 <section id="studies"><h2>The three studies</h2>
 <div class="grid">
@@ -126,6 +137,7 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 <tr><td><b>20 Nov 2026</b></td><td data-l="Run">Gate for the two larger models</td><td data-l="Data">made-up games</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">ec3df24571b35a83162b9e1c8f31062a7bbfba6a6b22fbaf9dba7085447f2dbc</td></tr>
 <tr><td><b>20 Nov 2026</b></td><td data-l="Run">Exploratory run</td><td data-l="Data">33 real people (the 20%)</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">6c26442a4386b7da2894714130d5763fc9ea0f8f0b3d7fd6f2d0ff564f74e29d</td></tr>
 <tr><td><b>20 Nov 2026</b></td><td data-l="Run">Study 2 scored again with the minimum-spread rule</td><td data-l="Data">the same 33 people</td><td data-l="Status"><span class="badge sup">finished</span></td><td data-l="Run hash (SHA-256)">9ed784967b718f87888b7718042eb782e8b3e28e6d322322c3c467413a0e2855</td></tr>
+<tr><td><b>22 Dec 2026</b></td><td data-l="Run">Daily collection of the two larger models’ answers to the registered questions</td><td data-l="Data">questions only, no survey answers</td><td data-l="Status"><span class="badge sealed">running</span></td><td data-l="Run hash (SHA-256)"><a href="#progress">counted above</a>, hashed after every session</td></tr>
 <tr><td><b>Next</b></td><td data-l="Run">Registered run</td><td data-l="Data">134 sealed people</td><td data-l="Status"><span class="badge sealed">not started</span></td><td data-l="Run hash (SHA-256)">added here when it finishes</td></tr>
 </tbody></table></div></section>
 
@@ -147,7 +159,8 @@ footer{color:var(--muted);font-size:14px;padding:28px 0 48px;border-top:1px soli
 <div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>Oct–Nov 2026</b> · software built and tested on synthetic data; real-model pilot on synthetic people (disclosed).</div></div>
 <div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>20 Nov 2026</b> · fixed 20% of respondents explored; 80% sealed.</div></div>
 <div class="step"><div class="dot" style="background:var(--green)">✓</div><div><b>28 Nov 2026</b> · preregistered on OSF (DOI 10.17605/OSF.IO/839BN); code and package public.</div></div>
-<div class="step"><div class="dot" style="background:var(--orange)">…</div><div><b>Next</b> · registered confirmatory run on the sealed 80%; this ledger fills in, whatever the results.</div></div>
+<div class="step"><div class="dot" style="background:var(--orange)">…</div><div><b>Since 22 Dec 2026</b> · answers of the two larger models collected day by day, within the free limit.</div></div>
+<div class="step"><div class="dot" style="background:var(--line);color:var(--muted)">○</div><div><b>Next</b> · registered confirmatory run on the sealed 80%; this ledger fills in, whatever the results.</div></div>
 <div class="step"><div class="dot" style="background:var(--line);color:var(--muted)">○</div><div><b>After</b> · results report and paper.</div></div>
 </div></section>
 
@@ -159,5 +172,16 @@ Affiliations: (1) MSc Artificial Intelligence student, Department of Computer Sc
 AI assistance: an AI coding assistant (Claude, Anthropic) wrote software and documentation drafts under the author's direction; the author made every scientific decision.</p>
 </footer>
 </main>
+<script>
+// Newest counts from the public file progress.csv (branch "progress"). Without it the numbers written in the page stay.
+fetch("https://raw.githubusercontent.com/keyur140/meaning-translator/progress/progress.csv").then(function(r){return r.ok?r.text():""}).then(function(t){
+  var m=/^(\d{4})-(\d\d)-(\d\d)T[\d:]+Z,(\d+),(\d+),(\d+),([0-9a-f]{64})$/.exec(t.trim().split("\n").pop());
+  if(!m)return;
+  [4,5].forEach(function(k,i){var n=+m[k],b=document.getElementById("t"+(i+1));
+    document.getElementById("n"+(i+1)).textContent=n.toLocaleString("en-GB");b.setAttribute("aria-valuenow",n);b.firstElementChild.style.width=Math.min(100,100*n/m[6])+"%"});
+  document.getElementById("pd").textContent=+m[3]+" "+"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[m[2]-1]+" "+m[1];
+  document.getElementById("ph").textContent=m[7];
+}).catch(function(){});
+</script>
 </body>
 </html>
