@@ -81,7 +81,7 @@ not part of the registered package. This is logged as a deviation in [`DEVIATION
 **Known risk.** If the provider changes or retires one of the two models before the end, that will be reported here, and
 missing answers will not be filled from another source without a disclosed change.
 
-**2026-12-23.** Only 10 of the 100 daily requests were left for Qwen 3.8 27B when the second session started, about 24 hours
+**2026-12-23.** Only 11 of the 100 daily requests were left for Qwen 3.8 27B when the second session started, about 24 hours
 after the first, while gpt-oss-120b had 97. The study's script had not run in between, so something else used the account.
 The same script now also spaces its requests to 10 per minute; the questions are unchanged.
 
