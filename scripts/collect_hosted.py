@@ -61,6 +61,7 @@ class Limits:
     def __init__(self):
         self.lock, self.stop, self.live, self.headers = threading.Lock(), "", 0, {}
         self.refused = collections.Counter()             # which limit refused how often (HTTP 429)
+        self.sent = collections.deque(maxlen=10)         # times of the last ten requests (limit: 10 per minute)
 
     def pause(self, seconds):
         """Wait, unless that would run past the end of this session."""
@@ -90,6 +91,9 @@ class Requests:
                     raise QuotaUsed(st.stop)
                 if int(st.headers.get("x-ratelimit-remaining-tokens", "8000")) < 1500:
                     st.pause(min(60.0, C._parse_duration(st.headers.get("x-ratelimit-reset-tokens", "")) + 0.5))
+                if len(st.sent) == 10 and time.time() - st.sent[0] < 60.5:
+                    st.pause(60.5 - (time.time() - st.sent[0]))
+                st.sent.append(time.time())
                 r = requests.post(url, **k)
                 st.headers = r.headers
                 if r.status_code in (401, 403):
