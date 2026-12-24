@@ -7,6 +7,7 @@
 
 - `scripts/collect_hosted.py`: collects the two hosted models' answers to the registered gate and Study 1 questions day by
   day, because Groq's free limit fell to 100 requests a day (`docs/ISSUES.md`, P10; `docs/DEVIATIONS.md`, row 1).
+- Practice run of the local models on a Kaggle GPU with made-up people (`docs/ISSUES.md`, P11).
 - Live page: progress of that collection, read from the public file `progress.csv` on the branch `progress`.
 
 ## 0.3.1 (2026-11-27): 20/80 split, larger models, benchmark

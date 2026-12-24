@@ -81,6 +81,23 @@ not part of the registered package. This is logged as a deviation in [`DEVIATION
 **Known risk.** If the provider changes or retires one of the two models before the end, that will be reported here, and
 missing answers will not be filled from another source without a disclosed change.
 
+**2026-12-23.** Only 11 of the 100 daily requests were left for Qwen 3.8 27B when the second session started, about 24 hours
+after the first, while gpt-oss-120b had 97. The study's script had not run in between, so something else used the account.
+The same script now also spaces its requests to 10 per minute; the questions are unchanged.
+
+## P11 (2026-12-22) Practice run of the four local models on a Kaggle GPU, made-up people only: DONE
+The registered package ran on a Kaggle machine with two T4 GPUs and Ollama 0.40.15. `drift` reported NO DRIFT (code, data,
+weights of the four local models, package versions). Run hash `7055b21f1dabd16f7195d72f4e517b0535044d1bce93ba881002ec4e35e115f5`.
+- **Stop and resume.** A run stopped on purpose was resumed and kept its 90 answers. Repeating the finished run from the
+  cache made 0 new model calls and gave 33 of 33 identical result files.
+- **Answers asked again without the cache are not all identical.** 1,552 of 1,590 answers (97.6%) were the same; the cause of
+  the other 38 was not examined. Exact repetition of a run therefore rests on the saved answer cache, which will be
+  published with the results, not on asking the models again.
+- **Gate.** Correct games out of 40: Llama 34, Qwen3 8B 30, OLMo 30, Gemma 24. All four are below the 36 needed, as before
+  registration.
+- **Time.** The local part of the registered run should take roughly 23 hours (scaled up from this run), so two or three
+  Kaggle sessions of at most 12 hours.
+
 ## V5 (2026-11-27) Validation worlds assumed four models: FIXED in 0.3.1
 The first v0.3.1 synthetic validation (kept in `validation/history/20261127_v0.3.1_first_run_6_models`) failed 13 of 34
 checks because decision 28 added two hosted models while the fake worlds (and checks such as "all 4 models ...") were
