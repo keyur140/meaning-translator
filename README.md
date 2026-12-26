@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/keyur140/keyur140/main/assets/kp26-banner.png" alt="KP26 Research Lab — Keyur Patel" width="720"></p> <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:009E73,50:0072B2,100:6C5CE7&height=150&section=header&text=The%20Meaning%20Translator&fontColor=ffffff&fontSize=44&desc=Measuring%2C%20predicting%20and%20fixing%20the%20private%20meanings%20of%20vague%20words&descSize=15&descAlignY=72" alt="The Meaning Translator" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:009E73,50:0072B2,100:6C5CE7&height=150&section=header&text=The%20Meaning%20Translator&fontColor=ffffff&fontSize=44&desc=Measuring%2C%20predicting%20and%20fixing%20the%20private%20meanings%20of%20vague%20words&descSize=15&descAlignY=72" alt="The Meaning Translator" width="100%"/>
 </p>
 
 # The Meaning Translator
